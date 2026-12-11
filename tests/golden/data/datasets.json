@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "nibabel": "5.3.3",
+  "numpy": "2.4.2",
+  "reference": "1fa24d1d41f5e91f3c037b2a4134fcb49ba755f2"
+ },
+ "normalization": "{\n  \"k\": 1.4039412013482067,\n  \"c\": 0.09546478447525704,\n  \"s\": 1.0,\n  \"fit_on\": \"imagecas train (split_v1)\",\n  \"n_fit\": 4,\n  \"definitions\": {\n    \"k\": \"median over fit cases of heart longest edge (marching-cubes vertices, voxels) / V^(1/3)\",\n    \"scale_factor\": \"2 * 0.98 / (k * V^(1/3))\",\n    \"c\": \"median over fit cases of scale_factor (normalized length per voxel)\",\n    \"heart\": \"d5_heart_mask.nii.gz\"\n  },\n  \"per_source_all_cases\": {\n    \"imagecas\": {\n      \"n\": 6,\n      \"heart_half_extent_norm_median\": 0.9511821607071173,\n      \"heart_half_extent_norm_p90\": 1.029915980592608,\n      \"heart_longest_mm_median\": 8.09,\n      \"heart_cuberoot_mm_median\": 5.992745574350442,\n      \"longest_over_cuberoot_median\": 1.362656964698095,\n      \"scale_factor_median\": 0.09668059071611859\n    },\n    \"whs3d\": {\n      \"n\": 2,\n      \"heart_half_extent_norm_median\": 0.9677176101923814,\n      \"heart_half_extent_norm_p90\": 1.0350379861682018,\n      \"heart_longest_mm_median\": 9.66,\n      \"heart_cuberoot_mm_median\": 7.1310224624849,\n      \"longest_over_cuberoot_median\": 1.3863455349176608,\n      \"scale_factor_median\": 0.09033137036934982\n    },\n    \"totalseg\": {\n      \"n\": 2,\n      \"heart_half_extent_norm_median\": 0.9330914671624879,\n      \"heart_half_extent_norm_p90\": 0.9375305832378519,\n      \"heart_longest_mm_median\": 15.7,\n      \"heart_cuberoot_mm_median\": 11.743624176369892,\n      \"longest_over_cuberoot_median\": 1.3367403626284329,\n      \"scale_factor_median\": 0.09537177830162222\n    },\n    \"zenodo_hd\": {\n      \"n\": 2,\n      \"heart_half_extent_norm_median\": 1.0215169310824845,\n      \"heart_half_extent_norm_p90\": 1.061345519774978,\n      \"heart_longest_mm_median\": 13.13,\n      \"heart_cuberoot_mm_median\": 8.954449935240932,\n      \"longest_over_cuberoot_median\": 1.463418068797425,\n      \"scale_factor_median\": 0.0834531311295065\n    }\n  },\n  \"rows\": [\n    {\n      \"case\": \"imagecas__1_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 2986,\n      \"longest_vox\": 19.0,\n      \"ratio\": 1.3194420877633977,\n      \"voxel_mm\": 0.4,\n      \"split\": \"train\",\n      \"scale_factor\": 0.09694912284798558,\n      \"heart_half_extent_norm\": 0.921016667055863,\n      \"heart_cuberoot_mm\": 5.760010288047468,\n      \"heart_longest_mm\": 7.6000000000000005\n    },\n    {\n      \"case\": \"imagecas__2_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 3340,\n      \"longest_vox\": 20.0,\n      \"ratio\": 1.3379745111523942,\n      \"voxel_mm\": 0.45,\n      \"split\": \"train\",\n      \"scale_factor\": 0.09339529459425969,\n      \"heart_half_extent_norm\": 0.9339529459425968,\n      \"heart_cuberoot_mm\": 6.726585540294279,\n      \"heart_longest_mm\": 9.0\n    },\n    {\n      \"case\": \"imagecas__3_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 2916,\n      \"longest_vox\": 21.0,\n      \"ratio\": 1.469907891544019,\n      \"voxel_mm\": 0.38,\n      \"split\": \"train\",\n      \"scale_factor\": 0.09771876705308598,\n      \"heart_half_extent_norm\": 1.0260470540574027,\n      \"heart_cuberoot_mm\": 5.428911597731242,\n      \"heart_longest_mm\": 7.98\n    },\n    {\n      \"case\": \"imagecas__4_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 3278,\n      \"longest_vox\": 22.0,\n      \"ratio\": 1.480993086172109,\n      \"voxel_mm\": 0.5,\n      \"split\": \"train\",\n      \"scale_factor\": 0.0939804461025285,\n      \"heart_half_extent_norm\": 1.0337849071278133,\n      \"heart_cuberoot_mm\": 7.427448583457918,\n      \"heart_longest_mm\": 11.0\n    },\n    {\n      \"case\": \"imagecas__5_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 3026,\n      \"longest_vox\": 18.0,\n      \"ratio\": 1.2444655074446167,\n      \"voxel_mm\": 0.42,\n      \"split\": \"val\",\n      \"scale_factor\": 0.0965200438850734,\n      \"heart_half_extent_norm\": 0.8686803949656606,\n      \"heart_cuberoot_mm\": 6.074897178567601,\n      \"heart_longest_mm\": 7.56\n    },\n    {\n      \"case\": \"imagecas__6_mask\",\n      \"source\": \"imagecas\",\n      \"V\": 2996,\n      \"longest_vox\": 20.0,\n      \"ratio\": 1.3873394182437961,\n      \"voxel_mm\": 0.41,\n      \"split\": \"test\",\n      \"scale_factor\": 0.09684113754716377,\n      \"heart_half_extent_norm\": 0.9684113754716377,\n      \"heart_cuberoot_mm\": 5.910593970133284,\n      \"heart_longest_mm\": 8.2\n    },\n    {\n      \"case\": \"totalseg__s0001\",\n      \"source\": \"totalseg\",\n      \"V\": 5004,\n      \"longest_vox\": 23.0,\n      \"ratio\": 1.344689671245487,\n      \"voxel_mm\": 0.7,\n      \"split\": \"train\",\n      \"scale_factor\": 0.08162090106579938,\n      \"heart_half_extent_norm\": 0.9386403622566928,\n      \"heart_cuberoot_mm\": 11.973022731027417,\n      \"heart_longest_mm\": 16.099999999999998\n    },\n    {\n      \"case\": \"totalseg__s0002\",\n      \"source\": \"totalseg\",\n      \"V\": 2094,\n      \"longest_vox\": 17.0,\n      \"ratio\": 1.3287910540113785,\n      \"voxel_mm\": 0.9,\n      \"split\": \"val\",\n      \"scale_factor\": 0.10912265553744507,\n      \"heart_half_extent_norm\": 0.9275425720682832,\n      \"heart_cuberoot_mm\": 11.514225621712368,\n      \"heart_longest_mm\": 15.3\n    },\n    {\n      \"case\": \"whs3d__whs2008_ct_01\",\n      \"source\": \"whs3d\",\n      \"V\": 4040,\n      \"longest_vox\": 24.0,\n      \"ratio\": 1.5068989144109086,\n      \"voxel_mm\": 0.33,\n      \"split\": \"test\",\n      \"scale_factor\": 0.08765567334684642,\n      \"heart_half_extent_norm\": 1.051868080162157,\n      \"heart_cuberoot_mm\": 5.2558269995809,\n      \"heart_longest_mm\": 7.92\n    },\n    {\n      \"case\": \"whs3d__whs_mri_a001\",\n      \"source\": \"whs3d\",\n      \"V\": 3382,\n      \"longest_vox\": 19.0,\n      \"ratio\": 1.265792155424413,\n      \"voxel_mm\": 0.6,\n      \"split\": \"train\",\n      \"scale_factor\": 0.09300706739185324,\n      \"heart_half_extent_norm\": 0.8835671402226059,\n      \"heart_cuberoot_mm\": 9.0062179253889,\n      \"heart_longest_mm\": 11.4\n    },\n    {\n      \"case\": \"zenodo_hd__AAA\",\n      \"source\": \"zenodo_hd\",\n      \"V\": 4862,\n      \"longest_vox\": 26.0,\n      \"ratio\": 1.5347407686149543,\n      \"voxel_mm\": 0.55,\n      \"split\": \"train\",\n      \"scale_factor\": 0.08240789745754626,\n      \"heart_half_extent_norm\": 1.0713026669481014,\n      \"heart_cuberoot_mm\": 9.31753446082312,\n      \"heart_longest_mm\": 14.3\n    },\n    {\n      \"case\": \"zenodo_hd__BBB\",\n      \"source\": \"zenodo_hd\",\n      \"V\": 4510,\n      \"longest_vox\": 23.0,\n      \"ratio\": 1.3920953689798956,\n      \"voxel_mm\": 0.52,\n      \"split\": \"test\",\n      \"scale_factor\": 0.08449836480146673,\n      \"heart_half_extent_norm\": 0.9717311952168675,\n      \"heart_cuberoot_mm\": 8.591365409658744,\n      \"heart_longest_mm\": 11.96\n    }\n  ]\n}\n",
+ "parents": {
+  "files": {
+   "imagecas/901_mask/class_03.nii.gz": {
+    "sha256": "04d005e690a64c01cb678da114483c60a5a63d31b56795ee6453a627ae193de4"
+   },
+   "imagecas/901_mask/class_04.nii.gz": {
+    "sha256": "1c9e43082d4c52ca39bf966e50c0847019fc15a082bb1feb2959937c6d5fec42"
+   },
+   "imagecas/901_mask/class_05.nii.gz": {
+    "sha256": "3f6c47d83c5a53fdfb1dff95a8e8122a20ed2d7e00dcad33e95204a2376e4ff3"
+   },
+   "imagecas/901_mask/class_07.nii.gz": {
+    "sha256": "b10674ea98acac39e46fc19c24d0fccc6135d356dc61aa32f415779589cba220"
+   },
+   "imagecas/901_mask/class_09.nii.gz": {
+    "sha256": "cb489a5c9caec293c612909e070d746beecbec675df8145f46d060b6459b76e5"
+   },
+   "imagecas/901_mask/class_10.nii.gz": {
+    "sha256": "c5a69b4e787314c4fbb2f486889bc1305bac577b3ba8dd486a19b79a91afda00"
+   },
+   "imagecas/901_mask/class_13.nii.gz": {
+    "sha256": "519d689ebfc3a083c307b12e2bb895dd3c9d6888042b8cdc4403dd492d103cc7"
+   },
+   "imagecas/901_mask/class_14.nii.gz": {
+    "sha256": "9ada2e1400d02ed5c2d0a7a5c96a3d35034a0c6bbbab568e4d0dfecc3a7f1fb2"
+   },
+   "imagecas/901_mask/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"901_mask\",\n  \"source_dataset\": \"imagecas\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    13,\n    14\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    13\n  ],\n  \"aux_class_ids\": [\n    14\n  ],\n  \"loss_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    13,\n    14\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    13,\n    14\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    11,\n    12,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<masks>\",\n  \"written_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    13,\n    14\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\"\n  },\n  \"voxel_mm\": 0.6,\n  \"derived_classes\": {\n    \"14\": {\n      \"status\": \"written\",\n      \"rule\": \"closing(union(3, 4, 5, 7, 9, 10), ball r = 1.0 mm = 1.667 voxels)\",\n      \"children\": [\n        3,\n        4,\n        5,\n        7,\n        9,\n        10\n      ],\n      \"closing_radius_mm\": 1.0\n    }\n  },\n  \"after\": [\n    1,\n    2\n  ]\n}\n"
+   },
+   "whs3d/whs2008_ct_90/class_03.nii.gz": {
+    "sha256": "04d005e690a64c01cb678da114483c60a5a63d31b56795ee6453a627ae193de4"
+   },
+   "whs3d/whs2008_ct_90/class_04.nii.gz": {
+    "sha256": "1c9e43082d4c52ca39bf966e50c0847019fc15a082bb1feb2959937c6d5fec42"
+   },
+   "whs3d/whs2008_ct_90/class_05.nii.gz": {
+    "sha256": "3f6c47d83c5a53fdfb1dff95a8e8122a20ed2d7e00dcad33e95204a2376e4ff3"
+   },
+   "whs3d/whs2008_ct_90/class_07.nii.gz": {
+    "sha256": "b10674ea98acac39e46fc19c24d0fccc6135d356dc61aa32f415779589cba220"
+   },
+   "whs3d/whs2008_ct_90/class_09.nii.gz": {
+    "sha256": "cb489a5c9caec293c612909e070d746beecbec675df8145f46d060b6459b76e5"
+   },
+   "whs3d/whs2008_ct_90/class_10.nii.gz": {
+    "sha256": "c5a69b4e787314c4fbb2f486889bc1305bac577b3ba8dd486a19b79a91afda00"
+   },
+   "whs3d/whs2008_ct_90/class_11.nii.gz": {
+    "sha256": "a6bb4d7d8b4a483909211430114641a806a936b56b1836a2828c65c9ae6d07b8"
+   },
+   "whs3d/whs2008_ct_90/class_12.nii.gz": {
+    "sha256": "f96bd473addb994108ee9bbb8260775ce086fa94cde9d8fb021617fa7ea799bb"
+   },
+   "whs3d/whs2008_ct_90/class_14.nii.gz": {
+    "sha256": "9ada2e1400d02ed5c2d0a7a5c96a3d35034a0c6bbbab568e4d0dfecc3a7f1fb2"
+   },
+   "whs3d/whs2008_ct_90/class_15.nii.gz": {
+    "sha256": "2cbae8545c91b502cebdf36927dbfad6a75db9df5b5ebce7867d29682bc14fe6"
+   },
+   "whs3d/whs2008_ct_90/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"whs2008_ct_90\",\n  \"source_dataset\": \"whs3d\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    14,\n    15\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"aux_class_ids\": [\n    14,\n    15\n  ],\n  \"loss_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    14,\n    15\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    14,\n    15\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<masks>\",\n  \"written_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    14,\n    15\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\"\n  },\n  \"voxel_mm\": 0.6,\n  \"derived_classes\": {\n    \"14\": {\n      \"status\": \"written\",\n      \"rule\": \"closing(union(3, 4, 5, 7, 9, 10), ball r = 1.0 mm = 1.667 voxels)\",\n      \"children\": [\n        3,\n        4,\n        5,\n        7,\n        9,\n        10\n      ],\n      \"closing_radius_mm\": 1.0\n    },\n    \"15\": {\n      \"status\": \"written\",\n      \"rule\": \"union(11, 12)\",\n      \"children\": [\n        11,\n        12\n      ],\n      \"closing_radius_mm\": null\n    }\n  },\n  \"after\": [\n    1,\n    2\n  ]\n}\n"
+   },
+   "whs3d/whs2008_ct_91/class_03.nii.gz": {
+    "sha256": "04d005e690a64c01cb678da114483c60a5a63d31b56795ee6453a627ae193de4"
+   },
+   "whs3d/whs2008_ct_91/class_04.nii.gz": {
+    "sha256": "1c9e43082d4c52ca39bf966e50c0847019fc15a082bb1feb2959937c6d5fec42"
+   },
+   "whs3d/whs2008_ct_91/class_07.nii.gz": {
+    "sha256": "b10674ea98acac39e46fc19c24d0fccc6135d356dc61aa32f415779589cba220"
+   },
+   "whs3d/whs2008_ct_91/class_09.nii.gz": {
+    "sha256": "cb489a5c9caec293c612909e070d746beecbec675df8145f46d060b6459b76e5"
+   },
+   "whs3d/whs2008_ct_91/class_10.nii.gz": {
+    "sha256": "c5a69b4e787314c4fbb2f486889bc1305bac577b3ba8dd486a19b79a91afda00"
+   },
+   "whs3d/whs2008_ct_91/class_11.nii.gz": {
+    "sha256": "a6bb4d7d8b4a483909211430114641a806a936b56b1836a2828c65c9ae6d07b8"
+   },
+   "whs3d/whs2008_ct_91/class_12.nii.gz": {
+    "sha256": "f96bd473addb994108ee9bbb8260775ce086fa94cde9d8fb021617fa7ea799bb"
+   },
+   "whs3d/whs2008_ct_91/class_15.nii.gz": {
+    "sha256": "2cbae8545c91b502cebdf36927dbfad6a75db9df5b5ebce7867d29682bc14fe6"
+   },
+   "whs3d/whs2008_ct_91/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"whs2008_ct_91\",\n  \"source_dataset\": \"whs3d\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    7,\n    9,\n    10,\n    11,\n    12,\n    15\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"aux_class_ids\": [\n    15\n  ],\n  \"loss_class_ids\": [\n    3,\n    4,\n    7,\n    9,\n    10,\n    11,\n    12,\n    15\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    7,\n    9,\n    10,\n    11,\n    12,\n    15\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    5,\n    6,\n    8,\n    13,\n    14,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<masks>\",\n  \"written_class_ids\": [\n    3,\n    4,\n    7,\n    9,\n    10,\n    11,\n    12,\n    15\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"15\": \"Aorta\"\n  },\n  \"voxel_mm\": 0.6,\n  \"derived_classes\": {\n    \"14\": {\n      \"status\": \"unavailable\",\n      \"missing_children\": [\n        5\n      ]\n    },\n    \"15\": {\n      \"status\": \"written\",\n      \"rule\": \"union(11, 12)\",\n      \"children\": [\n        11,\n        12\n      ],\n      \"closing_radius_mm\": null\n    }\n  },\n  \"after\": [\n    1,\n    2\n  ]\n}\n"
+   }
+  },
+  "rows": [
+   {
+    "case": "901_mask",
+    "checks": {
+     "14": {
+      "added_fraction": 0.023586101952827798,
+      "contains_union": true,
+      "union_voxels": 3943,
+      "volume_mL": 0.8717759999999999,
+      "voxels": 4036
+     }
+    },
+    "derived": {
+     "14": {
+      "children": [
+       3,
+       4,
+       5,
+       7,
+       9,
+       10
+      ],
+      "closing_radius_mm": 1.0,
+      "rule": "closing(union(3, 4, 5, 7, 9, 10), ball r = 1.0 mm = 1.667 voxels)",
+      "status": "written"
+     }
+    },
+    "loss_class_ids": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     13,
+     14
+    ],
+    "source": "imagecas",
+    "status": "ok"
+   },
+   {
+    "case": "whs2008_ct_90",
+    "checks": {
+     "14": {
+      "added_fraction": 0.023586101952827798,
+      "contains_union": true,
+      "union_voxels": 3943,
+      "volume_mL": 0.8717759999999999,
+      "voxels": 4036
+     },
+     "15": {
+      "added_fraction": 0.0,
+      "contains_union": true,
+      "union_voxels": 662,
+      "volume_mL": 0.14299199999999998,
+      "voxels": 662
+     }
+    },
+    "derived": {
+     "14": {
+      "children": [
+       3,
+       4,
+       5,
+       7,
+       9,
+       10
+      ],
+      "closing_radius_mm": 1.0,
+      "rule": "closing(union(3, 4, 5, 7, 9, 10), ball r = 1.0 mm = 1.667 voxels)",
+      "status": "written"
+     },
+     "15": {
+      "children": [
+       11,
+       12
+      ],
+      "closing_radius_mm": null,
+      "rule": "union(11, 12)",
+      "status": "written"
+     }
+    },
+    "loss_class_ids": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15
+    ],
+    "source": "whs3d",
+    "status": "ok"
+   },
+   {
+    "case": "whs2008_ct_91",
+    "checks": {
+     "15": {
+      "added_fraction": 0.0,
+      "contains_union": true,
+      "union_voxels": 662,
+      "volume_mL": 0.14299199999999998,
+      "voxels": 662
+     }
+    },
+    "derived": {
+     "14": {
+      "missing_children": [
+       5
+      ],
+      "status": "unavailable"
+     },
+     "15": {
+      "children": [
+       11,
+       12
+      ],
+      "closing_radius_mm": null,
+      "rule": "union(11, 12)",
+      "status": "written"
+     }
+    },
+    "loss_class_ids": [
+     3,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     15
+    ],
+    "source": "whs3d",
+    "status": "ok"
+   }
+  ]
+ },
+ "whs3d_masks": {
+  "files": {
+   "whs3d/whs2008_ct_00/class_03.nii.gz": {
+    "sha256": "1ad3c9b6f076e7c6a54808f54b0f3c58a016854c431107394d7fc9f85ec4e247"
+   },
+   "whs3d/whs2008_ct_00/class_04.nii.gz": {
+    "sha256": "39d47ac9520ac9fd775a46d73d70922eb5ff8ac0ab9dd75e168f7f49432057b5"
+   },
+   "whs3d/whs2008_ct_00/class_05.nii.gz": {
+    "sha256": "c405c78bde3603e5470df349db2b12b39dceac515fad998eb918687dacc03c8e"
+   },
+   "whs3d/whs2008_ct_00/class_07.nii.gz": {
+    "sha256": "8de0f449906a85220e219520ddebab3ebd6edb5efc7483b1e8650cd943cfd8b2"
+   },
+   "whs3d/whs2008_ct_00/class_09.nii.gz": {
+    "sha256": "fd3c7a536861419641c2c352534b0d9e986b3e8c9722881f732bf184c6abd2a6"
+   },
+   "whs3d/whs2008_ct_00/class_10.nii.gz": {
+    "sha256": "def1f5472cf28e7b890154490461df1eee0b4a2ce8d8b73836ed31e2c061600a"
+   },
+   "whs3d/whs2008_ct_00/class_11.nii.gz": {
+    "sha256": "7c0f5e5bb67e3f7c50163aa2233eef2765ac97dadfa0de20adc75cb0e9782e3d"
+   },
+   "whs3d/whs2008_ct_00/class_12.nii.gz": {
+    "sha256": "cdab2f937cdd69b7e63c2a2aa0dfd244689d752e96f0bffb1c4e77b691352467"
+   },
+   "whs3d/whs2008_ct_00/d5_heart_mask.nii.gz": {
+    "sha256": "09120ac56dc335191b4d72e2a972546728fd172b90476314ea3578fec1e66b8e"
+   },
+   "whs3d/whs2008_ct_00/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"whs2008_ct_00\",\n  \"source_dataset\": \"whs3d\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"aux_class_ids\": [],\n  \"loss_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/whs3d/whs2008_ct_00\",\n  \"written_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    0.800000011920929,\n    0.800000011920929,\n    1.2000000476837158\n  ],\n  \"voxel_mm\": 0.11694915718951468,\n  \"cube_mm\": 29.938984240515758,\n  \"centre_mm\": [\n    9.200000137090683,\n    9.200000137090683,\n    13.200000524520874\n  ],\n  \"extent_mm\": [\n    14.400000214576721,\n    12.800000190734863,\n    27.600001096725464\n  ],\n  \"bbox_mm\": [\n    [\n      2.400000035762787,\n      3.200000047683716,\n      0.0\n    ],\n    [\n      16.00000023841858,\n      15.20000022649765,\n      26.400001049041748\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      3,\n      4,\n      0\n    ],\n    [\n      20,\n      19,\n      22\n    ]\n  ],\n  \"source_shape\": [\n    22,\n    24,\n    26\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    9.200000137090683,\n    9.200000137090683,\n    13.200000524520874\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"identity\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"union of classes {3, 4, 5, 7, 9, 10} (no closing)\",\n    \"voxels\": 473144\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      46,\n      195\n    ],\n    [\n      46,\n      209\n    ],\n    [\n      10,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      46,\n      195\n    ],\n    [\n      46,\n      209\n    ],\n    [\n      10,\n      255\n    ]\n  ],\n  \"source_subset\": \"2008_cct32\",\n  \"source_path\": \"<tmp>/oriented/WHS3D/2008_cct32/dataset00/image00_segby_all29.nii.gz\",\n  \"source_label_ids\": [\n    205,\n    420,\n    500,\n    550,\n    600,\n    820,\n    822,\n    850\n  ],\n  \"unmapped_source_labels\": [],\n  \"source_to_phase4\": {\n    \"205\": 10,\n    \"420\": 7,\n    \"500\": 9,\n    \"550\": 3,\n    \"600\": 4,\n    \"820\": 11,\n    \"822\": 12,\n    \"850\": 5\n  },\n  \"exclusive_branch\": true,\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"WHS3D label array with the whs3d_orientation flips applied to the array, affine kept\",\n      \"orientation_json\": \"<tmp>/oriented/WHS3D/2008_cct32/dataset00/image00_segby_all29.orientation.json\",\n      \"harmonize_flips\": {\n        \"flip_ap_axis1\": true,\n        \"flip_lr_axis0\": false,\n        \"flip_si_axis2\": false,\n        \"axcodes_header\": \"LPS\"\n      },\n      \"original_path\": \"<tmp>/input/WHS3D/2008_cct32/dataset00/image00_segby_all29.nii.gz\",\n      \"original_affine\": [\n        [\n          -0.800000011920929,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          -0.800000011920929,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          1.2000000476837158,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"input_index_to_original_index\": \"undo the listed flips: j_axis -> shape_axis - 1 - j_axis\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (a, b, c)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   },
+   "whs3d/whs2013_ct_a001/class_03.nii.gz": {
+    "sha256": "e7a13bee23cb18718a0ec5f6837231286b4d0d48e722396c45ada3c810fb0ab0"
+   },
+   "whs3d/whs2013_ct_a001/class_04.nii.gz": {
+    "sha256": "fe0e2e4f0fabf0b1cb3278a793bdd2084a0af5b0fa704304e56c0f6b1d3853d6"
+   },
+   "whs3d/whs2013_ct_a001/class_05.nii.gz": {
+    "sha256": "07401b59e38dc4fecbc9593550d9197f2fb9f361b62a6036cd05d4227c2d666e"
+   },
+   "whs3d/whs2013_ct_a001/class_07.nii.gz": {
+    "sha256": "eb67022bc436fb66e900b77700172682e0acf636dfcba86989a80f10a90e139e"
+   },
+   "whs3d/whs2013_ct_a001/class_09.nii.gz": {
+    "sha256": "63a5413d531fee0bfbc3e876ac11bf283577c16e23fffeb3d4f8cae702e58b99"
+   },
+   "whs3d/whs2013_ct_a001/class_10.nii.gz": {
+    "sha256": "8fa04b63b765ff38f6f52075444421fa3afd8dd6dcf5f94a8cd7eeffa2e1a77d"
+   },
+   "whs3d/whs2013_ct_a001/class_11.nii.gz": {
+    "sha256": "f5cef195810ac06dab73909f3ba96f401ee6f5dfb3153b96790014ce892e664c"
+   },
+   "whs3d/whs2013_ct_a001/class_12.nii.gz": {
+    "sha256": "e8501ae70aab294cf775d0ce54bdc72f760fefac2e2670186a9b9cc4c044e4c0"
+   },
+   "whs3d/whs2013_ct_a001/d5_heart_mask.nii.gz": {
+    "sha256": "e65a6115847673919f0e92ee7c61255da03974861ca19c6749250351cb18ecd6"
+   },
+   "whs3d/whs2013_ct_a001/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"whs2013_ct_a001\",\n  \"source_dataset\": \"whs3d\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"aux_class_ids\": [],\n  \"loss_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/whs3d/whs2013_ct_a001\",\n  \"written_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    0.8999999761581421,\n    0.8999999761581421,\n    1.0\n  ],\n  \"voxel_mm\": 0.09745762711864407,\n  \"cube_mm\": 24.949152542372882,\n  \"centre_mm\": [\n    10.349999725818634,\n    10.349999725818634,\n    11.0\n  ],\n  \"extent_mm\": [\n    16.199999570846558,\n    14.399999618530273,\n    23.0\n  ],\n  \"bbox_mm\": [\n    [\n      2.6999999284744263,\n      3.5999999046325684,\n      0.0\n    ],\n    [\n      17.999999523162842,\n      17.0999995470047,\n      22.0\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      3,\n      4,\n      0\n    ],\n    [\n      20,\n      19,\n      22\n    ]\n  ],\n  \"source_shape\": [\n    22,\n    24,\n    26\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    10.349999725818634,\n    10.349999725818634,\n    11.0\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"identity\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"union of classes {3, 4, 5, 7, 9, 10} (no closing)\",\n    \"voxels\": 860255\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      17,\n      219\n    ],\n    [\n      17,\n      238\n    ],\n    [\n      10,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      17,\n      219\n    ],\n    [\n      17,\n      238\n    ],\n    [\n      10,\n      255\n    ]\n  ],\n  \"source_subset\": \"ct30\",\n  \"source_path\": \"<tmp>/oriented/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz\",\n  \"source_label_ids\": [\n    205,\n    420,\n    500,\n    550,\n    600,\n    820,\n    822,\n    850\n  ],\n  \"unmapped_source_labels\": [],\n  \"source_to_phase4\": {\n    \"205\": 10,\n    \"420\": 7,\n    \"500\": 9,\n    \"550\": 3,\n    \"600\": 4,\n    \"820\": 11,\n    \"822\": 12,\n    \"850\": 5\n  },\n  \"exclusive_branch\": true,\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"WHS3D label array with the whs3d_orientation flips applied to the array, affine kept\",\n      \"orientation_json\": \"<tmp>/oriented/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.orientation.json\",\n      \"harmonize_flips\": {\n        \"flip_ap_axis1\": false,\n        \"flip_lr_axis0\": false,\n        \"flip_si_axis2\": false,\n        \"axcodes_header\": \"LAS\"\n      },\n      \"original_path\": \"<tmp>/input/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz\",\n      \"original_affine\": [\n        [\n          -0.8999999761581421,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.8999999761581421,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          1.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"input_index_to_original_index\": \"undo the listed flips: j_axis -> shape_axis - 1 - j_axis\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (a, b, c)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   },
+   "whs3d/whs_mri_a002/class_03.nii.gz": {
+    "sha256": "e765bd467922e9d0e4478e8bc2f65544b4b965f9212d8d2ad94d407395411cd6"
+   },
+   "whs3d/whs_mri_a002/class_04.nii.gz": {
+    "sha256": "fa0b8e363f1b7b35b54b426ac2dedc2859b9a13f6c23f77407e1721cdcadcab2"
+   },
+   "whs3d/whs_mri_a002/class_05.nii.gz": {
+    "sha256": "f74459a8bdf95052eaec3dc54707c3c09b3ea81370d1dc55bc2491134d54d91a"
+   },
+   "whs3d/whs_mri_a002/class_07.nii.gz": {
+    "sha256": "75a105a309b494f85d3bb03f67cda666c0ddbf3551cbb677abfe9f745d62cde6"
+   },
+   "whs3d/whs_mri_a002/class_09.nii.gz": {
+    "sha256": "e80019c7b1f2c2ca2965dc7565752da01f29b558f2d240234ffece1a85398a5a"
+   },
+   "whs3d/whs_mri_a002/class_10.nii.gz": {
+    "sha256": "07c0f298dca71df559bcb1d33daf587771228b30cbf0342241e33a52c31a1586"
+   },
+   "whs3d/whs_mri_a002/class_11.nii.gz": {
+    "sha256": "e02cd91394f150df0bfef20cf1b1c0126e412b4fb99c1362d8798777701c9728"
+   },
+   "whs3d/whs_mri_a002/class_12.nii.gz": {
+    "sha256": "bd84ef52327f42441346bec275ccb1938c767558e5a0ff289af36deea8e2c1fc"
+   },
+   "whs3d/whs_mri_a002/d5_heart_mask.nii.gz": {
+    "sha256": "8919f49d46f24cfaf6132fd21e77c23ea82bfa10bd0db501f45fd63cdac9b2e0"
+   },
+   "whs3d/whs_mri_a002/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"whs_mri_a002\",\n  \"source_dataset\": \"whs3d\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"visible_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"aux_class_ids\": [],\n  \"loss_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"input_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/whs3d/whs_mri_a002\",\n  \"written_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12\n  ],\n  \"written_class_names\": {\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"7\": \"LA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    1.0,\n    1.0,\n    1.100000023841858\n  ],\n  \"voxel_mm\": 0.10720339215407937,\n  \"cube_mm\": 27.44406839144432,\n  \"centre_mm\": [\n    11.5,\n    11.5,\n    12.100000262260437\n  ],\n  \"extent_mm\": [\n    18.0,\n    16.0,\n    25.300000548362732\n  ],\n  \"bbox_mm\": [\n    [\n      3.0,\n      4.0,\n      0.0\n    ],\n    [\n      20.0,\n      19.0,\n      24.200000524520874\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      3,\n      4,\n      0\n    ],\n    [\n      20,\n      19,\n      22\n    ]\n  ],\n  \"source_shape\": [\n    22,\n    24,\n    26\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    11.5,\n    11.5,\n    12.100000262260437\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"axis_perm_-z-x+y\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"union of classes {3, 4, 5, 7, 9, 10} (no closing)\",\n    \"voxels\": 879548\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      0,\n      245\n    ],\n    [\n      35,\n      239\n    ],\n    [\n      16,\n      239\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      0,\n      245\n    ],\n    [\n      35,\n      239\n    ],\n    [\n      16,\n      239\n    ]\n  ],\n  \"source_subset\": \"mri30\",\n  \"source_path\": \"<tmp>/oriented/WHS3D/mri-whsmasseg/a002_whsseg.nii.gz\",\n  \"source_label_ids\": [\n    205,\n    420,\n    500,\n    550,\n    600,\n    820,\n    822,\n    850\n  ],\n  \"unmapped_source_labels\": [],\n  \"source_to_phase4\": {\n    \"205\": 10,\n    \"420\": 7,\n    \"500\": 9,\n    \"550\": 3,\n    \"600\": 4,\n    \"820\": 11,\n    \"822\": 12,\n    \"850\": 5\n  },\n  \"exclusive_branch\": true,\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"WHS3D label array with the whs3d_orientation flips applied to the array, affine kept\",\n      \"orientation_json\": \"<tmp>/oriented/WHS3D/mri-whsmasseg/a002_whsseg.orientation.json\",\n      \"harmonize_flips\": {\n        \"flip_ap_axis1\": false,\n        \"flip_lr_axis0\": false,\n        \"flip_si_axis2\": false,\n        \"axcodes_header\": \"PSR\"\n      },\n      \"original_path\": \"<tmp>/input/WHS3D/mri-whsmasseg/a002_whsseg.nii.gz\",\n      \"original_affine\": [\n        [\n          0.0,\n          0.0,\n          1.100000023841858,\n          0.0\n        ],\n        [\n          -1.0,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          1.0,\n          0.0,\n          0.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"input_index_to_original_index\": \"undo the listed flips: j_axis -> shape_axis - 1 - j_axis\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (255 - b, c, 255 - a)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   }
+  },
+  "rows": {
+   "2008_cct32/dataset00/image00_segby_all29.nii.gz": {
+    "case": "whs2008_ct_00",
+    "checks": {
+     "out_multi_voxels": 0,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "10": {
+       "centroid_offset_mm": 0.033898069028051765,
+       "out_voxels": 178593,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 372,
+       "vanished": false,
+       "volume_ratio": 0.9998884034791301
+      },
+      "11": {
+       "centroid_offset_mm": 0.10018031752895047,
+       "out_voxels": 54897,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 116,
+       "vanished": false,
+       "volume_ratio": 0.9856453138930271
+      },
+      "12": {
+       "centroid_offset_mm": 0.1727039561920253,
+       "out_voxels": 24462,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9097749478700186
+      },
+      "3": {
+       "centroid_offset_mm": 0.009585683833738154,
+       "out_voxels": 63370,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9704537388738873
+      },
+      "4": {
+       "centroid_offset_mm": 0.03992226259293887,
+       "out_voxels": 67659,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 144,
+       "vanished": false,
+       "volume_ratio": 0.9785727577139215
+      },
+      "5": {
+       "centroid_offset_mm": 0.0986458573349323,
+       "out_voxels": 25064,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9321641441179848
+      },
+      "7": {
+       "centroid_offset_mm": 0.03339368277981691,
+       "out_voxels": 63726,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9759055541025302
+      },
+      "9": {
+       "centroid_offset_mm": 0.008278891665083148,
+       "out_voxels": 74732,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 160,
+       "vanished": false,
+       "volume_ratio": 0.9727845430250093
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 0
+    },
+    "d5_heart_voxels": 473144,
+    "observed": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "subset": "2008_cct32",
+    "voxel_mm": 0.11694915718951468
+   },
+   "2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz": {
+    "case": "whs2013_ct_a001",
+    "checks": {
+     "out_multi_voxels": 0,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "10": {
+       "centroid_offset_mm": 0.041662226977949794,
+       "out_voxels": 324386,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 372,
+       "vanished": false,
+       "volume_ratio": 0.9965100106497714
+      },
+      "11": {
+       "centroid_offset_mm": 0.0873600849500771,
+       "out_voxels": 98608,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 116,
+       "vanished": false,
+       "volume_ratio": 0.9714415264641292
+      },
+      "12": {
+       "centroid_offset_mm": 0.14440297230917523,
+       "out_voxels": 45078,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9198968156514036
+      },
+      "3": {
+       "centroid_offset_mm": 0.018123118615834495,
+       "out_voxels": 114866,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9651950650066667
+      },
+      "4": {
+       "centroid_offset_mm": 0.03705677628858861,
+       "out_voxels": 123507,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 144,
+       "vanished": false,
+       "volume_ratio": 0.9801478327375824
+      },
+      "5": {
+       "centroid_offset_mm": 0.07420288576213388,
+       "out_voxels": 44732,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9128360698726338
+      },
+      "7": {
+       "centroid_offset_mm": 0.03399138097257717,
+       "out_voxels": 116066,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9752784149797484
+      },
+      "9": {
+       "centroid_offset_mm": 0.00192366856866572,
+       "out_voxels": 136698,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 160,
+       "vanished": false,
+       "volume_ratio": 0.9763480903560594
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 0
+    },
+    "d5_heart_voxels": 860255,
+    "observed": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "subset": "ct30",
+    "voxel_mm": 0.09745762711864407
+   },
+   "mri-whsmasseg/a002_whsseg.nii.gz": {
+    "case": "whs_mri_a002",
+    "checks": {
+     "out_multi_voxels": 0,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "10": {
+       "centroid_offset_mm": 0.030153630609756506,
+       "out_voxels": 332963,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 372,
+       "vanished": false,
+       "volume_ratio": 1.0025035617630533
+      },
+      "11": {
+       "centroid_offset_mm": 0.09286115962872174,
+       "out_voxels": 101328,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 116,
+       "vanished": false,
+       "volume_ratio": 0.9783727988300223
+      },
+      "12": {
+       "centroid_offset_mm": 0.16044306095742314,
+       "out_voxels": 45661,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9132512594558209
+      },
+      "3": {
+       "centroid_offset_mm": 0.02102662637865043,
+       "out_voxels": 117174,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9649953835340681
+      },
+      "4": {
+       "centroid_offset_mm": 0.03903897301883041,
+       "out_voxels": 126066,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 144,
+       "vanished": false,
+       "volume_ratio": 0.9805468962351808
+      },
+      "5": {
+       "centroid_offset_mm": 0.08312228324787543,
+       "out_voxels": 46532,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 56,
+       "vanished": false,
+       "volume_ratio": 0.9306718557411852
+      },
+      "7": {
+       "centroid_offset_mm": 0.03795043353886098,
+       "out_voxels": 118469,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 136,
+       "vanished": false,
+       "volume_ratio": 0.9756604544685469
+      },
+      "9": {
+       "centroid_offset_mm": 0.01652981395260147,
+       "out_voxels": 138344,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 160,
+       "vanished": false,
+       "volume_ratio": 0.9684411485371461
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 0
+    },
+    "d5_heart_voxels": 879548,
+    "observed": [
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11,
+     12
+    ],
+    "subset": "mri30",
+    "voxel_mm": 0.10720339215407937
+   }
+  }
+ },
+ "whs3d_orientation": {
+  "files": {
+   "WHS3D/2008_cct32/dataset00/image00_segby_all29.nii.gz": {
+    "sha256": "0d921c151b8c7ac1428a6ef1d545c9afa3bf264c38a62153d2448199148435c1"
+   },
+   "WHS3D/2008_cct32/dataset00/image00_segby_all29.orientation.json": {
+    "text": "{\n  \"case_id\": \"whs2008_ct_00\",\n  \"subset\": \"2008_cct32\",\n  \"source_path\": \"<tmp>/input/WHS3D/2008_cct32/dataset00/image00_segby_all29.nii.gz\",\n  \"dest_path\": \"<tmp>/oriented/WHS3D/2008_cct32/dataset00/image00_segby_all29.nii.gz\",\n  \"dest_is_symlink\": false,\n  \"flip_ap_axis1\": true,\n  \"flip_lr_axis0\": false,\n  \"flip_si_axis2\": false,\n  \"layout_ok\": true,\n  \"skip_flip_reason\": \"\",\n  \"la_lv_on_si\": 5.0,\n  \"axcodes_header\": \"LPS\",\n  \"shape\": [\n    22,\n    24,\n    26\n  ],\n  \"zooms\": [\n    0.800000011920929,\n    0.800000011920929,\n    1.2000000476837158\n  ],\n  \"ap_before\": -10.0,\n  \"lr_before\": 10.0,\n  \"si_before\": 6.0,\n  \"ap_after\": 10.0,\n  \"lr_after\": 10.0,\n  \"si_after\": 6.0,\n  \"rule\": \"if LPS/LAS: flip axis1 if RV.y-LA.y<=0, flip axis0 if LV.x-RA.x<=0; never flip SI; PSR/other layouts: do not flip\"\n}\n"
+   },
+   "WHS3D/2008_cct32/dataset01/image01_segby_all29.nii.gz": {
+    "sha256": "b4730f83eaf85ab6a300616cd0533a48b4d1979499851d5a46a86a8f23917b02"
+   },
+   "WHS3D/2008_cct32/dataset01/image01_segby_all29.orientation.json": {
+    "text": "{\n  \"case_id\": \"whs2008_ct_01\",\n  \"subset\": \"2008_cct32\",\n  \"source_path\": \"<tmp>/input/WHS3D/2008_cct32/dataset01/image01_segby_all29.nii.gz\",\n  \"dest_path\": \"<tmp>/oriented/WHS3D/2008_cct32/dataset01/image01_segby_all29.nii.gz\",\n  \"dest_is_symlink\": false,\n  \"flip_ap_axis1\": true,\n  \"flip_lr_axis0\": true,\n  \"flip_si_axis2\": false,\n  \"layout_ok\": true,\n  \"skip_flip_reason\": \"\",\n  \"la_lv_on_si\": 5.0,\n  \"axcodes_header\": \"LPS\",\n  \"shape\": [\n    22,\n    24,\n    26\n  ],\n  \"zooms\": [\n    0.800000011920929,\n    0.800000011920929,\n    1.2000000476837158\n  ],\n  \"ap_before\": -10.0,\n  \"lr_before\": -10.0,\n  \"si_before\": 6.0,\n  \"ap_after\": 10.0,\n  \"lr_after\": 10.0,\n  \"si_after\": 6.0,\n  \"rule\": \"if LPS/LAS: flip axis1 if RV.y-LA.y<=0, flip axis0 if LV.x-RA.x<=0; never flip SI; PSR/other layouts: do not flip\"\n}\n"
+   },
+   "WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz": {
+    "link": "../../../input/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz"
+   },
+   "WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.orientation.json": {
+    "text": "{\n  \"case_id\": \"whs2013_ct_a001\",\n  \"subset\": \"ct30\",\n  \"source_path\": \"<tmp>/input/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz\",\n  \"dest_path\": \"<tmp>/oriented/WHS3D/2013_left_atrium_seg_challenge_ct30/a001_whs.nii.gz\",\n  \"dest_is_symlink\": true,\n  \"flip_ap_axis1\": false,\n  \"flip_lr_axis0\": false,\n  \"flip_si_axis2\": false,\n  \"layout_ok\": true,\n  \"skip_flip_reason\": \"\",\n  \"la_lv_on_si\": 5.0,\n  \"axcodes_header\": \"LAS\",\n  \"shape\": [\n    22,\n    24,\n    26\n  ],\n  \"zooms\": [\n    0.8999999761581421,\n    0.8999999761581421,\n    1.0\n  ],\n  \"ap_before\": 10.0,\n  \"lr_before\": 10.0,\n  \"si_before\": 6.0,\n  \"ap_after\": 10.0,\n  \"lr_after\": 10.0,\n  \"si_after\": 6.0,\n  \"rule\": \"if LPS/LAS: flip axis1 if RV.y-LA.y<=0, flip axis0 if LV.x-RA.x<=0; never flip SI; PSR/other layouts: do not flip\"\n}\n"
+   },
+   "WHS3D/mri-whsmasseg/a002_whsseg.nii.gz": {
+    "link": "../../../input/WHS3D/mri-whsmasseg/a002_whsseg.nii.gz"
+   },
+   "WHS3D/mri-whsmasseg/a002_whsseg.orientation.json": {
+    "text": "{\n  \"case_id\": \"whs_mri_a002\",\n  \"subset\": \"mri30\",\n  \"source_path\": \"<tmp>/input/WHS3D/mri-whsmasseg/a002_whsseg.nii.gz\",\n  \"dest_path\": \"<tmp>/oriented/WHS3D/mri-whsmasseg/a002_whsseg.nii.gz\",\n  \"dest_is_symlink\": true,\n  \"flip_ap_axis1\": false,\n  \"flip_lr_axis0\": false,\n  \"flip_si_axis2\": false,\n  \"layout_ok\": false,\n  \"skip_flip_reason\": \"axcodes=PSR is not LPS/LAS; sign flips would hit the wrong axes\",\n  \"la_lv_on_si\": 5.0,\n  \"axcodes_header\": \"PSR\",\n  \"shape\": [\n    22,\n    24,\n    26\n  ],\n  \"zooms\": [\n    1.0,\n    1.0,\n    1.100000023841858\n  ],\n  \"ap_before\": -10.0,\n  \"lr_before\": 10.0,\n  \"si_before\": 6.0,\n  \"ap_after\": -10.0,\n  \"lr_after\": 10.0,\n  \"si_after\": 6.0,\n  \"rule\": \"if LPS/LAS: flip axis1 if RV.y-LA.y<=0, flip axis0 if LV.x-RA.x<=0; never flip SI; PSR/other layouts: do not flip\"\n}\n"
+   },
+   "WHS3D/result_mas/image03_mas.nii.gz": {
+    "link": "../../../input/WHS3D/result_mas/image03_mas.nii.gz"
+   },
+   "WHS3D/result_mas/image03_mas.orientation.json": {
+    "text": "{\n  \"case_id\": \"whs_result_mas_03\",\n  \"subset\": \"result_mas\",\n  \"source_path\": \"<tmp>/input/WHS3D/result_mas/image03_mas.nii.gz\",\n  \"dest_path\": \"<tmp>/oriented/WHS3D/result_mas/image03_mas.nii.gz\",\n  \"dest_is_symlink\": true,\n  \"flip_ap_axis1\": false,\n  \"flip_lr_axis0\": false,\n  \"flip_si_axis2\": false,\n  \"layout_ok\": true,\n  \"skip_flip_reason\": \"\",\n  \"la_lv_on_si\": 5.0,\n  \"axcodes_header\": \"LAS\",\n  \"shape\": [\n    22,\n    24,\n    26\n  ],\n  \"zooms\": [\n    0.8999999761581421,\n    0.8999999761581421,\n    1.0\n  ],\n  \"ap_before\": 10.0,\n  \"lr_before\": 10.0,\n  \"si_before\": null,\n  \"ap_after\": 10.0,\n  \"lr_after\": 10.0,\n  \"si_after\": null,\n  \"rule\": \"if LPS/LAS: flip axis1 if RV.y-LA.y<=0, flip axis0 if LV.x-RA.x<=0; never flip SI; PSR/other layouts: do not flip\"\n}\n"
+   }
+  },
+  "rows": [
+   {
+    "ap_after": 10.0,
+    "ap_before": -10.0,
+    "axcodes": "LPS",
+    "case_id": "whs2008_ct_00",
+    "flip_ap": true,
+    "flip_lr": false,
+    "la_lv_on_si": 5.0,
+    "layout_ok": true,
+    "lr_after": 10.0,
+    "lr_before": 10.0,
+    "si_after": 6.0,
+    "si_before": 6.0,
+    "subset": "2008_cct32"
+   },
+   {
+    "ap_after": 10.0,
+    "ap_before": -10.0,
+    "axcodes": "LPS",
+    "case_id": "whs2008_ct_01",
+    "flip_ap": true,
+    "flip_lr": true,
+    "la_lv_on_si": 5.0,
+    "layout_ok": true,
+    "lr_after": 10.0,
+    "lr_before": -10.0,
+    "si_after": 6.0,
+    "si_before": 6.0,
+    "subset": "2008_cct32"
+   },
+   {
+    "ap_after": 10.0,
+    "ap_before": 10.0,
+    "axcodes": "LAS",
+    "case_id": "whs2013_ct_a001",
+    "flip_ap": false,
+    "flip_lr": false,
+    "la_lv_on_si": 5.0,
+    "layout_ok": true,
+    "lr_after": 10.0,
+    "lr_before": 10.0,
+    "si_after": 6.0,
+    "si_before": 6.0,
+    "subset": "ct30"
+   },
+   {
+    "ap_after": -10.0,
+    "ap_before": -10.0,
+    "axcodes": "PSR",
+    "case_id": "whs_mri_a002",
+    "flip_ap": false,
+    "flip_lr": false,
+    "la_lv_on_si": 5.0,
+    "layout_ok": false,
+    "lr_after": 10.0,
+    "lr_before": 10.0,
+    "si_after": 6.0,
+    "si_before": 6.0,
+    "subset": "mri30"
+   },
+   {
+    "ap_after": 10.0,
+    "ap_before": 10.0,
+    "axcodes": "LAS",
+    "case_id": "whs_result_mas_03",
+    "flip_ap": false,
+    "flip_lr": false,
+    "la_lv_on_si": 5.0,
+    "layout_ok": true,
+    "lr_after": 10.0,
+    "lr_before": 10.0,
+    "si_after": null,
+    "si_before": null,
+    "subset": "result_mas"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+# The tokenizer of the simulated fragments: ImageCAS only, its ten slots without the derived heart (14); trained from
+# random initialization on eight GPUs for 198,000 optimizer steps (about 7,920 epochs) or four days 23 hours.
+# Only the differences from tokenizer.yaml are listed; model.tokenizer is listed in full, since a later --config
+# replaces it as a whole.  The training command of the simulated fragments reads both files.  It shards the training
+# cases over the GPUs itself (hence use_distributed_sampler: false) and builds its own checkpoints and logger (best
+# on val/exclusive_iou, and one every 550 steps), in place of those of tokenizer.yaml.
+# The split is the ImageCAS part of split_v1.json, in the same order.
+# Per-slot lists follow the slot order: 3 RA, 4 RV, 5 PA, 6 PV, 7 LA, 8 LAA, 9 LV, 10 Myo, 13 coronary arteries,
+# 15 aorta (auxiliary parent).
+trainer:
+  max_epochs: 7920
+  max_steps: 198000
+  max_time: {days: 4, hours: 23}
+  check_val_every_n_epoch: 22
+  use_distributed_sampler: false
+  default_root_dir: outputs/tokenizer_simulated_fragments
+model:
+  tokenizer:
+    slot_ids: [3, 4, 5, 6, 7, 8, 9, 10, 13, 15]
+    latent_tokens: 384
+    dim: 768
+    num_heads: 12
+    dim_head: 64
+    bottleneck_dim: 192
+    encoder_depth: 11
+    decoder_depth: 2
+    processor_depth: 0
+    processor_mask_absent: false
+    adapter_slot_ids: [6, 8, 13]
+    encoder_adapter_hidden_dim: 256
+    decoder_adapter_hidden_dim: 256
+    fourier_dim: 48
+    head_hidden_dim: 64
+    codec_tokens: 96
+    codec_dim: 96
+    input_dim: 3
+    grad_checkpointing: true
+  warmup_epochs: 528
+  max_epochs: 7920
+  sdf_clamp: [0.9, 0.9, 0.8, 0.38, 0.9, 0.38, 0.9, 0.8, 0.42, 0.9]
+  slot_weight: [1.0, 1.0, 1.0, 2.5, 1.0, 2.5, 1.0, 1.0, 5.0, 0.5]
+  asymmetric_alpha: [0.0, 0.0, 0.0, 0.25, 0.0, 0.25, 0.0, 0.0, 0.8, 0.0]
+  structure_ids: [3, 4, 5, 6, 7, 8, 9, 10, 13]
+data:
+  slot_ids: [3, 4, 5, 6, 7, 8, 9, 10, 13, 15]
+  near_fraction: [0.5, 0.5, 0.5, 0.58, 0.5, 0.58, 0.5, 0.5, 0.7, 0.5]
+  volume_fraction: [0.25, 0.25, 0.25, 0.18, 0.25, 0.18, 0.25, 0.25, 0.1, 0.25]
+  datasets: [imagecas]
+  excluded_slots: {imagecas: [14]}
+  repeat: {}
+  num_workers: 4

@@ -1,0 +1,10 @@
+# Holdout of the chambers: RA, RV, PA, LA, LV and Myo of the ImageCAS cases are withheld from training and
+# validation; checkpoint selection scores the completion of these structures on the first 203 validation cases.
+# Given after a variant, e.g. holdout of GH (regression):
+#   --config gestaltheart.yaml --config regression.yaml --config holdout_chambers.yaml
+data:
+  holdout: chambers
+selection:
+  max_cases: 203
+  cases_per_dataset: null
+  target_slots: [3, 4, 5, 7, 9, 10]

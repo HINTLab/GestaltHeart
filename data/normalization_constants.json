@@ -1,0 +1,13 @@
+{
+ "k": 1.7364649223744872,
+ "c": 0.008519031869804,
+ "fit_on": "ImageCAS training cases of split_v1.json",
+ "n_fit": 798,
+ "note": "The constants of the paper. Refitting them on the masks of this release gives k = 1.736507: the ImageCAS masks were processed again (full-resolution coronary arteries) after the fit, and the constants were kept.",
+ "definitions": {
+  "k": "median over fit cases of heart longest edge (marching-cubes vertices, voxels) / V^(1/3)",
+  "scale_factor": "2 * 0.98 / (k * V^(1/3))",
+  "c": "median over fit cases of scale_factor (normalized length per voxel)",
+  "heart": "d5_heart_mask.nii.gz"
+ }
+}

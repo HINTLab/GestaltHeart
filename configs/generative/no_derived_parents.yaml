@@ -1,0 +1,5 @@
+# Without derived parents: trained on the latents without them ($LATENTS_NO_PARENTS of scripts/env.sh), so without
+# the parent rules and without coarse-to-fine rows.
+examples:
+  mixture: {varlen_joint: 1.0}
+  parent_rules: false

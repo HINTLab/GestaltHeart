@@ -1,0 +1,4 @@
+# GH (joint-only): every observed slot is a target, no condition; without isolation of the inactive slots.
+model: {isolate_inactive: false}
+examples:
+  mixture: {joint: 1.0}

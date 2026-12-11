@@ -1,0 +1,412 @@
+{
+ "schema": "bare_g_grids_v1",
+ "step": 0.008917387570418255,
+ "quantile": 99.5,
+ "n_train_cases": 1618,
+ "rule": "one decode grid per structure c, shared by generated and reference shapes: the cube [-R_c, R_c]^3 with R_c the 99.5th percentile, over the training cases that annotate c, of the largest absolute surface coordinate; voxel size = the median training scale factor; query = (voxel - shifts) * step",
+ "grids": {
+  "1": {
+   "radius": 1.8522246428589844,
+   "size": 416,
+   "shifts": [
+    207.5,
+    207.5,
+    207.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 548,
+   "max_train": 1.9659997026010856,
+   "train_beyond_radius": 3
+  },
+  "2": {
+   "radius": 1.826173018783521,
+   "size": 410,
+   "shifts": [
+    204.5,
+    204.5,
+    204.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 663,
+   "max_train": 3.5126786336163054,
+   "train_beyond_radius": 4
+  },
+  "3": {
+   "radius": 1.081118607204705,
+   "size": 243,
+   "shifts": [
+    121.0,
+    121.0,
+    121.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 910,
+   "max_train": 1.1104454032554962,
+   "train_beyond_radius": 5
+  },
+  "4": {
+   "radius": 0.8661321373548684,
+   "size": 195,
+   "shifts": [
+    97.0,
+    97.0,
+    97.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 950,
+   "max_train": 0.9392264129373286,
+   "train_beyond_radius": 5
+  },
+  "5": {
+   "radius": 1.307407793673163,
+   "size": 294,
+   "shifts": [
+    146.5,
+    146.5,
+    146.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 910,
+   "max_train": 1.4335210622181702,
+   "train_beyond_radius": 5
+  },
+  "6": {
+   "radius": 1.7631660992929792,
+   "size": 396,
+   "shifts": [
+    197.5,
+    197.5,
+    197.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 1414,
+   "max_train": 2.9781643112689427,
+   "train_beyond_radius": 8
+  },
+  "7": {
+   "radius": 0.9293113401300092,
+   "size": 209,
+   "shifts": [
+    104.0,
+    104.0,
+    104.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 910,
+   "max_train": 1.008697992478873,
+   "train_beyond_radius": 5
+  },
+  "8": {
+   "radius": 0.9857016330243131,
+   "size": 222,
+   "shifts": [
+    110.5,
+    110.5,
+    110.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 1339,
+   "max_train": 1.0283617517667492,
+   "train_beyond_radius": 7
+  },
+  "9": {
+   "radius": 0.9488523978044586,
+   "size": 213,
+   "shifts": [
+    106.0,
+    106.0,
+    106.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 950,
+   "max_train": 1.0582161331239304,
+   "train_beyond_radius": 5
+  },
+  "10": {
+   "radius": 1.0253190526309892,
+   "size": 230,
+   "shifts": [
+    114.5,
+    114.5,
+    114.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 950,
+   "max_train": 1.1376549957338096,
+   "train_beyond_radius": 5
+  },
+  "11": {
+   "radius": 1.6610492821282525,
+   "size": 373,
+   "shifts": [
+    186.0,
+    186.0,
+    186.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 112,
+   "max_train": 1.6723260236001367,
+   "train_beyond_radius": 1
+  },
+  "12": {
+   "radius": 1.6624459004597985,
+   "size": 373,
+   "shifts": [
+    186.0,
+    186.0,
+    186.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 112,
+   "max_train": 1.674344853785469,
+   "train_beyond_radius": 1
+  },
+  "13": {
+   "radius": 1.021449059275119,
+   "size": 230,
+   "shifts": [
+    114.5,
+    114.5,
+    114.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 798,
+   "max_train": 1.1174568847260695,
+   "train_beyond_radius": 4
+  },
+  "14": {
+   "radius": 1.5479241468644458,
+   "size": 348,
+   "shifts": [
+    173.5,
+    173.5,
+    173.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 1578,
+   "max_train": 2.4644018577800946,
+   "train_beyond_radius": 8
+  },
+  "15": {
+   "radius": 2.31876309484472,
+   "size": 521,
+   "shifts": [
+    260.0,
+    260.0,
+    260.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 1578,
+   "max_train": 3.5126786336163054,
+   "train_beyond_radius": 8
+  },
+  "16": {
+   "radius": 0.8039947867586675,
+   "size": 181,
+   "shifts": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.8072541441095665,
+   "train_beyond_radius": 1
+  },
+  "17": {
+   "radius": 1.026546057485751,
+   "size": 231,
+   "shifts": [
+    115.0,
+    115.0,
+    115.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 1.044820440819353,
+   "train_beyond_radius": 1
+  },
+  "18": {
+   "radius": 0.9731091297851769,
+   "size": 219,
+   "shifts": [
+    109.0,
+    109.0,
+    109.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.9750505744019228,
+   "train_beyond_radius": 1
+  },
+  "19": {
+   "radius": 0.5985598204467424,
+   "size": 135,
+   "shifts": [
+    67.0,
+    67.0,
+    67.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.5985868017073559,
+   "train_beyond_radius": 1
+  },
+  "20": {
+   "radius": 0.6456336261903317,
+   "size": 145,
+   "shifts": [
+    72.0,
+    72.0,
+    72.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.6461319404820655,
+   "train_beyond_radius": 1
+  },
+  "21": {
+   "radius": 0.431965433026867,
+   "size": 97,
+   "shifts": [
+    48.0,
+    48.0,
+    48.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.4360104136873595,
+   "train_beyond_radius": 1
+  },
+  "22": {
+   "radius": 0.9942783826739399,
+   "size": 223,
+   "shifts": [
+    111.0,
+    111.0,
+    111.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 1.013429346159541,
+   "train_beyond_radius": 1
+  },
+  "23": {
+   "radius": 0.9828759933571791,
+   "size": 221,
+   "shifts": [
+    110.0,
+    110.0,
+    110.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.997598104976371,
+   "train_beyond_radius": 1
+  },
+  "24": {
+   "radius": 0.8527276661074897,
+   "size": 192,
+   "shifts": [
+    95.5,
+    95.5,
+    95.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.8579807397112456,
+   "train_beyond_radius": 1
+  },
+  "25": {
+   "radius": 0.9541839361697562,
+   "size": 215,
+   "shifts": [
+    107.0,
+    107.0,
+    107.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.9584949305048697,
+   "train_beyond_radius": 1
+  },
+  "26": {
+   "radius": 0.891580358820048,
+   "size": 200,
+   "shifts": [
+    99.5,
+    99.5,
+    99.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.8956610269943753,
+   "train_beyond_radius": 1
+  },
+  "27": {
+   "radius": 0.8646075736626516,
+   "size": 194,
+   "shifts": [
+    96.5,
+    96.5,
+    96.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.8672986283338733,
+   "train_beyond_radius": 1
+  },
+  "28": {
+   "radius": 0.7212415686867745,
+   "size": 162,
+   "shifts": [
+    80.5,
+    80.5,
+    80.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.72233449647144,
+   "train_beyond_radius": 1
+  },
+  "29": {
+   "radius": 0.9481811671936705,
+   "size": 213,
+   "shifts": [
+    106.0,
+    106.0,
+    106.0
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.9543967133679482,
+   "train_beyond_radius": 1
+  },
+  "30": {
+   "radius": 0.7577761374258275,
+   "size": 170,
+   "shifts": [
+    84.5,
+    84.5,
+    84.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.7647103699331164,
+   "train_beyond_radius": 1
+  },
+  "31": {
+   "radius": 0.7572396010783794,
+   "size": 170,
+   "shifts": [
+    84.5,
+    84.5,
+    84.5
+   ],
+   "step": 0.008917387570418255,
+   "n_train": 40,
+   "max_train": 0.7598769327207857,
+   "train_beyond_radius": 1
+  }
+ }
+}

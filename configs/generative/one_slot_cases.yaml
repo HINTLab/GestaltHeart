@@ -1,0 +1,4 @@
+# Cases with one observed structure are kept (the design LRP_bridgeM_n40 of the cutting co-occurrence); such a row is
+# a target without condition.
+data:
+  min_observed: 1

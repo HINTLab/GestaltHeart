@@ -1,0 +1,27 @@
+# data and run outputs: the default workspace is the root of the code
+/dataset/
+/datasets/
+/outputs/
+/data/masks/
+/data/points/
+/data/latents*/
+/data/checks/
+/data/whs3d_oriented/
+/data/silver_chambers/
+
+# model weights; the weights and the outputs of the Quick start
+*.ckpt
+*.pt
+*.pth
+/weights/
+/hearts/
+/completed/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# editors and operating systems
+.DS_Store
+.idea/
+.vscode/

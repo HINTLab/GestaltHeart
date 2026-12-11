@@ -1,0 +1,3420 @@
+{
+ "blood_pools": {
+  "three": {
+   "error": "only 3 enclosed cavities"
+  },
+  "tie": {
+   "filled": {
+    "dtype": "bool",
+    "nonzero": 6336,
+    "sha256": "584dc5c18f8d3257d18f340fefe5d8fe1ab910edf32cb683b0a1c7c31f7db0bf",
+    "shape": [
+     48,
+     12,
+     12
+    ]
+   },
+   "info": {
+    "leftover_components": 0,
+    "leftover_voxels_max": 0,
+    "leftover_voxels_total": 0,
+    "n_enclosed_components": 4,
+    "top4_assigned": [
+     "LV",
+     "RV",
+     "LA",
+     "RA"
+    ],
+    "top4_voxels": [
+     900,
+     900,
+     900,
+     900
+    ],
+    "top4_wall_contact_fraction": [
+     {
+      "LA": 0.0,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.0
+     },
+     {
+      "LA": 0.0,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.0
+     },
+     {
+      "LA": 0.0,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.0
+     },
+     {
+      "LA": 0.0,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.0
+     }
+    ]
+   },
+   "names": [
+    "LV",
+    "RV",
+    "LA",
+    "RA"
+   ],
+   "pools": {
+    "LA": {
+     "dtype": "bool",
+     "nonzero": 900,
+     "sha256": "cca699cbc47fe9ecd458e2f68b48ffda2368b014dad7c9a49944e1bf47d59e78",
+     "shape": [
+      48,
+      12,
+      12
+     ]
+    },
+    "LV": {
+     "dtype": "bool",
+     "nonzero": 900,
+     "sha256": "15d70fb394c8b47a33f3cba56669dbfa14875a5c09308cb3b9fb745e1a90074c",
+     "shape": [
+      48,
+      12,
+      12
+     ]
+    },
+    "RA": {
+     "dtype": "bool",
+     "nonzero": 900,
+     "sha256": "fffd8ae6bce01bafba56863966682edc68d4ca936848766eca085de7f488f812",
+     "shape": [
+      48,
+      12,
+      12
+     ]
+    },
+    "RV": {
+     "dtype": "bool",
+     "nonzero": 900,
+     "sha256": "ed4cd1fd0fb66da6e2ec7f96313c39f6f8af6b9d5765cd61f95b1e048c65403f",
+     "shape": [
+      48,
+      12,
+      12
+     ]
+    }
+   }
+  },
+  "walls": {
+   "filled": {
+    "dtype": "bool",
+    "nonzero": 16640,
+    "sha256": "16fc8f9c571bf44572ab6140f86d4510c4cc55287f39432be25c7b04853b1a5b",
+    "shape": [
+     72,
+     16,
+     16
+    ]
+   },
+   "info": {
+    "leftover_components": 1,
+    "leftover_voxels_max": 588,
+    "leftover_voxels_total": 588,
+    "n_enclosed_components": 5,
+    "top4_assigned": [
+     "RA",
+     "LV",
+     "RV",
+     "LA"
+    ],
+    "top4_voxels": [
+     3136,
+     2744,
+     2352,
+     1960
+    ],
+    "top4_wall_contact_fraction": [
+     {
+      "LA": 0.0,
+      "LV": 0.0,
+      "RA": 1.0,
+      "RV": 0.0
+     },
+     {
+      "LA": 0.0,
+      "LV": 1.0,
+      "RA": 0.0,
+      "RV": 0.0
+     },
+     {
+      "LA": 0.1579,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.8421
+     },
+     {
+      "LA": 1.0,
+      "LV": 0.0,
+      "RA": 0.0,
+      "RV": 0.0
+     }
+    ]
+   },
+   "names": [
+    "RA",
+    "LV",
+    "RV",
+    "LA"
+   ],
+   "pools": {
+    "LA": {
+     "dtype": "bool",
+     "nonzero": 1960,
+     "sha256": "81211b4061f138b62f93b307737d7dbde747bb26fa0621d5435a35e66f9b0fc8",
+     "shape": [
+      72,
+      16,
+      16
+     ]
+    },
+    "LV": {
+     "dtype": "bool",
+     "nonzero": 2744,
+     "sha256": "15bc25f16c0fa5a2e922744b50672e60d4dc07946ef36f99c16ca7335428ba62",
+     "shape": [
+      72,
+      16,
+      16
+     ]
+    },
+    "RA": {
+     "dtype": "bool",
+     "nonzero": 3136,
+     "sha256": "162643ef6efaa3a02baa0c8030bdeb001f89c33adc805ab2d2ea7611334aa7ff",
+     "shape": [
+      72,
+      16,
+      16
+     ]
+    },
+    "RV": {
+     "dtype": "bool",
+     "nonzero": 2352,
+     "sha256": "f11134f5c4663f7abeb3f4f69152ce3a82e2d7ad00fe3659f26aad2edfe2bfab",
+     "shape": [
+      72,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ },
+ "bundle": {
+  "meshes": {
+   "a": {
+    "codes": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "d02f866784f78b3390ed947bca002f325dbba7f6f3da19a75f21c1e3e1b0cb51",
+     "shape": [
+      5192
+     ]
+    },
+    "islands": {
+     "island_mm3_moved": 246.1953314717333,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [
+       67.95804188321986
+      ],
+      "RA": []
+     },
+     "islands_moved": [
+      {
+       "from": "LA",
+       "mm3": 246.1953314717333,
+       "n_tets": 24,
+       "round": 1,
+       "to": "RA",
+       "touches_other_native_tag": false
+      }
+     ],
+     "n_islands_moved": 1
+    },
+    "split": {
+     "frac_to_la": 0.46938775510204084,
+     "n_bb_tets": 294,
+     "n_to_la": 138,
+     "n_to_ra": 156
+    },
+    "split_codes": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "a3a7fa53b2ea817a353b942598d1c25339b7d02bb082644785531fcafb4b0511",
+     "shape": [
+      5192
+     ]
+    },
+    "volumes": {
+     "dtype": "float64",
+     "nonzero": 5191,
+     "sha256": "9b3fae4e55c02fd71ffe01aa74ea90299cce2e596bf3bd5df882ae74ede4cc6a",
+     "shape": [
+      5192
+     ]
+    }
+   },
+   "b": {
+    "codes": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "3d7e9d56074ae397057795b881877ea9a104a61069fc2948d93dbc8e2ba1e62c",
+     "shape": [
+      5192
+     ]
+    },
+    "islands": {
+     "island_mm3_moved": 271.73433366399047,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [
+       74.37728994277657
+      ],
+      "RA": []
+     },
+     "islands_moved": [
+      {
+       "from": "RA",
+       "mm3": 271.73433366399047,
+       "n_tets": 24,
+       "round": 1,
+       "to": "LA",
+       "touches_other_native_tag": false
+      }
+     ],
+     "n_islands_moved": 1
+    },
+    "split": {
+     "frac_to_la": 0.5510204081632653,
+     "n_bb_tets": 294,
+     "n_to_la": 162,
+     "n_to_ra": 132
+    },
+    "split_codes": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "59c59483ebaa93c1ca7b64a84db0ce497e90e807a6b1d49533232317406463f2",
+     "shape": [
+      5192
+     ]
+    },
+    "volumes": {
+     "dtype": "float64",
+     "nonzero": 5191,
+     "sha256": "3b18f4ac2473110b3e222901d454f2b34d88a43bdc8563579cfee23008db4275",
+     "shape": [
+      5192
+     ]
+    }
+   },
+   "c": {
+    "codes": {
+     "dtype": "int32",
+     "nonzero": 4898,
+     "sha256": "f67a95cc0b83b02d86c7d6a4c75456cf7ce978548e852c878c0d1725ba6fef92",
+     "shape": [
+      4898
+     ]
+    },
+    "islands": {
+     "island_mm3_moved": 0.0,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [],
+      "RA": []
+     },
+     "islands_moved": [],
+     "n_islands_moved": 0
+    },
+    "split": {
+     "n_bb_tets": 0
+    },
+    "split_codes": {
+     "dtype": "int32",
+     "nonzero": 4898,
+     "sha256": "f67a95cc0b83b02d86c7d6a4c75456cf7ce978548e852c878c0d1725ba6fef92",
+     "shape": [
+      4898
+     ]
+    },
+    "volumes": {
+     "dtype": "float64",
+     "nonzero": 4897,
+     "sha256": "d6e0c4b45aacf328c22364070b76be0666740586fdf7629654d76223135b95ed",
+     "shape": [
+      4898
+     ]
+    }
+   }
+  },
+  "pieces": {
+   "la_only": {
+    "codes": [
+     3,
+     26,
+     26
+    ],
+    "islands": {
+     "island_mm3_moved": 0.0,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [
+       1.1199999999999999
+      ],
+      "RA": []
+     },
+     "islands_moved": [],
+     "n_islands_moved": 0
+    }
+   },
+   "moves": {
+    "codes": [
+     3,
+     26,
+     4,
+     30,
+     30,
+     30,
+     30,
+     26,
+     26,
+     30,
+     30
+    ],
+    "islands": {
+     "island_mm3_moved": 13.739999999999998,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [
+       2.9699999999999998
+      ],
+      "RA": [
+       7.79
+      ]
+     },
+     "islands_moved": [
+      {
+       "from": "LA",
+       "mm3": 1.86,
+       "n_tets": 1,
+       "round": 1,
+       "to": "RA",
+       "touches_other_native_tag": true
+      },
+      {
+       "from": "LA",
+       "mm3": 4.829999999999999,
+       "n_tets": 2,
+       "round": 1,
+       "to": "RA",
+       "touches_other_native_tag": false
+      },
+      {
+       "from": "LA",
+       "mm3": 3.71,
+       "n_tets": 1,
+       "round": 1,
+       "to": "RA",
+       "touches_other_native_tag": false
+      },
+      {
+       "from": "RA",
+       "mm3": 3.34,
+       "n_tets": 1,
+       "round": 1,
+       "to": "LA",
+       "touches_other_native_tag": false
+      }
+     ],
+     "n_islands_moved": 4
+    }
+   },
+   "none": {
+    "codes": [
+     3,
+     3,
+     4
+    ],
+    "islands": {
+     "island_mm3_moved": 0.0,
+     "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+     "islands_left_mm3": {
+      "LA": [],
+      "RA": []
+     },
+     "islands_moved": [],
+     "n_islands_moved": 0
+    }
+   }
+  },
+  "tie": {
+   "codes": [
+    3,
+    4,
+    26,
+    30,
+    26
+   ],
+   "split": {
+    "frac_to_la": 0.6666666666666666,
+    "n_bb_tets": 3,
+    "n_to_la": 2,
+    "n_to_ra": 1
+   }
+  }
+ },
+ "extraction": {
+  "files": {
+   "Z00/LA_endo.surf": {
+    "sha256": "73eb3feb67d5fe6e62961cc4049892f94ce839f08569b02181ffe7df2e372083"
+   },
+   "Z00/LV_endo.surf": {
+    "sha256": "5a60f84e2c59e36e87477028add4f4650473b8475bbff112e5e269f00e6a662f"
+   },
+   "Z00/RA_endo.surf": {
+    "sha256": "c385b91c493038dd3ca07adcc014066cb3585ff411eac26ce0b326ccd950684d"
+   },
+   "Z00/RV_endo.surf": {
+    "sha256": "71189f6c3b0c7138eff6dac69d94a3bdbae91303437fd143e0a27aeb96da457a"
+   },
+   "Z00/epicardium_for_sim.surf": {
+    "sha256": "c605a799aad17b99e54feafa17cb30c0c113655fa5bf8e3cb12343b2d1f99f32"
+   },
+   "Z00/la_endo.vol.dat": {
+    "sha256": "9042301340214980e7cc178f3a4e53a9b8bed6bd95fa1b6f20a75d1ec2708d11"
+   },
+   "Z00/lv_endo.vol.dat": {
+    "sha256": "3fac0434d4a829d069f5006cb49f8e9e673692f7811e21e2917e40f99e628f7e"
+   },
+   "Z00/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a25caa55a6d195e600787de66e99d483b046e1488918083521b2bc225984f4da"
+   },
+   "Z00/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "602affd630e6e3fae09e26162e5a06e94f5de264e77933a250c79d07de18120f"
+   },
+   "Z00/ra_endo.vol.dat": {
+    "sha256": "6fded2ef13a81e51281d4782e3ec12f24958cf56f341375d5ab70ba609b69e34"
+   },
+   "Z00/rv_endo.vol.dat": {
+    "sha256": "86a8c3987a71baa8b37f994b967ce82bb023cc982a8e98441f872c6463d7467c"
+   },
+   "Z00/tags_EP.json": {
+    "text": "Z00 electrophisiology/tags_EP.json\nZ00 electrophisiology/tags_EP.json\nZ00 electrophisiology/tags_EP.json\nZ00 electrophisiology/tags_EP.json\n"
+   },
+   "Z00/tags_lvrv.json": {
+    "text": "Z00 tags_lvrv.json\nZ00 tags_lvrv.json\nZ00 tags_lvrv.json\n"
+   },
+   "Z01/LA_endo.surf": {
+    "sha256": "65778577f5efa0496da0db7921a0943351e5e03f4f08c7632fd681c1e81b3436"
+   },
+   "Z01/LV_endo.surf": {
+    "sha256": "f7c53f4720a51b25f555c0b66319144f865077c7308bcbee1219eaa628284c6c"
+   },
+   "Z01/RA_endo.surf": {
+    "sha256": "cde48327b4e9dcb0816887fc89b5155793ff7d9fc1dc653425f2c193aa0dd96d"
+   },
+   "Z01/RV_endo.surf": {
+    "sha256": "b3aac2b117210ad2cccedc80c5f857e95e5272672079d942bce51687408ff907"
+   },
+   "Z01/epicardium_for_sim.surf": {
+    "sha256": "7215d564f78e1739c987243767d9f4660f51bd8c3bc233d4ea34c14a0f4a4a75"
+   },
+   "Z01/la_endo.vol.dat": {
+    "sha256": "b42f7375806f965f3a4bd316404fa123aa585e6c705b88e16df7b388aa377707"
+   },
+   "Z01/lv_endo.vol.dat": {
+    "sha256": "0ec8ed695fc3eb76484f3bd39599e0ec52c5d1722d10fdf06a7091fbde7d8e7a"
+   },
+   "Z01/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "6be4b6a4556e84466a0c9260e20c1d77be9e91ce35cbbfddc89982a2d542f604"
+   },
+   "Z01/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "58c4ddfd11a749f0cdaf371c177c9b83d142a1793f87ebb88062f710ffc86045"
+   },
+   "Z01/ra_endo.vol.dat": {
+    "sha256": "23307f67057872b34744da55ce42aa58fe67f2e528be87fe9d454dba00de1f27"
+   },
+   "Z01/rv_endo.vol.dat": {
+    "sha256": "211933cedf55dd230af20d1b24937491019dec2e43360ee9ec690ac169f4b6b4"
+   },
+   "Z01/tags_EP.json": {
+    "text": "Z01 electrophisiology/tags_EP.json\nZ01 electrophisiology/tags_EP.json\nZ01 electrophisiology/tags_EP.json\nZ01 electrophisiology/tags_EP.json\nZ01 electrophisiology/tags_EP.json\n"
+   },
+   "Z01/tags_lvrv.json": {
+    "text": "Z01 tags_lvrv.json\nZ01 tags_lvrv.json\nZ01 tags_lvrv.json\nZ01 tags_lvrv.json\n"
+   },
+   "Z02/LA_endo.surf": {
+    "sha256": "6466ea6ff1c64e5d69a6d8001e5bfcc82e7eb359c7f9bf6dabe91c1c1855d50d"
+   },
+   "Z02/LV_endo.surf": {
+    "sha256": "3bafe4aca07ee1843d8d6d54848d916bd0096efb650bdae234aadc3247df3640"
+   },
+   "Z02/RA_endo.surf": {
+    "sha256": "a0bc2cfb1251911f779b3b8fd172e0ec80edecfb127abdba62ee819cf9f7017d"
+   },
+   "Z02/RV_endo.surf": {
+    "sha256": "fcf0a863dd10df9c054ce844a25ed3c58e1e636150b848bbef9640757d417a68"
+   },
+   "Z02/epicardium_for_sim.surf": {
+    "sha256": "43e1e60b044b460b17e529951cfc90ae8e18a6f841b6fd1c4312cdadbafcfb9c"
+   },
+   "Z02/la_endo.vol.dat": {
+    "sha256": "c64f45aa787ac4c7b895c4679fdf8286b3d6b5a6a48534cdcb20aaaecc4fc6bd"
+   },
+   "Z02/lv_endo.vol.dat": {
+    "sha256": "3f6fb269bca4304d955374238d91559c8cec2bb2916a58e6db1fcd769a98b4fb"
+   },
+   "Z02/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "43f02cbcebffa70dbe52e2b24332854b140bcc5afa4eabc85036282b5e4194c7"
+   },
+   "Z02/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "b7d410c518ba2d11d3138dda29f3bbb417643620a39d0a1a7e09f5fc900e659f"
+   },
+   "Z02/ra_endo.vol.dat": {
+    "sha256": "59b999f5e03b67e0669b1ff8710de6fd26170e8a783e1cc8b808b538bf6e0e8c"
+   },
+   "Z02/rv_endo.vol.dat": {
+    "sha256": "053f39025b770b1a6d264d1bb3105d125b2d297d042a34fed4653854af1eeeb3"
+   },
+   "Z02/tags_EP.json": {
+    "text": "Z02 electrophisiology/tags_EP.json\nZ02 electrophisiology/tags_EP.json\nZ02 electrophisiology/tags_EP.json\nZ02 electrophisiology/tags_EP.json\nZ02 electrophisiology/tags_EP.json\nZ02 electrophisiology/tags_EP.json\n"
+   },
+   "Z02/tags_lvrv.json": {
+    "text": "Z02 tags_lvrv.json\nZ02 tags_lvrv.json\nZ02 tags_lvrv.json\nZ02 tags_lvrv.json\nZ02 tags_lvrv.json\n"
+   },
+   "Z03/LA_endo.surf": {
+    "sha256": "031991871f896673ff3187e164005b4ebd73ae1649bf19889e932b6d3cdf4e41"
+   },
+   "Z03/LV_endo.surf": {
+    "sha256": "9ee4838edd53ef880ed94a86a54eae9c9ce47544f88107510937b3d9d2f9d42e"
+   },
+   "Z03/RA_endo.surf": {
+    "sha256": "f636fcf5b3c4988a15b6b0a7922c208ecf8c1372004fa8a2d71a1f524d370204"
+   },
+   "Z03/RV_endo.surf": {
+    "sha256": "623bb4683430e12d2c287a2ef5f40daf8dfd437b18409461808d478a1baef057"
+   },
+   "Z03/epicardium_for_sim.surf": {
+    "sha256": "2458843797b2e11c3301a70c6b9ca42b771460b99a249337383f03067f2bfc34"
+   },
+   "Z03/la_endo.vol.dat": {
+    "sha256": "3f3c0ef50d87e30ff9a3cc46d9c89f45beb9475ae9297b927bac69af246b929d"
+   },
+   "Z03/lv_endo.vol.dat": {
+    "sha256": "28dda8ccc22b9739fa5cc5cac16e43e49eb38a6ca55cec3ea096a4c6bb9b2a05"
+   },
+   "Z03/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "67abae876a508c1f9046131a56b71cd8e43175f21790eb73400ccbbee5697eac"
+   },
+   "Z03/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "3d209b0df1b9791972068611707c2ece5d926019d344365cc075b04886e67812"
+   },
+   "Z03/ra_endo.vol.dat": {
+    "sha256": "963a49c56e2275d2a2bcf6482df8fe74a7b957206cb3606bc9fe4c1e484a8ea1"
+   },
+   "Z03/rv_endo.vol.dat": {
+    "sha256": "782d6d1df03273b357370cb7b14078c09aa073ffb424c354a287b41a3a54e859"
+   },
+   "Z03/tags_EP.json": {
+    "text": "Z03 electrophisiology/tags_EP.json\nZ03 electrophisiology/tags_EP.json\nZ03 electrophisiology/tags_EP.json\nZ03 electrophisiology/tags_EP.json\n"
+   },
+   "Z03/tags_lvrv.json": {
+    "text": "Z03 tags_lvrv.json\nZ03 tags_lvrv.json\nZ03 tags_lvrv.json\n"
+   },
+   "Z04/LA_endo.surf": {
+    "sha256": "a1f52bbdbc94cb9f5c8b1c10eaa77ef10ab480f7ec10935ab2670e7a40f9ca07"
+   },
+   "Z04/LV_endo.surf": {
+    "sha256": "4dec08bddbe6f6621edd5b64f505043d86aac5e405b7eb5f78c882976cffe924"
+   },
+   "Z04/RA_endo.surf": {
+    "sha256": "7ca92dcf1ef24306c825a7064de54d2bb59d2c25978cb1d622dd424dcb1bc0e7"
+   },
+   "Z04/RV_endo.surf": {
+    "sha256": "64388bae099bc400cc9fe4cc1cd11f37a2fcc8e93d6c14804c95e2886b81b78e"
+   },
+   "Z04/epicardium_for_sim.surf": {
+    "sha256": "439c302dbfc18d4adbef18433e88e760009243fb5a992e7564ec4c8e39927d9c"
+   },
+   "Z04/la_endo.vol.dat": {
+    "sha256": "f8747b5ce9a1eaa0504e909664b24e54958a53a41b001e1754de50ac2aac5f78"
+   },
+   "Z04/lv_endo.vol.dat": {
+    "sha256": "8acb159f8a43fac1913716885edd999aaecf50f28b029940c321207e34472a94"
+   },
+   "Z04/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "d9d37ee7956b13afeecb1100a0e0e10eac3e886ba5d974f945f460a81eb24034"
+   },
+   "Z04/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "464f35b1e4aca9969bd8b66dae660cb7b23ce0575f77a7cd0b71359ef7d87ed3"
+   },
+   "Z04/ra_endo.vol.dat": {
+    "sha256": "e4ea0243ff354058fbbab54c9da1e474c466b91d16eaed4a79a268f3398c8157"
+   },
+   "Z04/rv_endo.vol.dat": {
+    "sha256": "b227b43b2b110cd62db2cb138e67e60b986def980561f05af7bac68ac0305a03"
+   },
+   "Z04/tags_EP.json": {
+    "text": "Z04 electrophisiology/tags_EP.json\nZ04 electrophisiology/tags_EP.json\nZ04 electrophisiology/tags_EP.json\nZ04 electrophisiology/tags_EP.json\nZ04 electrophisiology/tags_EP.json\n"
+   },
+   "Z04/tags_lvrv.json": {
+    "text": "Z04 tags_lvrv.json\nZ04 tags_lvrv.json\nZ04 tags_lvrv.json\nZ04 tags_lvrv.json\n"
+   },
+   "Z05/LA_endo.surf": {
+    "sha256": "c7a50dd3f6082971a946392cf1efec6a24b4ebab30799270a7e4b70bc8d7d1cf"
+   },
+   "Z05/LV_endo.surf": {
+    "sha256": "9226952486838cc72f0a6c718fb833c7b0feed6bde5211abe47e9a706efdea13"
+   },
+   "Z05/RA_endo.surf": {
+    "sha256": "3efeab84bde6ede93b4c84976ece2a9588f8d8ad5e500723ac5d13bdad562579"
+   },
+   "Z05/RV_endo.surf": {
+    "sha256": "de494a7d262900bd624a1664ad30eaf5d48c99bc7cd1b4fd00060902f743962b"
+   },
+   "Z05/epicardium_for_sim.surf": {
+    "sha256": "dc1fb4fc4b8db045f93b64becf57b5a2cf86b96c383d626c937c54504b9d151e"
+   },
+   "Z05/la_endo.vol.dat": {
+    "sha256": "1f3b5a611efd3afa530caf6641cfb4393e7238c4c28c497f829f58b73b00cb68"
+   },
+   "Z05/lv_endo.vol.dat": {
+    "sha256": "9cc32998e0b4fec1384e3951517d0b08c5821eab19843e84bc83f12223216ebc"
+   },
+   "Z05/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "49f1bcd0035c287402bad554685c09d299f054aa084f4cec6cbe584c580a6a16"
+   },
+   "Z05/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "f7009bb5086597647e715c0debfe4865090cf5472dfa5a76006b584c6a8e158c"
+   },
+   "Z05/ra_endo.vol.dat": {
+    "sha256": "4ca165bbcf9448b7d51431b2b0a844f1f6bb9605af2b7bfbe3e72a11a070773d"
+   },
+   "Z05/rv_endo.vol.dat": {
+    "sha256": "6784ae3f7d9c8eac4be42f3bad00e4ae1fdfd52d01fd865a71ee473fcdb8de35"
+   },
+   "Z05/tags_EP.json": {
+    "text": "Z05 electrophisiology/tags_EP.json\nZ05 electrophisiology/tags_EP.json\nZ05 electrophisiology/tags_EP.json\nZ05 electrophisiology/tags_EP.json\nZ05 electrophisiology/tags_EP.json\nZ05 electrophisiology/tags_EP.json\n"
+   },
+   "Z05/tags_lvrv.json": {
+    "text": "Z05 tags_lvrv.json\nZ05 tags_lvrv.json\nZ05 tags_lvrv.json\nZ05 tags_lvrv.json\nZ05 tags_lvrv.json\n"
+   },
+   "Z06/LA_endo.surf": {
+    "sha256": "21ead277f873ed709d25a28428e43af3f75d53a53b3514c408c8002a15bf54b6"
+   },
+   "Z06/LV_endo.surf": {
+    "sha256": "d87122606e7337d5d7ded09029a0efd9f9e8f8222c192b0ae9be19aa47672b85"
+   },
+   "Z06/RA_endo.surf": {
+    "sha256": "e07ce117ad494bb1ec14a287e346f9d97a062174c581718b2dedf4b2d8f1e218"
+   },
+   "Z06/RV_endo.surf": {
+    "sha256": "479f511e1a039d9b4dabf17551996b975fa53c8e0f359f5c875a0b315c584a01"
+   },
+   "Z06/epicardium_for_sim.surf": {
+    "sha256": "aea1b4b2f3cd01ad6227aaf39901975fbda88f9984f3031f49968d0637ea4965"
+   },
+   "Z06/la_endo.vol.dat": {
+    "sha256": "7a9a3ace2868482a60f66473ef25de27a30c3daf8fbffbe604a893b163fbca7a"
+   },
+   "Z06/lv_endo.vol.dat": {
+    "sha256": "010fe290bb0090cca409643ea12a593f1c87b7690b4151b43f6949397a660045"
+   },
+   "Z06/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "5153f8620e8a5d7e36cd12ded91e2ee555fc857b6c00f0fa6ab1764692ca7666"
+   },
+   "Z06/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "ff7ff7404b271680248b7a6fedc199f2b0a0fae295c935345d3cd0702705635f"
+   },
+   "Z06/ra_endo.vol.dat": {
+    "sha256": "09ac7eea133ab2578f987ae3d0f2a3db4936c0a1e293dd0adb7f5e2b8b391987"
+   },
+   "Z06/rv_endo.vol.dat": {
+    "sha256": "f9931e7368034aa8a1afbde72ff2d5f9b4f8c57fe4cb322bae6887b28a9c7d4b"
+   },
+   "Z06/tags_EP.json": {
+    "text": "Z06 electrophisiology/tags_EP.json\nZ06 electrophisiology/tags_EP.json\nZ06 electrophisiology/tags_EP.json\nZ06 electrophisiology/tags_EP.json\n"
+   },
+   "Z06/tags_lvrv.json": {
+    "text": "Z06 tags_lvrv.json\nZ06 tags_lvrv.json\nZ06 tags_lvrv.json\n"
+   },
+   "Z07/LV_endo.surf": {
+    "sha256": "ecbf702dc673c2f88dd3d90d431150a170fdc95ebba7ca1af43dfd98715f1ea0"
+   },
+   "Z07/RA_endo.surf": {
+    "sha256": "0cf1509ebdaab6d2d448c9624b4d0f5135184d3a02c4356d19f253a28e7e032b"
+   },
+   "Z07/RV_endo.surf": {
+    "sha256": "315ef5eed4d3775fe98c533f0614b26eec6df0ce9a6d890993a020e920b956f8"
+   },
+   "Z07/epicardium_for_sim.surf": {
+    "sha256": "4b109e9a22c5eaefae2a98ca0b4323f69bb62a006a816ffde4e743668a960615"
+   },
+   "Z07/la_endo.vol.dat": {
+    "sha256": "2b62433e5b99e319c5a1d8f733590c71ba5fa86586f4cded2719b7092436d04d"
+   },
+   "Z07/lv_endo.vol.dat": {
+    "sha256": "4f23cfd1a4d4875261f3aea24205dd29181102c3acc682fe7934db9b1970a7e9"
+   },
+   "Z07/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "5f0f8a56b51047522bcb0cc4258716fa093ed0fe14d898e4fd921a871f183b71"
+   },
+   "Z07/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "dc8e54b013bcc554f4b248291b2addc0227fbb8449e5e82d792f39612bffcdca"
+   },
+   "Z07/rv_endo.vol.dat": {
+    "sha256": "75231255e437a6346e74bdbb493a0fab7ed395cfe9bf945dc50bae2cde370440"
+   },
+   "Z07/tags_EP.json": {
+    "text": "Z07 electrophisiology/tags_EP.json\nZ07 electrophisiology/tags_EP.json\nZ07 electrophisiology/tags_EP.json\nZ07 electrophisiology/tags_EP.json\nZ07 electrophisiology/tags_EP.json\n"
+   },
+   "Z08/LA_endo.surf": {
+    "sha256": "e31365bc7c982bfadf5363d4e2c3652b635611b65b964017f80f81bb3258b795"
+   },
+   "Z08/LV_endo.surf": {
+    "sha256": "2ad5cf435fe44217a1477463944d05d57baeda2ee9387727e00d235eafea680d"
+   },
+   "Z08/RA_endo.surf": {
+    "sha256": "a4a198f628fc63674793f3db249ff348f6f172c38e69d2eb144c508d812651ee"
+   },
+   "Z08/RV_endo.surf": {
+    "sha256": "19feb68f2d2d1f3b8407e04c09f66fbb5982c29fd4ca750d48a8be48544ec249"
+   },
+   "Z08/epicardium_for_sim.surf": {
+    "sha256": "de8039b2c431d5efbf435bf47cb02b991ee2f1175ce27b2a755c256f2b6425a0"
+   },
+   "Z08/la_endo.vol.dat": {
+    "sha256": "57b4912c2ba7cdb01e894addee9857ce1dee7c7d7fce17f98bd820ee4a93af2e"
+   },
+   "Z08/lv_endo.vol.dat": {
+    "sha256": "9c124f01037bd4f7744f61fa55a9e4d52c7b10a017536e20a740d539b810dc04"
+   },
+   "Z08/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "502a0eac83ad1e96c4a583a2dfe2e0d70ca2032e5da3551f5b33c7aa143e485f"
+   },
+   "Z08/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "9a30ad8aad033bd41c7f893e26c961975ff93e20e3640efe578bd8302c9e5e2f"
+   },
+   "Z08/ra_endo.vol.dat": {
+    "sha256": "3ec79d0c1d62c6ad63c19911bde6f2ab4a04cadd7466ff97c12778bdb04840fc"
+   },
+   "Z08/rv_endo.vol.dat": {
+    "sha256": "a501e2247c7eb48779661cb10b79f82a6da9d7392020d6e5e788eedd76e9ae7a"
+   },
+   "Z08/tags_EP.json": {
+    "text": "Z08 electrophisiology/tags_EP.json\nZ08 electrophisiology/tags_EP.json\nZ08 electrophisiology/tags_EP.json\nZ08 electrophisiology/tags_EP.json\nZ08 electrophisiology/tags_EP.json\nZ08 electrophisiology/tags_EP.json\n"
+   },
+   "Z08/tags_lvrv.json": {
+    "text": "Z08 tags_lvrv.json\nZ08 tags_lvrv.json\nZ08 tags_lvrv.json\nZ08 tags_lvrv.json\nZ08 tags_lvrv.json\n"
+   },
+   "Z09/LA_endo.surf": {
+    "sha256": "021bec9f7084665f518abe5ef5b963b76d7388a02c81fe8e81223b1793d3c68e"
+   },
+   "Z09/LV_endo.surf": {
+    "sha256": "23a7caf91fa7331ad57a13372dc77470c0bf507d9570951bfed802d3b0894bf3"
+   },
+   "Z09/RA_endo.surf": {
+    "sha256": "8953936f142014ffd2205b33ff1dbc1cd13ced719f59b015c618a4f0b330edfb"
+   },
+   "Z09/RV_endo.surf": {
+    "sha256": "c7319dd720ebd75dbb5ded9f63899a29ae81db1e0a0e04bbc3a4cf2a544ba924"
+   },
+   "Z09/epicardium_for_sim.surf": {
+    "sha256": "f9578a68e84190e3aed1de800488bf56f22bb4d5fe3a35378f3d20e91d3e3b10"
+   },
+   "Z09/la_endo.vol.dat": {
+    "sha256": "e66bc68e9f59cf0b31fcac22376e5ee861fc655921e427e8f447ff270c4fdabd"
+   },
+   "Z09/lv_endo.vol.dat": {
+    "sha256": "6c8e64e941407049eb6c4b8282ffc6d493496eb8d02206b330a78a7a8740916b"
+   },
+   "Z09/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "08e529bef39f96b8c38b1578ee89b7e886ed2e8329215cb210951735a8d0f698"
+   },
+   "Z09/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "88e832eaa0fa5a3cc5eb97dac8cd5f39b57cd9af02ad35a5dbe0881d19869b6f"
+   },
+   "Z09/ra_endo.vol.dat": {
+    "sha256": "14b4ce4706337177400fa18bf210288d7159453094480872e4b830779f07ec70"
+   },
+   "Z09/rv_endo.vol.dat": {
+    "sha256": "52662f540e08d91a9cfe3164fec263b832c07958e6a76e9bce5710ab78c476b1"
+   },
+   "Z09/tags_EP.json": {
+    "text": "Z09 electrophisiology/tags_EP.json\nZ09 electrophisiology/tags_EP.json\nZ09 electrophisiology/tags_EP.json\nZ09 electrophisiology/tags_EP.json\n"
+   },
+   "Z09/tags_lvrv.json": {
+    "text": "Z09 tags_lvrv.json\nZ09 tags_lvrv.json\nZ09 tags_lvrv.json\n"
+   },
+   "Z10/LA_endo.surf": {
+    "sha256": "0c1842a6be630ef643322a15f05568acba3476c0e8504cb03b031429c066c2e6"
+   },
+   "Z10/LV_endo.surf": {
+    "sha256": "c56eb546270dd75e9d09a163628bfc1c97101d748372ac3d0f143d2351760ce7"
+   },
+   "Z10/RA_endo.surf": {
+    "sha256": "fd44d99517a41301b5c92b79be20ed3b287413b550e5cb75e95d80c297dd3c4f"
+   },
+   "Z10/RV_endo.surf": {
+    "sha256": "8363eb514061b51227861798f2411d50a33931c093ae02a73428c9f9911879af"
+   },
+   "Z10/epicardium_for_sim.surf": {
+    "sha256": "9a109c2117f78742dcfd3879f0a38ec9430d807f45b1c92556a17f4ca3df7316"
+   },
+   "Z10/la_endo.vol.dat": {
+    "sha256": "7b1f0db9ce1ca0d942f680881c29a6ff6a129fdfc9b0bcac49552f2e5106e83a"
+   },
+   "Z10/lv_endo.vol.dat": {
+    "sha256": "ce77a57250d67e3afa7a0f8bbf29186a2940ed1af2adeb043790e8cf54db8b46"
+   },
+   "Z10/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "1f67f28bb15b136fa0e78a24d17c56ea56a6156b2e71fbd22aa20d7f6b1e355f"
+   },
+   "Z10/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "190b81898ddeb4e3b75c0c40b9f9436d61248f93c2065bce671ea36ef8531e95"
+   },
+   "Z10/ra_endo.vol.dat": {
+    "sha256": "85a78e121767cc64707112bd3eef7149182340a8bddc58fb0efd146ddc1588a2"
+   },
+   "Z10/rv_endo.vol.dat": {
+    "sha256": "80a14d618fce7782c7a1957aa17d5d568a6442b3f509d3164d96ef259516d576"
+   },
+   "Z10/tags_EP.json": {
+    "text": "Z10 electrophisiology/tags_EP.json\nZ10 electrophisiology/tags_EP.json\nZ10 electrophisiology/tags_EP.json\nZ10 electrophisiology/tags_EP.json\nZ10 electrophisiology/tags_EP.json\n"
+   },
+   "Z10/tags_lvrv.json": {
+    "text": "Z10 tags_lvrv.json\nZ10 tags_lvrv.json\nZ10 tags_lvrv.json\nZ10 tags_lvrv.json\n"
+   },
+   "Z11/LA_endo.surf": {
+    "sha256": "e020d6694eec891cab7f11e9a5eb6a3657206c9db8eb4c92c4fd42ec3b757303"
+   },
+   "Z11/LV_endo.surf": {
+    "sha256": "fce805b19dd208b4ab3e3db3e1c6271d46557ab6a9e1ca929f84e591398461ea"
+   },
+   "Z11/RA_endo.surf": {
+    "sha256": "d0aab3e5f55727ba142ea7a6c379eda32705a8fa75280251857bc6eb118bf94e"
+   },
+   "Z11/RV_endo.surf": {
+    "sha256": "decc74bdccaaa85ffdd34d44b6fb78ee7cca360e80685d72f2c0d8239268c2b7"
+   },
+   "Z11/epicardium_for_sim.surf": {
+    "sha256": "09964e951f4448f5e28cd7aa6895caf7499075fc986390862de6e7dac5bfadb2"
+   },
+   "Z11/la_endo.vol.dat": {
+    "sha256": "72d59347e00adac60fb945ce758f66a14a00306b8a9d9c1a7748c1af1ddb4ca6"
+   },
+   "Z11/lv_endo.vol.dat": {
+    "sha256": "9f4044162b33ba1aed5bfb61f37a4514d1fc613d6d82c60f57777cd632197c27"
+   },
+   "Z11/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "833f55b47c8c9b2f3fd15b76f41f668051f1b042caa43ac451dc275fdc3a9a53"
+   },
+   "Z11/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "3fc8f0bb7e90dfe087a15fac755cbd26a23233dff942544bd4e5760759d6fe2a"
+   },
+   "Z11/ra_endo.vol.dat": {
+    "sha256": "9fed60d5bd7280d8cf6832cccae3efe00a0bb25a3074d8df65d364a6fc40c6a6"
+   },
+   "Z11/rv_endo.vol.dat": {
+    "sha256": "fea8a780f49320fddd34f02039db11d227d26394cfccb83d6ba7b79f2700b9a1"
+   },
+   "Z11/tags_EP.json": {
+    "text": "Z11 electrophisiology/tags_EP.json\nZ11 electrophisiology/tags_EP.json\nZ11 electrophisiology/tags_EP.json\nZ11 electrophisiology/tags_EP.json\nZ11 electrophisiology/tags_EP.json\nZ11 electrophisiology/tags_EP.json\n"
+   },
+   "Z11/tags_lvrv.json": {
+    "text": "Z11 tags_lvrv.json\nZ11 tags_lvrv.json\nZ11 tags_lvrv.json\nZ11 tags_lvrv.json\nZ11 tags_lvrv.json\n"
+   },
+   "Z12/LA_endo.surf": {
+    "sha256": "96fad9841043b9de7575558e2df763feabdcc356f5aed957d0c20340bd516124"
+   },
+   "Z12/LV_endo.surf": {
+    "sha256": "bafa4a47acc05f54092a6d9ab7680167d8c6d67e46ceff75a043263ef6c931f4"
+   },
+   "Z12/RA_endo.surf": {
+    "sha256": "a71e16a30081a012a9687ee6531413904b3cbe4cd389d18ce9268eba280d2a33"
+   },
+   "Z12/RV_endo.surf": {
+    "sha256": "5a4d04cfcb071c90d10d3745b8c4baccef259bf02c81a27749271779f0620a7c"
+   },
+   "Z12/epicardium_for_sim.surf": {
+    "sha256": "fad91f6df76083459bc18b6eabe83f7d446bf7562d313466ef9bc537aa905a4c"
+   },
+   "Z12/la_endo.vol.dat": {
+    "sha256": "a67e1f19886c6334e431f9345ff5af6c23d030df07433a339eb534230d353d92"
+   },
+   "Z12/lv_endo.vol.dat": {
+    "sha256": "d5ff431ab705d47e99084072fca607997fed787fb72a649765e81dc151aa9c49"
+   },
+   "Z12/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "16ae85f79340228987965ba8a6072d6d993fd1deb0ee56f9c01346a65f05034f"
+   },
+   "Z12/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "d7011cbdccb758bc206ffdd124ab27ce564ab8fa120869494abdffe469329933"
+   },
+   "Z12/ra_endo.vol.dat": {
+    "sha256": "61423cf3b2e65d3f0c8cf2c94016e9983aea087093c37a299f26231597ef3520"
+   },
+   "Z12/rv_endo.vol.dat": {
+    "sha256": "74a3bc633acd3df17519ee373b483ddc5adf5031856866e8e1f84b34213f51f6"
+   },
+   "Z12/tags_EP.json": {
+    "text": "Z12 electrophisiology/tags_EP.json\nZ12 electrophisiology/tags_EP.json\nZ12 electrophisiology/tags_EP.json\nZ12 electrophisiology/tags_EP.json\n"
+   },
+   "Z12/tags_lvrv.json": {
+    "text": "Z12 tags_lvrv.json\nZ12 tags_lvrv.json\nZ12 tags_lvrv.json\n"
+   },
+   "Z13/LA_endo.surf": {
+    "sha256": "e5fe978e95f7634a0b4fed11721c653f4aae2447a42df435ae222b339829c0ad"
+   },
+   "Z13/LV_endo.surf": {
+    "sha256": "92d966563350a05133573dbef3a95a3d27d40dacc33ff9165cbc676a84d765f6"
+   },
+   "Z13/RA_endo.surf": {
+    "sha256": "d902f564034a5d03a78ccd409a1c532d7603d2b9df363db8daba70136b461eac"
+   },
+   "Z13/RV_endo.surf": {
+    "sha256": "d19aa1606416a799c002ba30308721f23954cfd3cbe646f5539e1f7c04d13a4b"
+   },
+   "Z13/epicardium_for_sim.surf": {
+    "sha256": "022fdf800d3d1205ad06867b31410e0da55c5134e59e2c4c7a2e4dfc9f426144"
+   },
+   "Z13/la_endo.vol.dat": {
+    "sha256": "91aaf8cfd02a39e5d496784df636b10dc21575f42ad4eb680e2d67b7af149229"
+   },
+   "Z13/lv_endo.vol.dat": {
+    "sha256": "f73786a7700722d70aad52b547ba3e3ce318fb60f594b616c2f6a9bee33989d9"
+   },
+   "Z13/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a0fffe5e9011f0ba74f67b06ef9bca30280dff407ed296bd5b379a4faed020ca"
+   },
+   "Z13/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "8d0cf914f1594222eacab7428b5913224c6f72f5ec8f332d150dbf412b75f2da"
+   },
+   "Z13/ra_endo.vol.dat": {
+    "sha256": "65726543535df0f2ba1b63356e2a57060020cc0397619e45fdb664c947b050ea"
+   },
+   "Z13/rv_endo.vol.dat": {
+    "sha256": "ddf7d04a15bb829193fcf8c3a26bd06806b875475e53d6fbe41da510a1b004e8"
+   },
+   "Z13/tags_EP.json": {
+    "text": "Z13 electrophisiology/tags_EP.json\nZ13 electrophisiology/tags_EP.json\nZ13 electrophisiology/tags_EP.json\nZ13 electrophisiology/tags_EP.json\nZ13 electrophisiology/tags_EP.json\n"
+   },
+   "Z13/tags_lvrv.json": {
+    "text": "Z13 tags_lvrv.json\nZ13 tags_lvrv.json\nZ13 tags_lvrv.json\nZ13 tags_lvrv.json\n"
+   },
+   "Z14/LA_endo.surf": {
+    "sha256": "59730d88a5420277fe5f8072c2f3ac3847d89ff3e57a64b9f2996e3c38b23440"
+   },
+   "Z14/LV_endo.surf": {
+    "sha256": "f37ddd45a3104d7d1575746321b1568f660a2ef98f715e3656222a1965998f81"
+   },
+   "Z14/RA_endo.surf": {
+    "sha256": "38649fd50f2d67dec3ebd906159d4c143536f7e5b2d4b332d8076d85b39b808d"
+   },
+   "Z14/RV_endo.surf": {
+    "sha256": "c80db2b58ef766a8a2d63b38a4e933a94ad053d70f6cdc4fb2768d54fcb400bd"
+   },
+   "Z14/epicardium_for_sim.surf": {
+    "sha256": "7f34da2e952e45ae033d83b45328045ef608f7d4d8ab99116546101013c541e7"
+   },
+   "Z14/la_endo.vol.dat": {
+    "sha256": "23375d7dd31e54a74776b7b986a7381d6315a9f6269f913b45f1b044ec4f7ae1"
+   },
+   "Z14/lv_endo.vol.dat": {
+    "sha256": "6b8a9e37a8440268967f5cc67fa66538e7f8005296004100e398b8f741b1c3e3"
+   },
+   "Z14/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "d409513d489d615a5c6c0ad99ee02757cd1864c3efe4a37ff38577767a569a72"
+   },
+   "Z14/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "805c2ec715cd9c092c1cd09970f0655872e888b1ae4478bb97d9f83f3e070c46"
+   },
+   "Z14/ra_endo.vol.dat": {
+    "sha256": "3f60d742675ef6c67b128c8ea8fc332e76e7ded45c8a92ccb90b5d6c3d93a6af"
+   },
+   "Z14/rv_endo.vol.dat": {
+    "sha256": "30e2b56a2866517f18d93f2f7909ab0ddf87d180ac2771621c9245114c1777f9"
+   },
+   "Z14/tags_EP.json": {
+    "text": "Z14 electrophisiology/tags_EP.json\nZ14 electrophisiology/tags_EP.json\nZ14 electrophisiology/tags_EP.json\nZ14 electrophisiology/tags_EP.json\nZ14 electrophisiology/tags_EP.json\nZ14 electrophisiology/tags_EP.json\n"
+   },
+   "Z14/tags_lvrv.json": {
+    "text": "Z14 tags_lvrv.json\nZ14 tags_lvrv.json\nZ14 tags_lvrv.json\nZ14 tags_lvrv.json\nZ14 tags_lvrv.json\n"
+   },
+   "Z15/LA_endo.surf": {
+    "sha256": "663ae6ab7694e8bc405c608c5e5c30b8e220a84da5c1a3052ae1dd076f41b82c"
+   },
+   "Z15/LV_endo.surf": {
+    "sha256": "5537a67344a22a20ed5e812e14295a8749a50a90dff07193b9d9c3756ef3e02e"
+   },
+   "Z15/RA_endo.surf": {
+    "sha256": "0b19f1b39b3eeca49d89db9a7ff57360fad39900e7f7c84960a3ec24f8b9ab81"
+   },
+   "Z15/RV_endo.surf": {
+    "sha256": "9988a2e57f818672cace23677751be8b85e4e1ecfc598cffa396d12944bf206f"
+   },
+   "Z15/epicardium_for_sim.surf": {
+    "sha256": "18ce211dc5f590d874baac03fd2240a83409ad18a38981c40ccb3ebf5ee1f16b"
+   },
+   "Z15/la_endo.vol.dat": {
+    "sha256": "3a0aa8f6c473b6583806244d587564d921371c4e3e6ba02f3bc3511a8f5e89dd"
+   },
+   "Z15/lv_endo.vol.dat": {
+    "sha256": "e5fd51d4bbe691a6d05cb10b929fa0290736e116a29452533c7d5bdeb701af20"
+   },
+   "Z15/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "5e38a04a785d002640df453a2504cb68ac3cc6da2540111ab2fccc08650e2fdd"
+   },
+   "Z15/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "0550746c6f21193e037fbd08bfc925c1d9714e03523e392a116e284d5256dc41"
+   },
+   "Z15/ra_endo.vol.dat": {
+    "sha256": "c7a3c0684bb6ed7745742694cbc90aa632442ea5ca586c24e1071fdb1b291182"
+   },
+   "Z15/rv_endo.vol.dat": {
+    "sha256": "63ad47bcf425c82a1c3140b44613742679bed3036a081d1d5bbd079f10831599"
+   },
+   "Z15/tags_EP.json": {
+    "text": "Z15 electrophisiology/tags_EP.json\nZ15 electrophisiology/tags_EP.json\nZ15 electrophisiology/tags_EP.json\nZ15 electrophisiology/tags_EP.json\n"
+   },
+   "Z15/tags_lvrv.json": {
+    "text": "Z15 tags_lvrv.json\nZ15 tags_lvrv.json\nZ15 tags_lvrv.json\n"
+   },
+   "Z16/LA_endo.surf": {
+    "sha256": "666c18a80df8662edf296c0c21267e16f27206a0d244caa94f2062b2431e633c"
+   },
+   "Z16/LV_endo.surf": {
+    "sha256": "0b0056ce6706e9121d59bf674d7a1ef1fd22d801faa8113a462b59c705b6035d"
+   },
+   "Z16/RA_endo.surf": {
+    "sha256": "4fa30e05f37f9d6b29a1ca83e52ad9263ff495bce4faa3f237237b7d2f1803be"
+   },
+   "Z16/RV_endo.surf": {
+    "sha256": "69d21b3ba694e95d5523163e6c33215e2c046e4e9cb7310c3df482a6df7597a0"
+   },
+   "Z16/epicardium_for_sim.surf": {
+    "sha256": "e71732b8fd141bb3a77080b9b94649b9b2dd64ebaef29538738f2ebf31aa92a5"
+   },
+   "Z16/la_endo.vol.dat": {
+    "sha256": "d2159f197c49a3ac8a6a4770e98edcfc2c073a24465ab31948e0ca4b0dbfda50"
+   },
+   "Z16/lv_endo.vol.dat": {
+    "sha256": "fa1911bddb5b39796520e5a89fa5a40cb7b1c0f1bdbc9a86d3df812dbb8c3db5"
+   },
+   "Z16/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "f76dd18cdeed8253b033d9c24387177734a5dd239da14154212a2c42a66982c7"
+   },
+   "Z16/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "e899d2c2ed3b61ba9bad817e0e2650f26eba7af7606e6dbb49150ae12b89b5d9"
+   },
+   "Z16/ra_endo.vol.dat": {
+    "sha256": "cf7bab8d5b2623df8d66a64e8f5a5ce23cc8605e36e0c3779674c698223d663d"
+   },
+   "Z16/rv_endo.vol.dat": {
+    "sha256": "11b4182e68ad287c6e6e577528959b6c3c5646f9b6ef90d41564cd5c926849ea"
+   },
+   "Z16/tags_EP.json": {
+    "text": "Z16 electrophisiology/tags_EP.json\nZ16 electrophisiology/tags_EP.json\nZ16 electrophisiology/tags_EP.json\nZ16 electrophisiology/tags_EP.json\nZ16 electrophisiology/tags_EP.json\n"
+   },
+   "Z16/tags_lvrv.json": {
+    "text": "Z16 tags_lvrv.json\nZ16 tags_lvrv.json\nZ16 tags_lvrv.json\nZ16 tags_lvrv.json\n"
+   },
+   "Z17/LA_endo.surf": {
+    "sha256": "f73386a02ac427dcdaa8696a54391676148f76488817b3baa55213000c772886"
+   },
+   "Z17/LV_endo.surf": {
+    "sha256": "732fc5aedde5870055ff95740e254339189222a2d1c594a69875889be314c62e"
+   },
+   "Z17/RA_endo.surf": {
+    "sha256": "f375b6016779b8b7070a91029b4b75676ddf627c380921208e5f5afb1895e357"
+   },
+   "Z17/RV_endo.surf": {
+    "sha256": "d8cb860d8d1788bab6b25516213a1ffd60a93fcb2442bbd4d0e2c7d2e7de7e39"
+   },
+   "Z17/epicardium_for_sim.surf": {
+    "sha256": "1a4af1d0b8dd5ce83fdcbb013a508fc5bd7cc0d907c8b8eb1cecdfd73d45a205"
+   },
+   "Z17/la_endo.vol.dat": {
+    "sha256": "033ca04f5e7b5a4115380651e46871dff5c8cb758b491ea50914c8f7776ed688"
+   },
+   "Z17/lv_endo.vol.dat": {
+    "sha256": "10dde31a67fd4f55025313751370a62132f80ca3613d58ae0d58b9cbb103c60b"
+   },
+   "Z17/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "30abafb43a3872f072885ca86fa448418bdb6afee074f01b074ae32fd55ba162"
+   },
+   "Z17/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "1c2bea6505ed54664af8c5d129a087306ae62df7263b9672637582b8194d70c0"
+   },
+   "Z17/ra_endo.vol.dat": {
+    "sha256": "7c3d9a23029a6cc326d6b0fc7e1d307b64e98be85b75912ca0e13d4c5443090e"
+   },
+   "Z17/rv_endo.vol.dat": {
+    "sha256": "0706fc33b9020f919a60df04b0e7d6e548d982cd3fe7ed725190d05253c40df7"
+   },
+   "Z17/tags_EP.json": {
+    "text": "Z17 electrophisiology/tags_EP.json\nZ17 electrophisiology/tags_EP.json\nZ17 electrophisiology/tags_EP.json\nZ17 electrophisiology/tags_EP.json\nZ17 electrophisiology/tags_EP.json\nZ17 electrophisiology/tags_EP.json\n"
+   },
+   "Z17/tags_lvrv.json": {
+    "text": "Z17 tags_lvrv.json\nZ17 tags_lvrv.json\nZ17 tags_lvrv.json\nZ17 tags_lvrv.json\nZ17 tags_lvrv.json\n"
+   },
+   "Z18/LA_endo.surf": {
+    "sha256": "8952d0855cb954dfdf7a53b0338c6c7a5da389ebd26caeb95a45598b1e4c4d90"
+   },
+   "Z18/LV_endo.surf": {
+    "sha256": "31c4d724305c72e6ebf810b291e43a3ae2587cd51273c17e6085ef3278f27390"
+   },
+   "Z18/RA_endo.surf": {
+    "sha256": "bfc5727cc9ecd3bedf16994595a801dc99d13c2163a962d449e020ebc34cbdee"
+   },
+   "Z18/RV_endo.surf": {
+    "sha256": "7130d28dc58b5404f865d999dee51f5000dbbadd28d4704e72b77e7f31b9df64"
+   },
+   "Z18/epicardium_for_sim.surf": {
+    "sha256": "e8d6eebc5a143a51d291a43a1f3d89ad7356f4184a91f8c15d4692828a1cc4d3"
+   },
+   "Z18/la_endo.vol.dat": {
+    "sha256": "c4997a0ae759bee1ef2584d526a7b2392c4ca520fc5f41053a0c5772360269f1"
+   },
+   "Z18/lv_endo.vol.dat": {
+    "sha256": "bd8482e7d81e1cbefb76ef93a099881fbc25e3626d5a096a1a0bf8c53ee3543b"
+   },
+   "Z18/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "f7df81879f449775ceef50fb5d74c2d5742e8c6cd79312d064bc00feb057bfbf"
+   },
+   "Z18/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "93fbebbe47924e478fd89b9f700c4e1024c4d2734c14abca6efa503e2258a3da"
+   },
+   "Z18/ra_endo.vol.dat": {
+    "sha256": "5276112d486802aee86405d4d21903f8dac932e4a556bbfeafa91cdd39616689"
+   },
+   "Z18/rv_endo.vol.dat": {
+    "sha256": "d5464d2bb0bb48409a2fcacc8a522eebd80644cbdbd64681b32aa6cffecc2c91"
+   },
+   "Z18/tags_EP.json": {
+    "text": "Z18 electrophisiology/tags_EP.json\nZ18 electrophisiology/tags_EP.json\nZ18 electrophisiology/tags_EP.json\nZ18 electrophisiology/tags_EP.json\n"
+   },
+   "Z18/tags_lvrv.json": {
+    "text": "Z18 tags_lvrv.json\nZ18 tags_lvrv.json\nZ18 tags_lvrv.json\n"
+   },
+   "Z19/LA_endo.surf": {
+    "sha256": "d6205441d33e51b4383ae02c52562580c97ac93804c58bd88060383d2fd81537"
+   },
+   "Z19/LV_endo.surf": {
+    "sha256": "1dbba13ebd07a7c104d6cf90808bb312e20eb81f4b7c1e3c5ce70bf11d1cea2e"
+   },
+   "Z19/RA_endo.surf": {
+    "sha256": "9555452cb8786aa0b1ed3a230b7be3fbc5255c3934c6a123a59bf69adf7bac61"
+   },
+   "Z19/RV_endo.surf": {
+    "sha256": "cb4445203670b02e0071335c060260685bb2844ca50bf4d99e7ae1ed9974d33a"
+   },
+   "Z19/epicardium_for_sim.surf": {
+    "sha256": "84be9883383eda63d4a5180665ed50dd279ba6d388d1f4232d9d0f36b899bfb7"
+   },
+   "Z19/la_endo.vol.dat": {
+    "sha256": "daba1c0932b5653928b9912627a11261253523ec2a0a65652dc2ef5a151e696c"
+   },
+   "Z19/lv_endo.vol.dat": {
+    "sha256": "4a12c755a80fd14c7200e661ed9f76ab69ac8617de075744e79e3264b79ea0c4"
+   },
+   "Z19/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "b85408ffbb38543c470a7b7ce6ebff352ff805c43aee079eff30a016100a9a3f"
+   },
+   "Z19/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "9073a8a3d8cef4f380797230d8d26ca24383cb05b02946430e080164f877bf8c"
+   },
+   "Z19/ra_endo.vol.dat": {
+    "sha256": "fad19f7604a42b606edabc6cf3d704625e9f4df187d376c91b53149029693fee"
+   },
+   "Z19/rv_endo.vol.dat": {
+    "sha256": "4b3c0b0bd41cb0907db3569bb4d50cf0ed7a35ef8767486c67c6e797a93c034d"
+   },
+   "Z19/tags_EP.json": {
+    "text": "Z19 electrophisiology/tags_EP.json\nZ19 electrophisiology/tags_EP.json\nZ19 electrophisiology/tags_EP.json\nZ19 electrophisiology/tags_EP.json\nZ19 electrophisiology/tags_EP.json\n"
+   },
+   "Z19/tags_lvrv.json": {
+    "text": "Z19 tags_lvrv.json\nZ19 tags_lvrv.json\nZ19 tags_lvrv.json\nZ19 tags_lvrv.json\n"
+   },
+   "Z20/LA_endo.surf": {
+    "sha256": "1a29a8431aada8c8ecae9c434001a2508a1eb13e6772ec3e8eada7d12bbc63a4"
+   },
+   "Z20/LV_endo.surf": {
+    "sha256": "fa924cff59af2957353b43686a4e68f3059912198e3d8c0c18ff08bdbefb9776"
+   },
+   "Z20/RA_endo.surf": {
+    "sha256": "cdd144252b7b57f872923da65962e716149b0627de717ddf9ed49d0e458ecb47"
+   },
+   "Z20/RV_endo.surf": {
+    "sha256": "31bfa99eee28f203c240b8ab040e68a5a2b47d29d06c46b95d92c8f415d9ec37"
+   },
+   "Z20/epicardium_for_sim.surf": {
+    "sha256": "94ad4461139f4ec9c7fac0dbb5cb7e8b9c118ccf29085e1a567a69a962572cf7"
+   },
+   "Z20/la_endo.vol.dat": {
+    "sha256": "b5f90f4c1da292759666893388d8a7a3726600c8c5a924d11bc2e18ddd40128f"
+   },
+   "Z20/lv_endo.vol.dat": {
+    "sha256": "9e2896ceb825b99ad45ba34998605a501abfc549ae7338eb6acf5611b2b53ccd"
+   },
+   "Z20/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "11dba1c1f12f2fffca0cfa5f786992a06b03627ae81c233563d945add0a060a5"
+   },
+   "Z20/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "5219ed897843d93326e57e95a73d58a660b491e670dd90803ea1cfa61575baef"
+   },
+   "Z20/ra_endo.vol.dat": {
+    "sha256": "aa446c04854d7d69c2b75ccf90554f30bd04c28ee18fbe416e7140f08bc3785f"
+   },
+   "Z20/rv_endo.vol.dat": {
+    "sha256": "40c6f5390a745d6cc1773319a2d5a78ba093c62841184bdf38dfc109f9ab15c2"
+   },
+   "Z20/tags_EP.json": {
+    "text": "Z20 electrophisiology/tags_EP.json\nZ20 electrophisiology/tags_EP.json\nZ20 electrophisiology/tags_EP.json\nZ20 electrophisiology/tags_EP.json\nZ20 electrophisiology/tags_EP.json\nZ20 electrophisiology/tags_EP.json\n"
+   },
+   "Z20/tags_lvrv.json": {
+    "text": "Z20 tags_lvrv.json\nZ20 tags_lvrv.json\nZ20 tags_lvrv.json\nZ20 tags_lvrv.json\nZ20 tags_lvrv.json\n"
+   },
+   "Z21/LA_endo.surf": {
+    "sha256": "fa880fa704ac9af0135299185d89db7236a753d54fcb2be7c4c2634e0e564203"
+   },
+   "Z21/LV_endo.surf": {
+    "sha256": "f0ae360a190cfdfc81b25c863b89b0fa6195d41a2a66be75cc211b2bab824c3f"
+   },
+   "Z21/RA_endo.surf": {
+    "sha256": "8c6f2db8d7b9cc20f0f2fff0f4080222b12b6b71d948de61cf61c3389056fa59"
+   },
+   "Z21/RV_endo.surf": {
+    "sha256": "a053b5bb3f7a1cef1ac404bcee8272552b0541b5b44547e4f4747c7e6103571f"
+   },
+   "Z21/epicardium_for_sim.surf": {
+    "sha256": "4a5359f60d0fd4d118131222d25190337ed330c2585a199b9d33a8dfecc6c079"
+   },
+   "Z21/la_endo.vol.dat": {
+    "sha256": "efaf50fe9a50c5321a912c8b80030172cbf38b61d0b616b700ca767e0fb6dfcd"
+   },
+   "Z21/lv_endo.vol.dat": {
+    "sha256": "29001e23f9b06c4b06ba6398faa8c5a521567c5bc7a36131334c265df5ed121c"
+   },
+   "Z21/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "fd61a7bc31c6c2ab1ab49aef1ca22290c55429d3f4f9aa206d7f4206a47c814d"
+   },
+   "Z21/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "2aa5491d7b37be5488cb3fafa6258b1b2dfe4627b81c2c07e71faaeab63ad30e"
+   },
+   "Z21/ra_endo.vol.dat": {
+    "sha256": "b31f82ae1414883514efd47881f61cb16451e507e87682d506797c4bbcb89568"
+   },
+   "Z21/rv_endo.vol.dat": {
+    "sha256": "cac3c356cdaf75091ec29898e4cef7a9a6224cca37d6a114a6c0b2aa3f236d28"
+   },
+   "Z21/tags_EP.json": {
+    "text": "Z21 electrophisiology/tags_EP.json\nZ21 electrophisiology/tags_EP.json\nZ21 electrophisiology/tags_EP.json\nZ21 electrophisiology/tags_EP.json\n"
+   },
+   "Z21/tags_lvrv.json": {
+    "text": "Z21 tags_lvrv.json\nZ21 tags_lvrv.json\nZ21 tags_lvrv.json\n"
+   },
+   "Z22/LA_endo.surf": {
+    "sha256": "f0249e8114e069ad7295338776955340de3ba15ea0f47b03eb80bde585d2235b"
+   },
+   "Z22/LV_endo.surf": {
+    "sha256": "5367e9a5f2748cd25197be1d02a670b1cfd767f332e80fca58fe1e2ca0c94d6a"
+   },
+   "Z22/RA_endo.surf": {
+    "sha256": "eff1b8b257e3ff317c03981ff098bce0846fa11fae7bec14b8509b47ec958604"
+   },
+   "Z22/RV_endo.surf": {
+    "sha256": "fce211607b3ed8ba5c554b7534fe5d2e07a37d34d9f95c518b82ca35114b76bf"
+   },
+   "Z22/epicardium_for_sim.surf": {
+    "sha256": "9e42bd0e792eb664c3e7415c6a3046291443eec964b4e81804d0f013045b3a2d"
+   },
+   "Z22/la_endo.vol.dat": {
+    "sha256": "ac97ff8d6ea16f57072e6711da5864af4e9893741c3b111280c07c8276f4ddd7"
+   },
+   "Z22/lv_endo.vol.dat": {
+    "sha256": "eed8be1e58ef4a95a77b48c5cefdf86f03092e7cbf6bc668355c6caed858c763"
+   },
+   "Z22/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "68efd021a63f88f3738c577eba59a59410bddaaba4f1a0bcff293b5b054dd564"
+   },
+   "Z22/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "bda806f2618b43b7ff894ea605bb97e74a0a4fd0fb939d2b94d147f5da42c121"
+   },
+   "Z22/ra_endo.vol.dat": {
+    "sha256": "99daf7ccceac1057d56d2ee249f3590ff936b9dbd91cad90dbc1186f14b17dc1"
+   },
+   "Z22/rv_endo.vol.dat": {
+    "sha256": "9d56cd3a4a73b65755dbfe5c5e186a9e9748edc1ee92028f0d76f60b8cb64f75"
+   },
+   "Z22/tags_EP.json": {
+    "text": "Z22 electrophisiology/tags_EP.json\nZ22 electrophisiology/tags_EP.json\nZ22 electrophisiology/tags_EP.json\nZ22 electrophisiology/tags_EP.json\nZ22 electrophisiology/tags_EP.json\n"
+   },
+   "Z22/tags_lvrv.json": {
+    "text": "Z22 tags_lvrv.json\nZ22 tags_lvrv.json\nZ22 tags_lvrv.json\nZ22 tags_lvrv.json\n"
+   },
+   "Z23/LA_endo.surf": {
+    "sha256": "6043d215d11f03c202f0b8255674598669c46e9929adb9d4e293b071985182fb"
+   },
+   "Z23/LV_endo.surf": {
+    "sha256": "5f23b7817c0ced3409ac8308501a88382719b1b6ff6c47d9d5f3e50419d6fc90"
+   },
+   "Z23/RA_endo.surf": {
+    "sha256": "37aae32a445958462985e069d4c0ac633f0d069a6ab5127323e9556dd8992137"
+   },
+   "Z23/RV_endo.surf": {
+    "sha256": "17c4eb139392cdfd5c46f978728ef5334161eaa8423a7bedaac9714af69df37e"
+   },
+   "Z23/epicardium_for_sim.surf": {
+    "sha256": "ff78b52384a0cdb3f35744f161cbb03ab38bddc112ffcc2cca473e6ff388ddff"
+   },
+   "Z23/la_endo.vol.dat": {
+    "sha256": "8f8a033e77ba5308b0e537c337f143f1e909da0a8ea90d2e7071d2cecb6666d2"
+   },
+   "Z23/lv_endo.vol.dat": {
+    "sha256": "92a4892b64267e4881dd68f129615fdb1f521f17af9c99dd0acb5092643a5e57"
+   },
+   "Z23/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a66dadc1d5bfbbd7a94b4c400422203ba5168469709836cf60bcb5bbc5e9df7b"
+   },
+   "Z23/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "29acbabaf30ee98a69053895d51033694fc0c0196ab8a39e8c91f2564b275062"
+   },
+   "Z23/ra_endo.vol.dat": {
+    "sha256": "405d99664387556fbb186d48cb4f92138a6f49c5483a79033708e77c59df1bb8"
+   },
+   "Z23/rv_endo.vol.dat": {
+    "sha256": "1586dce115c355656921170b8d350e5e966a756833394bc2e387a47dafe27b26"
+   },
+   "Z23/tags_EP.json": {
+    "text": "Z23 electrophisiology/tags_EP.json\nZ23 electrophisiology/tags_EP.json\nZ23 electrophisiology/tags_EP.json\nZ23 electrophisiology/tags_EP.json\nZ23 electrophisiology/tags_EP.json\nZ23 electrophisiology/tags_EP.json\n"
+   },
+   "Z23/tags_lvrv.json": {
+    "text": "Z23 tags_lvrv.json\nZ23 tags_lvrv.json\nZ23 tags_lvrv.json\nZ23 tags_lvrv.json\nZ23 tags_lvrv.json\n"
+   },
+   "Z24/LA_endo.surf": {
+    "sha256": "99d5652da1809b0b596fa0cc0fb0abf4d045bc30448020762d96a583ebb9dccd"
+   },
+   "Z24/LV_endo.surf": {
+    "sha256": "95ec66da9651ef15dd2e5f8f1cd7ad610650d737728213ba407fa7b7712c0a0c"
+   },
+   "Z24/RA_endo.surf": {
+    "sha256": "86f73b6c7b9e7b3fb67b4b466dfb49610f1e8823290835e0b448c8b2167798bd"
+   },
+   "Z24/RV_endo.surf": {
+    "sha256": "031fc2cf8d97bcf660291a586196c8acc8a132e87ab137cc33f71bf982953272"
+   },
+   "Z24/epicardium_for_sim.surf": {
+    "sha256": "2d7a126779bf7fba37d1ce2c0f3a635a027f904f4dbf97504004a58c0c6550f9"
+   },
+   "Z24/la_endo.vol.dat": {
+    "sha256": "8e164b28d14225ced04d12954bec44f726a27ca356071f22a40a587f67ce1862"
+   },
+   "Z24/lv_endo.vol.dat": {
+    "sha256": "fb07c1ddd451cf467516714f878d65e74a55999beab6f7555741f1adaa90ecc3"
+   },
+   "Z24/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "d65321587b927ea1ba461effb32d909fa9157e15b84016ee756e0a4117896dda"
+   },
+   "Z24/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "eb17a375d592f3372449fb114a5e5c700b2511e0eb76a7dbd029fbbf290b5771"
+   },
+   "Z24/ra_endo.vol.dat": {
+    "sha256": "747570e9417c167bee14d1f6ee0d654912a0960fafb309441d19368052f70d5c"
+   },
+   "Z24/rv_endo.vol.dat": {
+    "sha256": "409d56a24a8a77fed38ab0db576e561b31107a647e5abb0ce40faba186c1cf74"
+   },
+   "Z24/tags_EP.json": {
+    "text": "Z24 electrophisiology/tags_EP.json\nZ24 electrophisiology/tags_EP.json\nZ24 electrophisiology/tags_EP.json\nZ24 electrophisiology/tags_EP.json\n"
+   },
+   "Z24/tags_lvrv.json": {
+    "text": "Z24 tags_lvrv.json\nZ24 tags_lvrv.json\nZ24 tags_lvrv.json\n"
+   },
+   "Z25/LA_endo.surf": {
+    "sha256": "1533fcee15f2491479656591600e7971610b58fbaf45991621b60783c2e54de1"
+   },
+   "Z25/LV_endo.surf": {
+    "sha256": "7fa962fdf6737c09ac1682bb466fb1d6cce55ce7bfb9be7970a8cd566ccb56cc"
+   },
+   "Z25/RA_endo.surf": {
+    "sha256": "ed3f1c289135b8dbb8b83708c3c97797be22742391ef6f05be7c0132f1fc5e33"
+   },
+   "Z25/RV_endo.surf": {
+    "sha256": "7024e6c40b95a19530491323ea3eb8901263c88d99ba8f97e4ea685a332a0c59"
+   },
+   "Z25/epicardium_for_sim.surf": {
+    "sha256": "b4a372243a1742a3a4a3c82fdca163998233d3dc48feefb7c79da8d8c518b6de"
+   },
+   "Z25/la_endo.vol.dat": {
+    "sha256": "634a4f90a1aa15f3fbf3d0dd05e3de0c4fc1010a1d8808138162eacf4e16a64c"
+   },
+   "Z25/lv_endo.vol.dat": {
+    "sha256": "cfea8b7fcf03431de2bd94d9052aee7d531d209eecd1fb2c87edd1c7a9664276"
+   },
+   "Z25/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "6d62ceb017411913e462275e85bf9cd7e25dbf396762e1e5b9f3660b7b5e45f3"
+   },
+   "Z25/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "8ed016df9742378eaf50a12a72aa75af8bcdbfdbcab182bab3ba7805f33b0584"
+   },
+   "Z25/ra_endo.vol.dat": {
+    "sha256": "325df1608f693d7d0dd0124dcb9524661c37c76d05ae4f8899f94e075ec53ef7"
+   },
+   "Z25/rv_endo.vol.dat": {
+    "sha256": "16bbe05c4a20c51c971220f477763832296e2a053d9d1256b2cb3df7472ca45f"
+   },
+   "Z25/tags_EP.json": {
+    "text": "Z25 electrophisiology/tags_EP.json\nZ25 electrophisiology/tags_EP.json\nZ25 electrophisiology/tags_EP.json\nZ25 electrophisiology/tags_EP.json\nZ25 electrophisiology/tags_EP.json\n"
+   },
+   "Z25/tags_lvrv.json": {
+    "text": "Z25 tags_lvrv.json\nZ25 tags_lvrv.json\nZ25 tags_lvrv.json\nZ25 tags_lvrv.json\n"
+   },
+   "Z26/LA_endo.surf": {
+    "sha256": "e23e09ed5ef425a2a0ff213fdfabb252bf22de5fccb2de63f6b8451494d76835"
+   },
+   "Z26/LV_endo.surf": {
+    "sha256": "aae5897652fc60cf1745659506ec1e86eee0a95a03116e3491bf9a85b347bf33"
+   },
+   "Z26/RA_endo.surf": {
+    "sha256": "0752e4efeb2206c57b5160ebf38db4a036684e6eadbd3279ac58cca550d8200c"
+   },
+   "Z26/RV_endo.surf": {
+    "sha256": "5c9cfddb752ec426d122106bcf69ec40035eb0edf39317689acf6b56ffbe56ef"
+   },
+   "Z26/epicardium_for_sim.surf": {
+    "sha256": "1279d1ace1d29f3aa885e829edad8335726bea992500f0a00bd85665d968406c"
+   },
+   "Z26/la_endo.vol.dat": {
+    "sha256": "8893c0a2ccd4a305d42127ea74c02d51918733b411ce468d69f11d10ec9ae9ea"
+   },
+   "Z26/lv_endo.vol.dat": {
+    "sha256": "73a27d84a12a6645fe0df839ebf4823db3bf623c6f8f65d729e94a1755ef9790"
+   },
+   "Z26/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "c2c81a4102e1801b5875caaa3a17e884c022b99f8a4b68b45b361b71a3ed8025"
+   },
+   "Z26/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "c352f1c064f86d9d2a0e32677d761b1ba34e93645893ce157ac943c1f74de5ba"
+   },
+   "Z26/ra_endo.vol.dat": {
+    "sha256": "b11e291aeb037f891147aef41adbbe7e505c33e5b835ab40f12758ef85814c38"
+   },
+   "Z26/rv_endo.vol.dat": {
+    "sha256": "2971a1899a8bdc2b5efb686af94f6a49009b19af953f5088cd326cc0416def42"
+   },
+   "Z26/tags_EP.json": {
+    "text": "Z26 electrophisiology/tags_EP.json\nZ26 electrophisiology/tags_EP.json\nZ26 electrophisiology/tags_EP.json\nZ26 electrophisiology/tags_EP.json\nZ26 electrophisiology/tags_EP.json\nZ26 electrophisiology/tags_EP.json\n"
+   },
+   "Z26/tags_lvrv.json": {
+    "text": "Z26 tags_lvrv.json\nZ26 tags_lvrv.json\nZ26 tags_lvrv.json\nZ26 tags_lvrv.json\nZ26 tags_lvrv.json\n"
+   },
+   "Z27/LA_endo.surf": {
+    "sha256": "0415b90f0e4c6d20085ceeecd3e31e630926365378442f3fce3525f6d049be32"
+   },
+   "Z27/LV_endo.surf": {
+    "sha256": "47f019b958af51780261c682ecb1f155e89a96c35d6739a5506171b6fa4ecc5b"
+   },
+   "Z27/RA_endo.surf": {
+    "sha256": "7c345c7874be0c7c9655f9244d5c196a962dce136f6a2441b15c4559d7ba3a13"
+   },
+   "Z27/RV_endo.surf": {
+    "sha256": "2a752cd1af23cb37e9c2b1d5b035a24c543712951be35edd181beae6377313c1"
+   },
+   "Z27/epicardium_for_sim.surf": {
+    "sha256": "c339ae7ac8a337e6fa52b6b9b9865266751d9930b962aeb28d84433de6ab5c85"
+   },
+   "Z27/la_endo.vol.dat": {
+    "sha256": "e6a3ef2fa3ab7a97f61e32352a601409bc89f684f36daab1195d709eaa20b605"
+   },
+   "Z27/lv_endo.vol.dat": {
+    "sha256": "e6869c914deb7d5adcc79df1640b593690ce2e68ff5ebd7e4d37176abe9b53d1"
+   },
+   "Z27/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "027e26690d70a2c8aa0678097b830b3cd7d650b92ef25ad287831b7ac214c747"
+   },
+   "Z27/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "7a1869e420edd5ae87a87ab9f0d6e6b14d5802001e25c3ed3caf3b70effad260"
+   },
+   "Z27/ra_endo.vol.dat": {
+    "sha256": "a3af902c8f183f84ba43751ec6a013b505dc160035b1b6d7215f0e27f26b3cb7"
+   },
+   "Z27/rv_endo.vol.dat": {
+    "sha256": "127a845717abaad8a722d65edc705ca4df6dcf550ed74f56d23f2b5417f33ff7"
+   },
+   "Z27/tags_EP.json": {
+    "text": "Z27 electrophisiology/tags_EP.json\nZ27 electrophisiology/tags_EP.json\nZ27 electrophisiology/tags_EP.json\nZ27 electrophisiology/tags_EP.json\n"
+   },
+   "Z27/tags_lvrv.json": {
+    "text": "Z27 tags_lvrv.json\nZ27 tags_lvrv.json\nZ27 tags_lvrv.json\n"
+   },
+   "Z28/LA_endo.surf": {
+    "sha256": "f415f84f518b188e1294ad3df6952b84c9592c6b730fe7928349cea5c17769c1"
+   },
+   "Z28/LV_endo.surf": {
+    "sha256": "a11781b3a85d3b700ee479de43f51bfd75eabf238f6662a40bad1f06a8d9da03"
+   },
+   "Z28/RA_endo.surf": {
+    "sha256": "ab6d0633add147b79b80acd5b5f526763942dd1d9754dda0835747746bad6cee"
+   },
+   "Z28/RV_endo.surf": {
+    "sha256": "b0bbbdb4934c53e88271255922c459c62248e071f51de142a6963c19597b936c"
+   },
+   "Z28/epicardium_for_sim.surf": {
+    "sha256": "2116b20120baa5023177fb0c418544e5c48395ff09fb37eefc068efebd672876"
+   },
+   "Z28/la_endo.vol.dat": {
+    "sha256": "897c2d1f8da4116bc02c8bde1996a1bd23fd200157a562d79a0e0cbdd698bdc3"
+   },
+   "Z28/lv_endo.vol.dat": {
+    "sha256": "29ebcfe1326af94bdeb0ef1c0e17ba782fd1af7081d7ac463e05f981ae196ee3"
+   },
+   "Z28/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "f45fae21252fabf129de239574e81f275b9fd082f0166349f1c931bd132e4eab"
+   },
+   "Z28/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "3aa2d2dc2225fde0849f4cc81c5fd82840ee5d40563a3c38078f588063b96668"
+   },
+   "Z28/ra_endo.vol.dat": {
+    "sha256": "485a8538e618604b7eb11f84cd914776baa74d0eb9238f7cd0170a96a861881f"
+   },
+   "Z28/rv_endo.vol.dat": {
+    "sha256": "bf02c11e67e261e6c29e6dcd73540949ce8d212ad380b2731b9ca16c18d7f1e2"
+   },
+   "Z28/tags_EP.json": {
+    "text": "Z28 electrophisiology/tags_EP.json\nZ28 electrophisiology/tags_EP.json\nZ28 electrophisiology/tags_EP.json\nZ28 electrophisiology/tags_EP.json\nZ28 electrophisiology/tags_EP.json\n"
+   },
+   "Z28/tags_lvrv.json": {
+    "text": "Z28 tags_lvrv.json\nZ28 tags_lvrv.json\nZ28 tags_lvrv.json\nZ28 tags_lvrv.json\n"
+   },
+   "Z29/LA_endo.surf": {
+    "sha256": "253da53cf5a7ca9898cae32c6960c399c866fe08d131372cf704d97b55f0d080"
+   },
+   "Z29/LV_endo.surf": {
+    "sha256": "5f23d09f08e0c1677f7a903053d3c5c9365d712bdd1144a2ea86f863b5e0c56b"
+   },
+   "Z29/RA_endo.surf": {
+    "sha256": "8855bf051b9b0b75ed802063dc47e559c0fad0405c677a4ba93d2ab1e438f668"
+   },
+   "Z29/RV_endo.surf": {
+    "sha256": "b1e8af3d0fbb1824082f0ab386d21476b770080c893f6a16a48d1b230b316192"
+   },
+   "Z29/epicardium_for_sim.surf": {
+    "sha256": "632e14939b5a1c68cf051a80ddaaf8feb99f248920a6675c1fb1a944de224208"
+   },
+   "Z29/la_endo.vol.dat": {
+    "sha256": "3fbd7621514e252e6acca8ed0af1c2be04b128f2d72456921c9979401dc41a96"
+   },
+   "Z29/lv_endo.vol.dat": {
+    "sha256": "e327db71376b70646f36676dc11b4a7e34e85c040234b24e2e3c496b7470d7b8"
+   },
+   "Z29/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "edbb29583db7aa4400162b031da1792e64a901a957ab1a10909a581c6908f00e"
+   },
+   "Z29/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "86bef677cca2fe747457bf37c46a950409d65650fbd11e50666db45c474d144d"
+   },
+   "Z29/ra_endo.vol.dat": {
+    "sha256": "17e8f059fc6926cad12308976f32660ab52b6a5ee2b315a97a592a3b5fc9a557"
+   },
+   "Z29/rv_endo.vol.dat": {
+    "sha256": "f1c0317f2c23d4cb1c114dd5eca787d07a74dae8a8f4eba8c1eedc120f0e49a1"
+   },
+   "Z29/tags_EP.json": {
+    "text": "Z29 electrophisiology/tags_EP.json\nZ29 electrophisiology/tags_EP.json\nZ29 electrophisiology/tags_EP.json\nZ29 electrophisiology/tags_EP.json\nZ29 electrophisiology/tags_EP.json\nZ29 electrophisiology/tags_EP.json\n"
+   },
+   "Z29/tags_lvrv.json": {
+    "text": "Z29 tags_lvrv.json\nZ29 tags_lvrv.json\nZ29 tags_lvrv.json\nZ29 tags_lvrv.json\nZ29 tags_lvrv.json\n"
+   },
+   "Z30/LA_endo.surf": {
+    "sha256": "4120c2b8d0b939599aff76534eb814d3df34caf55ee6e9000b21854001fb443d"
+   },
+   "Z30/LV_endo.surf": {
+    "sha256": "d23163f27f97bb781323103590f2dc02912db0432c04a98d92492bf0e2fa73f1"
+   },
+   "Z30/RA_endo.surf": {
+    "sha256": "a62d50ea000009cc5a583814f9ff37d69598680221c774ed76de9b4cb91c0773"
+   },
+   "Z30/RV_endo.surf": {
+    "sha256": "0d43e39985e1f9a0b7bc59684e867290cc2a4b1870f5aae8a8f35011f221c738"
+   },
+   "Z30/epicardium_for_sim.surf": {
+    "sha256": "87398654c142505292e5a9dd906940377b8ebc2693d443e7096a88f486e8a73d"
+   },
+   "Z30/la_endo.vol.dat": {
+    "sha256": "224b45d70128323728f8c3de5674286751869ba9267698f28641ba63c68145ee"
+   },
+   "Z30/lv_endo.vol.dat": {
+    "sha256": "4f433cfbb58f0d4cc0fc2d7266e9b5b8627b278f5fdc990521a3c6c344db5fff"
+   },
+   "Z30/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "afdf7657f743168d5e5aedd57dd6803bc278573bd0e9c54560a586034d787f39"
+   },
+   "Z30/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "03168d598aff2951afbccc3dd30125adb37306117dc6a70bcad9e6f9f1b6b513"
+   },
+   "Z30/ra_endo.vol.dat": {
+    "sha256": "5fa326d45d8343eee24fa20ea3f2282612288285a18f7babb50aef753f0de69e"
+   },
+   "Z30/rv_endo.vol.dat": {
+    "sha256": "477ebc90eb06a21d67512c2bb186665878a13d325b89aac857804ce1b8927dec"
+   },
+   "Z30/tags_EP.json": {
+    "text": "Z30 electrophisiology/tags_EP.json\nZ30 electrophisiology/tags_EP.json\nZ30 electrophisiology/tags_EP.json\nZ30 electrophisiology/tags_EP.json\n"
+   },
+   "Z30/tags_lvrv.json": {
+    "text": "Z30 tags_lvrv.json\nZ30 tags_lvrv.json\nZ30 tags_lvrv.json\n"
+   },
+   "Z31/LA_endo.surf": {
+    "sha256": "fccb6a9055df63f002c136a16c93afc8d1db017aa90dd3257df799fd964cd4d5"
+   },
+   "Z31/LV_endo.surf": {
+    "sha256": "edfbeaa931b21bead5dbeb7af36861e65c13592f54d9b5a3b2baba27b5b5d3bc"
+   },
+   "Z31/RA_endo.surf": {
+    "sha256": "b819388416f879037fdb1ac6c8a7f6baf6a7c0a04b670a23150dc1d1ba9b3788"
+   },
+   "Z31/RV_endo.surf": {
+    "sha256": "94875c087113c2ee873d08fb49e955ef302cf773c0037ff75684075032bde792"
+   },
+   "Z31/epicardium_for_sim.surf": {
+    "sha256": "bc82ce81fd3d4a56f171a838b648e225df6e6fc355f9c1207c78e54e0ca577ec"
+   },
+   "Z31/la_endo.vol.dat": {
+    "sha256": "726dc4a1e951da4931c2bc2f9ea7c0f07225a9ec27091718a8c92586ee095b9d"
+   },
+   "Z31/lv_endo.vol.dat": {
+    "sha256": "23317d8c3a8c7c0624c5cd25884ad2a651df57f729dc203f79d2529faa96875b"
+   },
+   "Z31/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "c7c9d9cb4061e3936ec0858fc431d5da5236390b8ed3afe175765f41669de2a6"
+   },
+   "Z31/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "e55b85bd2c0e6649a746a69455de22d907c5339290bd95423c8c9db24f8743a2"
+   },
+   "Z31/ra_endo.vol.dat": {
+    "sha256": "1f7a465d38e62bddd0b726115f4cd422287d6e5b492a8f4069a702eeb54eb21d"
+   },
+   "Z31/rv_endo.vol.dat": {
+    "sha256": "f33a468f1cf14aea923a37962defbd75c446dcbec0731dc14658479b0f9cdfae"
+   },
+   "Z31/tags_EP.json": {
+    "text": "Z31 electrophisiology/tags_EP.json\nZ31 electrophisiology/tags_EP.json\nZ31 electrophisiology/tags_EP.json\nZ31 electrophisiology/tags_EP.json\nZ31 electrophisiology/tags_EP.json\n"
+   },
+   "Z31/tags_lvrv.json": {
+    "text": "Z31 tags_lvrv.json\nZ31 tags_lvrv.json\nZ31 tags_lvrv.json\nZ31 tags_lvrv.json\n"
+   },
+   "Z32/LA_endo.surf": {
+    "sha256": "5456368afeec2a93654ab8a58e8cf1190075d7cf09e200027450bef9aec7950e"
+   },
+   "Z32/LV_endo.surf": {
+    "sha256": "e408e750fca7c47ae7f0864cf995a9c223d70c4e8b75da8bde9bbd07d0b9a296"
+   },
+   "Z32/RA_endo.surf": {
+    "sha256": "b9a943d46b47364e19d307227a9b9cc776ce886dfc4ff79896e7d29e5de16403"
+   },
+   "Z32/RV_endo.surf": {
+    "sha256": "248581bfe52a0cbdfcb5e9614c14d1f2ad31ec93a35b2c7010acaaa4a1db8d29"
+   },
+   "Z32/epicardium_for_sim.surf": {
+    "sha256": "95b2d5bd0e6b2580d89af852fe2c1c9213ad11b7d09e8a6972c521a31f79344c"
+   },
+   "Z32/la_endo.vol.dat": {
+    "sha256": "1d60502a4969e24e33736d916f490e4aa9fa02d0a603b2460037e83d06413674"
+   },
+   "Z32/lv_endo.vol.dat": {
+    "sha256": "321a8bfa08c6879f32675f397d36c4f468f1656e27370dd025ccf90b9010998f"
+   },
+   "Z32/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "992c08ff299f7496d029e003965e588d1dec53a6e4e38db9fb62ce4b41378735"
+   },
+   "Z32/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "d114549f6cbdd1e3119a6751f49e638a11e204494867ffe50fbb09436dbfdf97"
+   },
+   "Z32/ra_endo.vol.dat": {
+    "sha256": "9ad344d7a2d06142e8321ed2fd32691d81b5c17852f8a356b38527590e40d6d7"
+   },
+   "Z32/rv_endo.vol.dat": {
+    "sha256": "452c1177961b5440432d5e8a06ef17d1b1c8a8191aa482a506aad0efa53fcc93"
+   },
+   "Z32/tags_EP.json": {
+    "text": "Z32 electrophisiology/tags_EP.json\nZ32 electrophisiology/tags_EP.json\nZ32 electrophisiology/tags_EP.json\nZ32 electrophisiology/tags_EP.json\nZ32 electrophisiology/tags_EP.json\nZ32 electrophisiology/tags_EP.json\n"
+   },
+   "Z32/tags_lvrv.json": {
+    "text": "Z32 tags_lvrv.json\nZ32 tags_lvrv.json\nZ32 tags_lvrv.json\nZ32 tags_lvrv.json\nZ32 tags_lvrv.json\n"
+   },
+   "Z33/LA_endo.surf": {
+    "sha256": "c5580351e7cfcacb86f168f5d9427f06c4a33302a774ffb12467aa22d79f4e98"
+   },
+   "Z33/LV_endo.surf": {
+    "sha256": "0ba8e64a62e6c1d4bb1d49e110c47b6eac71365aa4267d6cc91df7d651d87e8d"
+   },
+   "Z33/RA_endo.surf": {
+    "sha256": "30ef425197625efdc76109b9912f7df72b8400d544d44c9418694274333742cf"
+   },
+   "Z33/RV_endo.surf": {
+    "sha256": "a92b2412773be5ce8b301ae743c9ec4b45eae4719343f30cab9d1c3435a568ba"
+   },
+   "Z33/epicardium_for_sim.surf": {
+    "sha256": "0b55937bd848bd76da22bdc6cbebf1fa00d387a41001fc8a9a7e9a8b06b09a23"
+   },
+   "Z33/la_endo.vol.dat": {
+    "sha256": "fec1a7f7288646eeb465d08a818b4607f02211f9d0c1ac02cc9d4f35c2e048a5"
+   },
+   "Z33/lv_endo.vol.dat": {
+    "sha256": "1ed3871e367b6b64df1e9375cfb5198e51f12a0b64c6d9069ae4b5971dc29b67"
+   },
+   "Z33/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "7fd43edbe3be2b5da1e05b4df0021e60a8af1b2a431814a12346d3cece4b47f6"
+   },
+   "Z33/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "1bd494ead0d4f67cea3e71a52fc7e8c91a21dd5986b68985a4fbaa08da48a650"
+   },
+   "Z33/ra_endo.vol.dat": {
+    "sha256": "f5d6c06463ec4ea8406a3ef3c59f50759656abf834f6985a5e63f25e258c3c95"
+   },
+   "Z33/rv_endo.vol.dat": {
+    "sha256": "933964488e59d1df3693c70fa40a890a042313543cc732ecf5e2fe58782ce19a"
+   },
+   "Z33/tags_EP.json": {
+    "text": "Z33 electrophisiology/tags_EP.json\nZ33 electrophisiology/tags_EP.json\nZ33 electrophisiology/tags_EP.json\nZ33 electrophisiology/tags_EP.json\n"
+   },
+   "Z33/tags_lvrv.json": {
+    "text": "Z33 tags_lvrv.json\nZ33 tags_lvrv.json\nZ33 tags_lvrv.json\n"
+   },
+   "Z34/LA_endo.surf": {
+    "sha256": "525a9a240954ef5d524461eb5c0526c9c8486d26a1ba8dcc8b0d399b6daf0732"
+   },
+   "Z34/LV_endo.surf": {
+    "sha256": "12910ac88e0893fed21effffc2dc3edce09ad906b3ba80c43a8deb9876793726"
+   },
+   "Z34/RA_endo.surf": {
+    "sha256": "d0cb979fc1ad66922692f2090ed7af372715360925acc2964b96d9b92e6c1608"
+   },
+   "Z34/RV_endo.surf": {
+    "sha256": "f4d0fd2e121ca8ade1ddf7e55b9e279bc4d5e1feb3c025e8c0103a8385a19449"
+   },
+   "Z34/epicardium_for_sim.surf": {
+    "sha256": "cff0e459423c5b13cd2a5b49cd8af7a94973b88b93c443a33516b8172a56dfb1"
+   },
+   "Z34/la_endo.vol.dat": {
+    "sha256": "b0b4874e802b25b4f596b61b30e895aa57171293afd4cb392add1e5bd6742c8e"
+   },
+   "Z34/lv_endo.vol.dat": {
+    "sha256": "9adc0651640f4621f490596af5f8de090c99c3ca879eb1d2a1a7f0718204cbbe"
+   },
+   "Z34/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "2fd5edf22063e4944c79e02a82092b62b9563e37744e3704ebd12ee827e897f6"
+   },
+   "Z34/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "f4d33f01a3cb53f552d7442451e56d4c5865fca9eee9df266551b075793eea0d"
+   },
+   "Z34/ra_endo.vol.dat": {
+    "sha256": "e329d74e463ee4cf733aa64e2fc803b19f214c1176b06652af0f0f22bb68e458"
+   },
+   "Z34/rv_endo.vol.dat": {
+    "sha256": "2f3826ab9c02b4640d520b3c9cebf2ed67c755c406156ca6b40c53960fd2e1a3"
+   },
+   "Z34/tags_EP.json": {
+    "text": "Z34 electrophisiology/tags_EP.json\nZ34 electrophisiology/tags_EP.json\nZ34 electrophisiology/tags_EP.json\nZ34 electrophisiology/tags_EP.json\nZ34 electrophisiology/tags_EP.json\n"
+   },
+   "Z34/tags_lvrv.json": {
+    "text": "Z34 tags_lvrv.json\nZ34 tags_lvrv.json\nZ34 tags_lvrv.json\nZ34 tags_lvrv.json\n"
+   },
+   "Z35/LA_endo.surf": {
+    "sha256": "8fe3706eca475a6bc9fc16183d90b1d057c4611889b8db9f2ddc0fb21c1f0984"
+   },
+   "Z35/LV_endo.surf": {
+    "sha256": "37813552f423496472f13581e2333683a10958f90b8e887ad623914cff474b3f"
+   },
+   "Z35/RA_endo.surf": {
+    "sha256": "a2bf629d2d26390f79049c8a5072537b95aeba5de70a0278201702362e14b653"
+   },
+   "Z35/RV_endo.surf": {
+    "sha256": "45f15d5b2f72e363e9a30543914a7e0d09e594c41d4372367b6a3c08e473f626"
+   },
+   "Z35/epicardium_for_sim.surf": {
+    "sha256": "1420cba9d1fd88932880c354e300c4cc2723b4017dfb6825cc016f9d165ca08a"
+   },
+   "Z35/la_endo.vol.dat": {
+    "sha256": "a1f05cade1b79700e4f0e4a8bdf8c9265cf84afe78ac638eea38e109d812c42d"
+   },
+   "Z35/lv_endo.vol.dat": {
+    "sha256": "2c6ee5af7b7c7ee3b018c22b94573067b5839f73f620a623f4db78356aca4bb2"
+   },
+   "Z35/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "963a00a250cc4de017c864cd12ecdc38619e66592b250ca693307c119d9dfd31"
+   },
+   "Z35/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "6f2f999573799036ad58435119b46dec68712b1f95a75a56bfbfb0fd1ad4a1c5"
+   },
+   "Z35/ra_endo.vol.dat": {
+    "sha256": "7afc247363db0ba3fb200b0959ecc877c52ba30ff6f8964a4a64f98211bc7679"
+   },
+   "Z35/rv_endo.vol.dat": {
+    "sha256": "34b78bd340cddfe12db7ed4303fb0c723a092e0723dca9d1046307bf011cfb8b"
+   },
+   "Z35/tags_EP.json": {
+    "text": "Z35 electrophisiology/tags_EP.json\nZ35 electrophisiology/tags_EP.json\nZ35 electrophisiology/tags_EP.json\nZ35 electrophisiology/tags_EP.json\nZ35 electrophisiology/tags_EP.json\nZ35 electrophisiology/tags_EP.json\n"
+   },
+   "Z35/tags_lvrv.json": {
+    "text": "Z35 tags_lvrv.json\nZ35 tags_lvrv.json\nZ35 tags_lvrv.json\nZ35 tags_lvrv.json\nZ35 tags_lvrv.json\n"
+   },
+   "Z36/LA_endo.surf": {
+    "sha256": "229a7de1c5dda5e7ca67fba6d80c3462e55191dd71e2ad7645b72148aa5d4355"
+   },
+   "Z36/LV_endo.surf": {
+    "sha256": "3fa06bd423d7774aede830bce55a2841769d14c23880ee3badf27de11cd5e709"
+   },
+   "Z36/RA_endo.surf": {
+    "sha256": "d65ccf24a23c5fbb21e2ac9ce9f9067baf6533634d7dc5bd890e6dcfdd211d9f"
+   },
+   "Z36/RV_endo.surf": {
+    "sha256": "a82e4026db5bbb72e992f83d6fe60bb1ed41cf35d1181f397f6607b087c12f10"
+   },
+   "Z36/epicardium_for_sim.surf": {
+    "sha256": "b75fcb927a0841064f3c759b41f2d4b19fdd5f7d710d8efcae9a331631bec5fc"
+   },
+   "Z36/la_endo.vol.dat": {
+    "sha256": "d48557bb36fc99543ffb4bf60a5bd5f2c814047a95e9bbd5ce0bb2c59046cb40"
+   },
+   "Z36/lv_endo.vol.dat": {
+    "sha256": "bc5ccd8422372b805f7ae5cce5109a15a0ac83a537189fa3e6f573ae11ef9203"
+   },
+   "Z36/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a8daf89dc00a1dc2da90e588144d326a40deacca543484094fbef2ad293bc98e"
+   },
+   "Z36/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "eaa41cc7c1a6a5a1cae51b59eda30c97a0b57ebc9c3ab6a8f5fbae28046d3bba"
+   },
+   "Z36/ra_endo.vol.dat": {
+    "sha256": "7501cad1482d0790bc0ba9d8e4c9aeaee90f087634dac3a524f11d0b4b87a722"
+   },
+   "Z36/rv_endo.vol.dat": {
+    "sha256": "d49f26d9ef4b4e50dabd201e6bfd00394c10e8edeacc2d3f7a250bc3905e0d30"
+   },
+   "Z36/tags_EP.json": {
+    "text": "Z36 electrophisiology/tags_EP.json\nZ36 electrophisiology/tags_EP.json\nZ36 electrophisiology/tags_EP.json\nZ36 electrophisiology/tags_EP.json\n"
+   },
+   "Z36/tags_lvrv.json": {
+    "text": "Z36 tags_lvrv.json\nZ36 tags_lvrv.json\nZ36 tags_lvrv.json\n"
+   },
+   "Z37/LA_endo.surf": {
+    "sha256": "d68505941c0da54c719913e5f40515a3fd7cdad9575f626d625ca0046a1c0725"
+   },
+   "Z37/LV_endo.surf": {
+    "sha256": "7d307dd1de9b94f628c9521882662e2e42cf245f3f0aee7b5e602095ed13b857"
+   },
+   "Z37/RA_endo.surf": {
+    "sha256": "45bb1f5838a1227ba8761a72edd192f42bace87c5b4288677b8843142204a273"
+   },
+   "Z37/RV_endo.surf": {
+    "sha256": "9b7b2e8aee8b0336140e587ec9a0ffa7f51b172983adece5c5c3e2cc1cd157b9"
+   },
+   "Z37/epicardium_for_sim.surf": {
+    "sha256": "c2f2c6fb4d6d13e16451eda31350d4c84f4d46c11d4a44ad3ba31b19ae3ccb0b"
+   },
+   "Z37/la_endo.vol.dat": {
+    "sha256": "b8b7c72fdb37e5554e5e0c6ee1292151f862b7cc4046cfc5b2d1efe4b0bae806"
+   },
+   "Z37/lv_endo.vol.dat": {
+    "sha256": "3b7a0235b73d7672185b60037272fcb5cb4217e19839a81bed3c83fe56b69fe4"
+   },
+   "Z37/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a9b59a9fbd048687ffe4ae3512dc7a1cdec6f03818fc2a2a905bac64529ee8a7"
+   },
+   "Z37/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "8f0b09e6c042c0eb345f20b19f72f18421fd72c9d05e4ef8395fe0a950c39165"
+   },
+   "Z37/ra_endo.vol.dat": {
+    "sha256": "f656238f215d63e087cd70eb895f4cadf6bd0be2f39d29872ac27cf170caac21"
+   },
+   "Z37/rv_endo.vol.dat": {
+    "sha256": "f3690c2f073465c004a9f8993962e6c5201ba426a0f1574e4dabf94a9d58844e"
+   },
+   "Z37/tags_EP.json": {
+    "text": "Z37 electrophisiology/tags_EP.json\nZ37 electrophisiology/tags_EP.json\nZ37 electrophisiology/tags_EP.json\nZ37 electrophisiology/tags_EP.json\nZ37 electrophisiology/tags_EP.json\n"
+   },
+   "Z37/tags_lvrv.json": {
+    "text": "Z37 tags_lvrv.json\nZ37 tags_lvrv.json\nZ37 tags_lvrv.json\nZ37 tags_lvrv.json\n"
+   },
+   "Z38/LA_endo.surf": {
+    "sha256": "bca899e59e98e9e5bee26bc54cfe4fc7c6818453ea3f9b24352d9eef93cdeb3a"
+   },
+   "Z38/LV_endo.surf": {
+    "sha256": "c4b12f37da8b2fed5a5fa4a604465e2f561b8c80d2e694dd0c9eee7aeb891762"
+   },
+   "Z38/RA_endo.surf": {
+    "sha256": "c7b4e866a2137e927d21790b517359741c1fea56a0bb0f36ea29cf71b89c4044"
+   },
+   "Z38/RV_endo.surf": {
+    "sha256": "4b7fd03dc226511f24af491846b784e99fa295ba915ebaa092ce040f476a3288"
+   },
+   "Z38/epicardium_for_sim.surf": {
+    "sha256": "6627930ba27c7c31fb08536eff5af6ed7a9fc6b84a858206f1a4bc99c1b200ec"
+   },
+   "Z38/la_endo.vol.dat": {
+    "sha256": "03c0e4b7af30b4d1ae5ddc7a18ded094292f68e027e13528f29be2da0faee03e"
+   },
+   "Z38/lv_endo.vol.dat": {
+    "sha256": "849ba6d347aed9688902ca7676d4be138d626db70d4b84580c006e3f3bc83723"
+   },
+   "Z38/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "14001fbbe39cb29f6899405bb9073fa0451a40670ffd255f2ab3265619ebd859"
+   },
+   "Z38/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "ec6d1a5afab6e5ef152575bb385e12516bd9a4d91f2c37ec594ff7f54694dada"
+   },
+   "Z38/ra_endo.vol.dat": {
+    "sha256": "8944d8f9b121abcac350aec52d297edecd27d878eee62fba5120c3c65697c032"
+   },
+   "Z38/rv_endo.vol.dat": {
+    "sha256": "bf7442ae5139efa51f4d16d09329579def647430b466180017fc8cddeb95991a"
+   },
+   "Z38/tags_EP.json": {
+    "text": "Z38 electrophisiology/tags_EP.json\nZ38 electrophisiology/tags_EP.json\nZ38 electrophisiology/tags_EP.json\nZ38 electrophisiology/tags_EP.json\nZ38 electrophisiology/tags_EP.json\nZ38 electrophisiology/tags_EP.json\n"
+   },
+   "Z38/tags_lvrv.json": {
+    "text": "Z38 tags_lvrv.json\nZ38 tags_lvrv.json\nZ38 tags_lvrv.json\nZ38 tags_lvrv.json\nZ38 tags_lvrv.json\n"
+   },
+   "Z39/LA_endo.surf": {
+    "sha256": "bcaf6f6b21a81b3f024d99f6dca795b1b296e8c7ceba3ea186252fc5f9f36801"
+   },
+   "Z39/LV_endo.surf": {
+    "sha256": "e45ce1ce4ac04c7c7d32562bdb2a88a09cfdd36044c4b74c6bab3fea0f9d604a"
+   },
+   "Z39/RA_endo.surf": {
+    "sha256": "d18c579e1b5f31eb4b65fa258e40e4398fe1cf68b56d42eaa3a70d2796373b12"
+   },
+   "Z39/RV_endo.surf": {
+    "sha256": "7b43eba2de9883e92ad8d6dae153b3894b1032bb0e76c12c96c0f9b6028bed42"
+   },
+   "Z39/epicardium_for_sim.surf": {
+    "sha256": "705c8bc477dd86bd0579e3e341bb0aaf607b0e4366958d143dff1066c2d73e56"
+   },
+   "Z39/la_endo.vol.dat": {
+    "sha256": "231a81d12a20493df8a9da656dafbdbd15551649b6c0ff898bfe25cbea765b9f"
+   },
+   "Z39/lv_endo.vol.dat": {
+    "sha256": "56a8d923dad04cac80530294f42594f1dc58778c275b3bf1bdf57500294c4693"
+   },
+   "Z39/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "8ae3678bb6437e4c3db7a390983332a218e02bdfe4c5c0a2cc227b8b12c0ac5e"
+   },
+   "Z39/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "8c6f8bfc1208aaacf6337887656d2a3193d2c3c694eb8db34e014a0eb49cb121"
+   },
+   "Z39/ra_endo.vol.dat": {
+    "sha256": "2092a35b106a3aea02996644b83325be123a6d8753c51d36b7a92dff40caff33"
+   },
+   "Z39/rv_endo.vol.dat": {
+    "sha256": "802f451cbbb2f14e8fb573f795786573ca361eca28d59eaa20f27ff783fe720f"
+   },
+   "Z39/tags_EP.json": {
+    "text": "Z39 electrophisiology/tags_EP.json\nZ39 electrophisiology/tags_EP.json\nZ39 electrophisiology/tags_EP.json\nZ39 electrophisiology/tags_EP.json\n"
+   },
+   "Z39/tags_lvrv.json": {
+    "text": "Z39 tags_lvrv.json\nZ39 tags_lvrv.json\nZ39 tags_lvrv.json\n"
+   },
+   "Z40/LA_endo.surf": {
+    "sha256": "0534feb3a75e8f9a00d82b99a0a09432c37a7690c305e80a95ce0b314d11b60c"
+   },
+   "Z40/LV_endo.surf": {
+    "sha256": "47f5496ce2542aba3777ffbcf4ce4b4d781c68253f0131afcbf0b2195add84e5"
+   },
+   "Z40/RA_endo.surf": {
+    "sha256": "423a08c4934bbf9415c90554d4be0b7eeee6b644a2dbed7846dad755f7f0f93c"
+   },
+   "Z40/RV_endo.surf": {
+    "sha256": "a9dcd3c05b882f7a9d1dace1e329a38b0c46b89d175cb6b05eeea388d4e7062e"
+   },
+   "Z40/epicardium_for_sim.surf": {
+    "sha256": "0ecc23f89e5c5a2525c726bc4b4e07e471c6658bdc32c82c40f4c30f140725ad"
+   },
+   "Z40/la_endo.vol.dat": {
+    "sha256": "39d6868eea7a2a89c2917edff2314aca567375943ea0dc32b0735e4c4b67078d"
+   },
+   "Z40/lv_endo.vol.dat": {
+    "sha256": "a2086666a37d3b4f0cdee845493a61d6f9fb22f7dc8745c595867ddf42d41fc0"
+   },
+   "Z40/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "2c6028ae43e9441d6b3007a81d085bf15f352f34fbec9d411d7a6a5146c5cf38"
+   },
+   "Z40/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "65be13610d160d4581570a4a19827b1e16aa933dbcc77d7eda1917f8a6faa016"
+   },
+   "Z40/ra_endo.vol.dat": {
+    "sha256": "ac3cca09f912822c9fa7e4943f46f098910b4f9328ce9d81dc8b925a898423e3"
+   },
+   "Z40/rv_endo.vol.dat": {
+    "sha256": "d138fa6faf4d5ebcdeab0e2debdd6f718aef1769f05501574c180632c4e18997"
+   },
+   "Z40/tags_EP.json": {
+    "text": "Z40 electrophisiology/tags_EP.json\nZ40 electrophisiology/tags_EP.json\nZ40 electrophisiology/tags_EP.json\nZ40 electrophisiology/tags_EP.json\nZ40 electrophisiology/tags_EP.json\n"
+   },
+   "Z40/tags_lvrv.json": {
+    "text": "Z40 tags_lvrv.json\nZ40 tags_lvrv.json\nZ40 tags_lvrv.json\nZ40 tags_lvrv.json\n"
+   },
+   "Z41/LA_endo.surf": {
+    "sha256": "6830ee81365fd52bd344113da8c21c9d15170eea6bd9c111cebbb83d005ed80b"
+   },
+   "Z41/LV_endo.surf": {
+    "sha256": "f6b5d44d2b30f4a7f5ee1c8a15174d22dc6fdd28d08a04c55ac6cd8e8c565113"
+   },
+   "Z41/RA_endo.surf": {
+    "sha256": "6e8b509fea8438c3ec54954c5b4c62b7da3b2f60bd1892e43f3461770ec1508c"
+   },
+   "Z41/RV_endo.surf": {
+    "sha256": "8c4455886d049ce7450503bb333a432de93fb8dd8ef35541fac33ae7f0bd8eee"
+   },
+   "Z41/epicardium_for_sim.surf": {
+    "sha256": "fb2af31fda750cbd31dec07f33c5da8a989f43f206d41c7c3bad24fe4239ceb3"
+   },
+   "Z41/la_endo.vol.dat": {
+    "sha256": "284ca4bb705546a5bd7004337f6338b54c86c679b43386d02cdcd72a7aa2c736"
+   },
+   "Z41/lv_endo.vol.dat": {
+    "sha256": "5a5e588c8aae2b4a5695636949f0078630e19ffe9fef05ec16156f8e5c2ce0f0"
+   },
+   "Z41/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "bf369a38b102b3546881a1f2cb5987a1669f13ea2d0bcf9ae263e85da54dbc01"
+   },
+   "Z41/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "f326d1461ab8292642c673957b27f643b90b0e9679ea3cdebb1e87aa4b2fc688"
+   },
+   "Z41/ra_endo.vol.dat": {
+    "sha256": "6d989fe121174dafa4eb5ae969282fe56aa612ccc13ba050c546604759de3f35"
+   },
+   "Z41/rv_endo.vol.dat": {
+    "sha256": "90e77f1f1cf814247e38d9644d919cfbc2b1e85b5b5ebf4ab891a471c4f40580"
+   },
+   "Z41/tags_EP.json": {
+    "text": "Z41 electrophisiology/tags_EP.json\nZ41 electrophisiology/tags_EP.json\nZ41 electrophisiology/tags_EP.json\nZ41 electrophisiology/tags_EP.json\nZ41 electrophisiology/tags_EP.json\nZ41 electrophisiology/tags_EP.json\n"
+   },
+   "Z41/tags_lvrv.json": {
+    "text": "Z41 tags_lvrv.json\nZ41 tags_lvrv.json\nZ41 tags_lvrv.json\nZ41 tags_lvrv.json\nZ41 tags_lvrv.json\n"
+   },
+   "Z42/LA_endo.surf": {
+    "sha256": "a78aff87814ce774d1b1bce8cd9313669333d610d5f575a59e8acb767bf44031"
+   },
+   "Z42/LV_endo.surf": {
+    "sha256": "f73f32bf4c453873ae8d3712b4ab448f6325c34eb5c944832ab5b3b35e056339"
+   },
+   "Z42/RA_endo.surf": {
+    "sha256": "cef92a3a7c100221bf21a06f1d97ff52e8c48a0b63968f51192b864ff54124cb"
+   },
+   "Z42/RV_endo.surf": {
+    "sha256": "2e521212efe24c693014e45f46d679812fb7716096aa7d602d7377ef047bd8b9"
+   },
+   "Z42/epicardium_for_sim.surf": {
+    "sha256": "ffaa465acc3ac1e096f5b28852de107989dee6cb5fbbe65f1a308fe521de4e55"
+   },
+   "Z42/la_endo.vol.dat": {
+    "sha256": "421fc17c46a63e2153e6cd5b7a447b841e7500772897c4f3cb01d8b5bd87c910"
+   },
+   "Z42/lv_endo.vol.dat": {
+    "sha256": "366947e473c1df730f932d712b1505ca198c158951aa7fbc845ace2044065f0d"
+   },
+   "Z42/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "507ba7f341ef6e7265572d0fc4c90b5b647c0552975fa3eccaa2246efea68b57"
+   },
+   "Z42/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "87281be1b44db8b60c40d5315d6b2f7cac24dbce86ff0e42c0af641a62b258c1"
+   },
+   "Z42/ra_endo.vol.dat": {
+    "sha256": "078d8510dd6eba32de1740befb85864c7ff277f7cbfb6dcc49c2b1a4b45ee8ee"
+   },
+   "Z42/rv_endo.vol.dat": {
+    "sha256": "0342618fc189eaa5d9e51e05acbca2ec5862848a77b0cecd4c6832637f4a86ae"
+   },
+   "Z42/tags_EP.json": {
+    "text": "Z42 electrophisiology/tags_EP.json\nZ42 electrophisiology/tags_EP.json\nZ42 electrophisiology/tags_EP.json\nZ42 electrophisiology/tags_EP.json\n"
+   },
+   "Z42/tags_lvrv.json": {
+    "text": "Z42 tags_lvrv.json\nZ42 tags_lvrv.json\nZ42 tags_lvrv.json\n"
+   },
+   "Z43/LA_endo.surf": {
+    "sha256": "33173397bd8944a8a9c981a4e6043eabd3394ccdcd600776ec81a178ce76ff99"
+   },
+   "Z43/LV_endo.surf": {
+    "sha256": "e2b9cf64eef2d0ff00e3ddb03cc19a2924fba7b6fb759ff7cd9a01ae29f5ce84"
+   },
+   "Z43/RA_endo.surf": {
+    "sha256": "89b9a2169e7c6d9175ef75aff7b1337499910f0983e6c878e53958f4628cc8df"
+   },
+   "Z43/RV_endo.surf": {
+    "sha256": "5ef80518dee1ff022016b7d79582a1e1b40da0c82d06d0125b734e56d9372144"
+   },
+   "Z43/epicardium_for_sim.surf": {
+    "sha256": "20d52bb52009c7bd79aab20df17a48b272c9cf4f15bcf3c5ef5f5f888ec08561"
+   },
+   "Z43/la_endo.vol.dat": {
+    "sha256": "688621ccf30b0390bc96ca1908e9e7b7aaa472ccb2ddbd55091ca469e7d549f7"
+   },
+   "Z43/lv_endo.vol.dat": {
+    "sha256": "1e2835139461bae6d0d4f80fc4798a10522fd8cfc44bcb7403218c1a11cb79ac"
+   },
+   "Z43/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "a48da936db3c8729df02046d38e5176ef1a25130befdfc0b980eb6a847d893e0"
+   },
+   "Z43/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "02d31417b18a250193b41fab8e7a58384bd30c734e3a60678c2dfd37151a6ec5"
+   },
+   "Z43/ra_endo.vol.dat": {
+    "sha256": "cb9059a8fc01b84a7c0112ad361deb9fae46680364f0b29d9431fde8032ee309"
+   },
+   "Z43/rv_endo.vol.dat": {
+    "sha256": "bb72fc0d274a06b2779c0a8cb22518e82dc12cc034247b4e34194aadb75c7de3"
+   },
+   "Z43/tags_EP.json": {
+    "text": "Z43 electrophisiology/tags_EP.json\nZ43 electrophisiology/tags_EP.json\nZ43 electrophisiology/tags_EP.json\nZ43 electrophisiology/tags_EP.json\nZ43 electrophisiology/tags_EP.json\n"
+   },
+   "Z43/tags_lvrv.json": {
+    "text": "Z43 tags_lvrv.json\nZ43 tags_lvrv.json\nZ43 tags_lvrv.json\nZ43 tags_lvrv.json\n"
+   },
+   "Z44/LA_endo.surf": {
+    "sha256": "5f60e7f43f2002ddba33705bc75406b6f2575ba47ab981eed594beedaff815a6"
+   },
+   "Z44/LV_endo.surf": {
+    "sha256": "11779c39f9da6210a1ff0209ab28563202be54b191c483ef4aee89c2d449dd11"
+   },
+   "Z44/RA_endo.surf": {
+    "sha256": "78df2c65b4303fedbe7dff7fb89ffeb27013ee6f4fb2c9e51869131f6925b9eb"
+   },
+   "Z44/RV_endo.surf": {
+    "sha256": "043787b5d5c1a3f7d1353ecc6570a7cfde8920e6fdf790f0d20bf7427c134739"
+   },
+   "Z44/epicardium_for_sim.surf": {
+    "sha256": "d1751971b0145048c13214fc38512119a19a13ca3edaf63bc8ea39bbe4c4115f"
+   },
+   "Z44/la_endo.vol.dat": {
+    "sha256": "c9564941c782a0e2d4e75b3c2a3afb5b19550f2b1f2524b3d10ba8424b231413"
+   },
+   "Z44/lv_endo.vol.dat": {
+    "sha256": "d4a27081d4ca914cc5ad7323d57c02a016a3739eb9be3dfb7aaeb3ced394cbc5"
+   },
+   "Z44/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "547222a2cac23afd629178d62915724adf4f3b4d763867649b6880674b490808"
+   },
+   "Z44/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "60b18e5fdc9a037ccebaad5ff82ed9895c3f4a24f71626783e846ece5c97c9e0"
+   },
+   "Z44/ra_endo.vol.dat": {
+    "sha256": "851b099cb2c586eb77b394fdf862d451a30b98c6528dfadb6674240826754a4e"
+   },
+   "Z44/rv_endo.vol.dat": {
+    "sha256": "a182b42cb311accdceb2a124086a867c24b9848841fd680c02b46855ad505995"
+   },
+   "Z44/tags_EP.json": {
+    "text": "Z44 electrophisiology/tags_EP.json\nZ44 electrophisiology/tags_EP.json\nZ44 electrophisiology/tags_EP.json\nZ44 electrophisiology/tags_EP.json\nZ44 electrophisiology/tags_EP.json\nZ44 electrophisiology/tags_EP.json\n"
+   },
+   "Z44/tags_lvrv.json": {
+    "text": "Z44 tags_lvrv.json\nZ44 tags_lvrv.json\nZ44 tags_lvrv.json\nZ44 tags_lvrv.json\nZ44 tags_lvrv.json\n"
+   },
+   "Z45/LA_endo.surf": {
+    "sha256": "d07caf9417e6632d33e4e0d847b47eb788f3ace444fa1e21fe568595e345e904"
+   },
+   "Z45/LV_endo.surf": {
+    "sha256": "a0288fb94ec4f0c52221c628d1a9c2798a9ba97ae89bf8fa601b95089e9422c6"
+   },
+   "Z45/RA_endo.surf": {
+    "sha256": "e8bab0b0a67a641c889e3cccbfaaaa875ea8e5f030c31559e3bb053f129b881e"
+   },
+   "Z45/RV_endo.surf": {
+    "sha256": "a668acf30e45d0817731159f71d590e31f9ac26136e4b56ad7c0426a77a4a180"
+   },
+   "Z45/epicardium_for_sim.surf": {
+    "sha256": "d0612e10d06b50cc0e84e5412b5502d4fbedb46fd761f596e409bf2eb543ff2c"
+   },
+   "Z45/la_endo.vol.dat": {
+    "sha256": "68d50398bb2175b4802593f58ee021adc4aecee9afdcaeb601bf6f310a4dfa06"
+   },
+   "Z45/lv_endo.vol.dat": {
+    "sha256": "9ae4b004508e540cd204a649a54f0e7e2ee7233717d7c05553e31d4b11ad8a41"
+   },
+   "Z45/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "5fd5cc67a90b915636ba3f1e23bf16c15a071578c02bc10fd9bce9f0b1a834b3"
+   },
+   "Z45/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "5f228243375c3fd9cdca8573bdf861c5137951b56cecbd7fc63441f68ed783b0"
+   },
+   "Z45/ra_endo.vol.dat": {
+    "sha256": "6a813208b87b9d5985ac8f4b9d497ddbe34c7832aa0a4a268804e1ab86b36600"
+   },
+   "Z45/rv_endo.vol.dat": {
+    "sha256": "697e972ae86a4287556e8872540369b6346a295a384ce9e549be0ad47cecaff9"
+   },
+   "Z45/tags_EP.json": {
+    "text": "Z45 electrophisiology/tags_EP.json\nZ45 electrophisiology/tags_EP.json\nZ45 electrophisiology/tags_EP.json\nZ45 electrophisiology/tags_EP.json\n"
+   },
+   "Z45/tags_lvrv.json": {
+    "text": "Z45 tags_lvrv.json\nZ45 tags_lvrv.json\nZ45 tags_lvrv.json\n"
+   },
+   "Z46/LA_endo.surf": {
+    "sha256": "c99daa3c80c2a0c45b7964eb0a2dd5a866b75659a15e1215df99d5c4957da67c"
+   },
+   "Z46/LV_endo.surf": {
+    "sha256": "6e05db49501ee8ab5d1e34aa5115646c91312d2a19ea6819b1ebfdf7dc47f232"
+   },
+   "Z46/RA_endo.surf": {
+    "sha256": "5b7e049114f83f526b8ae10cc5df740754b46d883a3d173f8077a0d2b531f918"
+   },
+   "Z46/RV_endo.surf": {
+    "sha256": "55284450a918e8be95fff27ce40c20bd36fb12ccd199072869065da763349158"
+   },
+   "Z46/epicardium_for_sim.surf": {
+    "sha256": "68e7f5ef37900cac4ff1e2b7af77aa3b6e35aa0f29fca9457f53a99bb1970e19"
+   },
+   "Z46/la_endo.vol.dat": {
+    "sha256": "0bb6347a8f6588571dc1a502b66d8fb746bfdace5e966901ed3b7e42b1c3dab5"
+   },
+   "Z46/lv_endo.vol.dat": {
+    "sha256": "d756ace9447b8dc05aeccd91a27ef63fc19adb25204bd2993e0a85207aee9bb1"
+   },
+   "Z46/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "ed7b57da4d9c61cd166bc8597c30e1b5a5d51739f8a8c1d46e2becc0db549daf"
+   },
+   "Z46/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "261827beb1c55735be8743267cfdb6130bebb02aa3b6e95fe3630e0c65fd1e21"
+   },
+   "Z46/ra_endo.vol.dat": {
+    "sha256": "bdf9f054f87ca8a877d92b53ac0c38bfcc0f1765e2a744ccc424dd0a99b98f12"
+   },
+   "Z46/rv_endo.vol.dat": {
+    "sha256": "2b0261db95bc08d91d45dedc3b05a34e2beac92e9629735fea980fde70559ccc"
+   },
+   "Z46/tags_EP.json": {
+    "text": "Z46 electrophisiology/tags_EP.json\nZ46 electrophisiology/tags_EP.json\nZ46 electrophisiology/tags_EP.json\nZ46 electrophisiology/tags_EP.json\nZ46 electrophisiology/tags_EP.json\n"
+   },
+   "Z46/tags_lvrv.json": {
+    "text": "Z46 tags_lvrv.json\nZ46 tags_lvrv.json\nZ46 tags_lvrv.json\nZ46 tags_lvrv.json\n"
+   },
+   "Z47/LA_endo.surf": {
+    "sha256": "35f8430832d8bc53985b349618e004a29a701cce7976de7aef9c55ddd0127520"
+   },
+   "Z47/LV_endo.surf": {
+    "sha256": "7adbfb28d0602e3884db609fb2bd13c81a408c51e14e0df19e466c4bcfe6962c"
+   },
+   "Z47/RA_endo.surf": {
+    "sha256": "0e1dc4bc23e02e53bf71be8b8bf85d1d6117897841c0b19659f659156109654a"
+   },
+   "Z47/RV_endo.surf": {
+    "sha256": "86b9ca2f062ab12c98a8ef3e05ae167e19c2a787bde64b8b7428582d715ab011"
+   },
+   "Z47/epicardium_for_sim.surf": {
+    "sha256": "5f0f3a3a4f024d1a8541b5b755fd6a4499797f1a41504cfe346585c2d3998ac1"
+   },
+   "Z47/la_endo.vol.dat": {
+    "sha256": "9287768493952bdf74d40ae629ec95c901ea0c02270e9c0faaeb04e9fba87cfc"
+   },
+   "Z47/lv_endo.vol.dat": {
+    "sha256": "6e0b895382d9daf7b14fcf89284a9d0c11f6b86a4524bdfbb1ee9bbdaffbc453"
+   },
+   "Z47/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "590559e2266efbd41fcc485cae626f4de050d8a1328fc26636b9be96472ab145"
+   },
+   "Z47/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "6e0e6eb92310f051bda61e5bda8b80cc2a34abe8997d9ba1632060e2206f3f18"
+   },
+   "Z47/ra_endo.vol.dat": {
+    "sha256": "6b4d265d74b3000783d5e7a6e8e3e22f74ead9d6772342b27d1d7ded3c07f2b1"
+   },
+   "Z47/rv_endo.vol.dat": {
+    "sha256": "abdd867ef9488199f821ae5249bff53293400902424b6a5980f467a29b8b0d61"
+   },
+   "Z47/tags_EP.json": {
+    "text": "Z47 electrophisiology/tags_EP.json\nZ47 electrophisiology/tags_EP.json\nZ47 electrophisiology/tags_EP.json\nZ47 electrophisiology/tags_EP.json\nZ47 electrophisiology/tags_EP.json\nZ47 electrophisiology/tags_EP.json\n"
+   },
+   "Z47/tags_lvrv.json": {
+    "text": "Z47 tags_lvrv.json\nZ47 tags_lvrv.json\nZ47 tags_lvrv.json\nZ47 tags_lvrv.json\nZ47 tags_lvrv.json\n"
+   },
+   "Z48/LA_endo.surf": {
+    "sha256": "9890f016f7e7f26576ba3213d84af29a579dedb4c8a815414c47a0979ebc3d2c"
+   },
+   "Z48/LV_endo.surf": {
+    "sha256": "10e1998efc284d919b238a12a2610ddd0b589629e548156da20b4b647d9be37f"
+   },
+   "Z48/RA_endo.surf": {
+    "sha256": "8f08c2376c5926a161dbc6a1e3c361ba4f49fabe5cd202677f319b8a7b1259be"
+   },
+   "Z48/RV_endo.surf": {
+    "sha256": "aea98ce596f5b8bcc1a82ed1fd7cbb9390da135809a4e0c726eb8c7c1610d07e"
+   },
+   "Z48/epicardium_for_sim.surf": {
+    "sha256": "602267a91a081234c560de35d5081fd2c3874ec927ad47bb4788fba34d8bf475"
+   },
+   "Z48/la_endo.vol.dat": {
+    "sha256": "57bab9d12ea8535aa2594ab64896394c18f07e11094044b0c57c8e09a05e63df"
+   },
+   "Z48/lv_endo.vol.dat": {
+    "sha256": "e97f6291482d4b22e6941a0e2b8cefda90fea4f857279dc04fe848a7b89636d6"
+   },
+   "Z48/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "0adc02eb104cfa3c7fb455dea89fe690ca820c93e85ffbb1a6922b93b7ea50e0"
+   },
+   "Z48/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "8ca672b42f170b01a73cf648aa0cefd885be7bfde27c4d57ef1589377f725726"
+   },
+   "Z48/ra_endo.vol.dat": {
+    "sha256": "c60bc8a6873589f37e8ec9e534d9204fa39e9c201d9176f4fe239750d8a2051a"
+   },
+   "Z48/rv_endo.vol.dat": {
+    "sha256": "5770b61ab4050ac79aab34b23cab8c0584fbc5427a99a67edbaeaee30c69aaa7"
+   },
+   "Z48/tags_EP.json": {
+    "text": "Z48 electrophisiology/tags_EP.json\nZ48 electrophisiology/tags_EP.json\nZ48 electrophisiology/tags_EP.json\nZ48 electrophisiology/tags_EP.json\n"
+   },
+   "Z48/tags_lvrv.json": {
+    "text": "Z48 tags_lvrv.json\nZ48 tags_lvrv.json\nZ48 tags_lvrv.json\n"
+   },
+   "Z49/LA_endo.surf": {
+    "sha256": "182ea254a819b7b96a0690200d91cae1fb916aaaadfa5604b39fc3da7cac2146"
+   },
+   "Z49/LV_endo.surf": {
+    "sha256": "828eaca6fd0f2b6e210788577e52e14e1587457824cab3d5ccbb7ece13bae0f0"
+   },
+   "Z49/RA_endo.surf": {
+    "sha256": "15b8046dafe2ce848c7f238a77a6917fc701972ea0f2e3a62a2cf1524ffa1fc8"
+   },
+   "Z49/RV_endo.surf": {
+    "sha256": "fdb93708aa01fbe3d2b8c78c6bd894541cbc46c98f7b682bb2d46db47292d19e"
+   },
+   "Z49/epicardium_for_sim.surf": {
+    "sha256": "c20acb4032fde9e49a749e0309268dca17c53d91fe8cad0de4e868e62f8f3d09"
+   },
+   "Z49/la_endo.vol.dat": {
+    "sha256": "b1913d47bcfc32aae899422f2a21c6286b661f49dbfe30c1d41e40ddbaeaa49a"
+   },
+   "Z49/lv_endo.vol.dat": {
+    "sha256": "8ec1a75ec950fbdbd447e893c9650162ed3587de0341b80f8139ae310e0faf5a"
+   },
+   "Z49/myocardium_AV_FEC_BB_lvrv.elem": {
+    "sha256": "811cd85c3631ec5e4e7f25028b65d696077e0c1a6f9ea9e180ca7a448a00d184"
+   },
+   "Z49/myocardium_AV_FEC_BB_lvrv.pts": {
+    "sha256": "ca30d0f54336694d160010862e665f45068b661653e07c80d8b2b90251c4b3c0"
+   },
+   "Z49/ra_endo.vol.dat": {
+    "sha256": "a0ebb1cc72d5b6c731f738eaf4d8e67884c3c73d309e828e01540d5c4ba78ada"
+   },
+   "Z49/rv_endo.vol.dat": {
+    "sha256": "9f175fc238043a4987593c0b28c9a55c8bfd9136d8973f33e086e7b7b55ff605"
+   },
+   "Z49/tags_EP.json": {
+    "text": "Z49 electrophisiology/tags_EP.json\nZ49 electrophisiology/tags_EP.json\nZ49 electrophisiology/tags_EP.json\nZ49 electrophisiology/tags_EP.json\nZ49 electrophisiology/tags_EP.json\n"
+   },
+   "Z49/tags_lvrv.json": {
+    "text": "Z49 tags_lvrv.json\nZ49 tags_lvrv.json\nZ49 tags_lvrv.json\nZ49 tags_lvrv.json\n"
+   },
+   "dataset_info.csv": {
+    "sha256": "d0e7afc2a1157d8ce35245401460c2e47d379ef74695b20a0bd33125c81dbd60"
+   },
+   "extract_report.json": {
+    "text": "{\n  \"source_archive\": \"dataset_archives/zenodo_19351401_four_chamber_ct.tar.zst\",\n  \"units\": \"CARP .pts coordinates are micrometres\",\n  \"cases\": {\n    \"Z00\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z01\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z02\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z03\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z04\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z05\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z06\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z07\": {\n      \"n_files\": 10,\n      \"missing\": [\n        \"tags_lvrv.json\",\n        \"LA_endo.surf\",\n        \"mechanics/ra_endo.vol.dat\"\n      ]\n    },\n    \"Z08\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z09\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z10\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z11\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z12\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z13\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z14\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z15\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z16\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z17\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z18\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z19\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z20\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z21\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z22\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z23\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z24\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z25\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z26\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z27\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z28\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z29\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z30\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z31\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z32\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z33\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z34\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z35\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z36\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z37\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z38\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z39\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z40\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z41\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z42\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z43\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z44\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z45\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z46\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z47\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z48\": {\n      \"n_files\": 13,\n      \"missing\": []\n    },\n    \"Z49\": {\n      \"n_files\": 13,\n      \"missing\": []\n    }\n  }\n}\n"
+   },
+   "record.json": {
+    "text": "{\"id\": 0}\n"
+   }
+  },
+  "status": 2,
+  "too_few": "expected 50 zips in <tmp>/few, found 49"
+ },
+ "masks": {
+  "dataset_info": {
+   "OTHER": {
+    "Age": 67,
+    "Case": "OTHER",
+    "Exclude_for_now": 0,
+    "ID": "OTHER",
+    "Sex": "M",
+    "Status": "WQRS",
+    "Translation_case": "FHF2",
+    "Vol_LA": 77.4605,
+    "Vol_LV": 141.956,
+    "Vol_RA": 85.9565,
+    "Vol_RV": 121.471,
+    "delta_Vol_LA": 10.0978,
+    "delta_Vol_LV": 24.717,
+    "delta_Vol_RA": 3.7332,
+    "delta_Vol_RV": 6.001
+   },
+   "SYNA": {
+    "Age": 53,
+    "Case": "SYNA",
+    "Exclude_for_now": 0,
+    "ID": "SYNA",
+    "Sex": "F",
+    "Status": "C",
+    "Translation_case": "FC1",
+    "Vol_LA": 106.561,
+    "Vol_LV": 122.903,
+    "Vol_RA": 166.689,
+    "Vol_RV": 176.17,
+    "delta_Vol_LA": 11.4763,
+    "delta_Vol_LV": 21.966,
+    "delta_Vol_RA": 10.735,
+    "delta_Vol_RV": 15.165
+   }
+  },
+  "files": {
+   "zenodo_hd/SYNA/cavity_LA.nii.gz": {
+    "sha256": "6bdf12d96ce8f74deb75d2625888a5aed57893f4dae5016b86b9b420b7b4f235"
+   },
+   "zenodo_hd/SYNA/cavity_RA.nii.gz": {
+    "sha256": "991b2e2693824bed833598f1101b099bacce514bb623a022c3e36f4ce44beabc"
+   },
+   "zenodo_hd/SYNA/class_04.nii.gz": {
+    "sha256": "c905a6466d34a0d306bc51cfd62563d5e0bffac8f7811c77cf469e009d239c6c"
+   },
+   "zenodo_hd/SYNA/class_09.nii.gz": {
+    "sha256": "d71806962e4371a0285292a4c69ad42a05c9365f61b7862f3fc09874869e9d64"
+   },
+   "zenodo_hd/SYNA/class_10.nii.gz": {
+    "sha256": "661f390b7ad6dc661d0fff302883098aa47b441fa9a99d75f4994f48af7f2e5f"
+   },
+   "zenodo_hd/SYNA/class_16.nii.gz": {
+    "sha256": "ecc5f6a8c7d22b576e3bd48248c43bf9c56818d7bb2b5d7f285ba71e62d89977"
+   },
+   "zenodo_hd/SYNA/class_17.nii.gz": {
+    "sha256": "896f70747aa54cc3278ddacde440988673cd365cc50f35fb23aa876f7438dbf9"
+   },
+   "zenodo_hd/SYNA/class_18.nii.gz": {
+    "sha256": "7805ae9caa48c995b5692c549e1916e72bc8b835f775c4b1c6b3de024c8c09c3"
+   },
+   "zenodo_hd/SYNA/class_19.nii.gz": {
+    "sha256": "469b67f59edf04367a5d0c452fa228237561bef87329be1719aa5e70d6a97c57"
+   },
+   "zenodo_hd/SYNA/class_20.nii.gz": {
+    "sha256": "4973132fda24715ab7b82aaa65fd9a497bde884413d51a6c4247f506a920bf54"
+   },
+   "zenodo_hd/SYNA/class_21.nii.gz": {
+    "sha256": "816536504bca80db332842832b6db277b2cc3173ac8954f0c7b5995e2f062969"
+   },
+   "zenodo_hd/SYNA/class_22.nii.gz": {
+    "sha256": "76528d6def33be549318a274ff4e84b922f319597c6d9bcd77b4768e61c434fe"
+   },
+   "zenodo_hd/SYNA/class_23.nii.gz": {
+    "sha256": "498dde5412f375621eefe890186435698478a97e9b13661bb6f51b0d4400531b"
+   },
+   "zenodo_hd/SYNA/class_24.nii.gz": {
+    "sha256": "945a8fbc2dffc5e057b82cd9c519d2076ff2e15d5e1a824cd815daf843d15a00"
+   },
+   "zenodo_hd/SYNA/class_25.nii.gz": {
+    "sha256": "e738a0fdc3eae57069f19b617b6afb4a1c375594f86156fb5a096d8f7ba3b583"
+   },
+   "zenodo_hd/SYNA/class_26.nii.gz": {
+    "sha256": "e5f3d1d7a68d4ca9f3e5f0ab5298b776154803f7d4dc70594ebeb4a8d119b5bd"
+   },
+   "zenodo_hd/SYNA/class_27.nii.gz": {
+    "sha256": "39396e1d9fe5206d25e5bf93dca80d19bc64777d982070be89ce65b7c251d2d5"
+   },
+   "zenodo_hd/SYNA/class_28.nii.gz": {
+    "sha256": "bd808df29592c4d8dd3a98d66eb996226ef2825e3630d6a5e0343747c8535640"
+   },
+   "zenodo_hd/SYNA/class_29.nii.gz": {
+    "sha256": "c27b2e0a9a433536f36832e0e5c486a17b7759bedb23fea0547ebdd6dc22ee3c"
+   },
+   "zenodo_hd/SYNA/class_30.nii.gz": {
+    "sha256": "d8b94bfa45a26b211671a95a7bacc241b8b8740cc0e0070e39d429d364e0801d"
+   },
+   "zenodo_hd/SYNA/class_31.nii.gz": {
+    "sha256": "ba202c036da0daabc168af4173b24d03dcb37a44e0a3e6d7502e3b74a583f1fe"
+   },
+   "zenodo_hd/SYNA/d5_heart_mask.nii.gz": {
+    "sha256": "eefdef9c59bccd822b1fea3ad17b8cb3be76836c044ef7c45429641a4253eb32"
+   },
+   "zenodo_hd/SYNA/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"SYNA\",\n  \"source_dataset\": \"zenodo_hd\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"visible_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids\": [],\n  \"loss_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"input_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    3,\n    5,\n    6,\n    7,\n    8,\n    11,\n    12,\n    13,\n    14,\n    15\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/zenodo_hd/SYNA\",\n  \"written_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"written_class_names\": {\n    \"4\": \"RV\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": null,\n  \"voxel_mm\": 0.37551939986016947,\n  \"cube_mm\": 96.13296636420338,\n  \"centre_mm\": [\n    76.9966227335,\n    28.428810032999998,\n    158.0033229545\n  ],\n  \"center_mm\": [\n    76.9966227335,\n    28.428810032999998,\n    158.0033229545\n  ],\n  \"extent_mm\": [\n    88.62257836699999,\n    40.484549258,\n    52.63167935300001\n  ],\n  \"bbox_mm\": [\n    [\n      32.68533355,\n      8.186535404,\n      131.687483278\n    ],\n    [\n      121.307911917,\n      48.671084662,\n      184.319162631\n    ]\n  ],\n  \"pad_voxels\": 10,\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"mesh_raster\",\n  \"raster_rule\": \"voxel centre inside a closed tet (barycentric >= -1e-9); one raw-code map written in raster_order, later codes overwrite earlier ones on shared faces\",\n  \"raster_order\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    30,\n    27,\n    28,\n    29\n  ],\n  \"raster_codes\": {\n    \"1-29\": \"raw elemTag\",\n    \"26\": \"BB tets assigned to the LA wall\",\n    \"30\": \"BB tets assigned to the RA wall\"\n  },\n  \"code_to_class\": {\n    \"1\": 10,\n    \"2\": 16,\n    \"3\": 17,\n    \"4\": 18,\n    \"5\": 26,\n    \"6\": 27,\n    \"7\": 19,\n    \"8\": 20,\n    \"9\": 21,\n    \"10\": 28,\n    \"11\": 22,\n    \"12\": 23,\n    \"13\": 24,\n    \"14\": 25,\n    \"15\": 31,\n    \"16\": 29,\n    \"17\": 30,\n    \"25\": 10,\n    \"28\": 16,\n    \"29\": 10,\n    \"26\": 17,\n    \"30\": 18\n  },\n  \"dropped_tags_not_classes\": [\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    27\n  ],\n  \"bb_split\": {\n    \"rule\": \"per tet: nearer of nearest LA-wall (tag 3) / RA-wall (tag 4) tet centre; ties -> LA; then islands of one side that touch the other side are handed over\",\n    \"n_bb_tets\": 294,\n    \"n_to_la\": 138,\n    \"n_to_ra\": 156,\n    \"frac_to_la\": 0.46938775510204084,\n    \"island_rule\": \"vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed\",\n    \"islands_moved\": [\n      {\n        \"round\": 1,\n        \"from\": \"LA\",\n        \"to\": \"RA\",\n        \"n_tets\": 24,\n        \"mm3\": 246.1953314717333,\n        \"touches_other_native_tag\": false\n      }\n    ],\n    \"n_islands_moved\": 1,\n    \"island_mm3_moved\": 246.1953314717333,\n    \"islands_left_mm3\": {\n      \"LA\": [\n        67.95804188321986\n      ],\n      \"RA\": []\n    },\n    \"n_to_la_final\": 114,\n    \"n_to_ra_final\": 180,\n    \"island_fix\": true\n  },\n  \"icframe_op\": \"ap_flip_axis1\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"binary_fill_holes(union of all 29 solid-rasterized tags): walls + the four blood pools\",\n    \"voxels\": 1648806\n  },\n  \"pool_files\": {\n    \"LA\": \"cavity_LA.nii.gz\",\n    \"RA\": \"cavity_RA.nii.gz\"\n  },\n  \"pool_to_class\": {\n    \"LV\": 9,\n    \"RV\": 4\n  },\n  \"cavities\": {\n    \"n_enclosed_components\": 5,\n    \"top4_voxels\": [\n      151520,\n      151332,\n      150784,\n      150446\n    ],\n    \"top4_assigned\": [\n      \"RA\",\n      \"LV\",\n      \"LA\",\n      \"RV\"\n    ],\n    \"top4_wall_contact_fraction\": [\n      {\n        \"LV\": 0.0,\n        \"RV\": 0.1079,\n        \"LA\": 0.0,\n        \"RA\": 0.806\n      },\n      {\n        \"LV\": 0.9012,\n        \"RV\": 0.0,\n        \"LA\": 0.0008,\n        \"RA\": 0.0\n      },\n      {\n        \"LV\": 0.107,\n        \"RV\": 0.0,\n        \"LA\": 0.7685,\n        \"RA\": 0.0\n      },\n      {\n        \"LV\": 0.0,\n        \"RV\": 0.9123,\n        \"LA\": 0.0,\n        \"RA\": 0.0004\n      }\n    ],\n    \"leftover_components\": 1,\n    \"leftover_voxels_total\": 1121,\n    \"leftover_voxels_max\": 1121\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"source_path\": \"<tmp>/meshes/SYNA\",\n  \"mesh_tags_present\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29\n  ],\n  \"dataset_info_row\": {\n    \"Case\": \"SYNA\",\n    \"ID\": \"SYNA\",\n    \"Translation_case\": \"FC1\",\n    \"Status\": \"C\",\n    \"Sex\": \"F\"\n  },\n  \"source_to_canonical\": {\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (a, 255 - b, c)\",\n      \"preop_index_to_mesh_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (mesh axes, mm)\"\n    },\n    \"input_to_patient\": {\n      \"mesh_units\": \"um\",\n      \"mesh_mm\": \"x_mm = x_um / 1000\",\n      \"mesh_axes_vs_imagecas\": \"LR and SI as ImageCAS, AP reversed (checked on 10 raw meshes)\"\n    }\n  }\n}\n"
+   },
+   "zenodo_hd/SYNB/cavity_LA.nii.gz": {
+    "sha256": "6b17e03d45e9e14d15d93e7fb187b1a43ce22c956b124855cb1637dc668ebe02"
+   },
+   "zenodo_hd/SYNB/cavity_RA.nii.gz": {
+    "sha256": "6ce3a527d0566267ac97e5c9737b3f180b251f606fb6af5a42d5467610b273fb"
+   },
+   "zenodo_hd/SYNB/class_04.nii.gz": {
+    "sha256": "e3d21b43365139cad2598511b3ced41fc18c0b8722840b44fc1724a1c9b70aee"
+   },
+   "zenodo_hd/SYNB/class_09.nii.gz": {
+    "sha256": "d25015dba0349937dac04a55ea965988586c13606626a2be808856fd9e3e3078"
+   },
+   "zenodo_hd/SYNB/class_10.nii.gz": {
+    "sha256": "00b6534e445101dea79114d0e1c4b79117d5aa05c4f9cfd4eadbc197f3ccc51a"
+   },
+   "zenodo_hd/SYNB/class_16.nii.gz": {
+    "sha256": "36253b77e77749ac2db775b7fc7fa44d47493ddc9ace7543c1ecf1b42846cd6e"
+   },
+   "zenodo_hd/SYNB/class_17.nii.gz": {
+    "sha256": "3470a935b91d6e83f64a0c879c590410ea56964de671c8eddc1e431753179ff5"
+   },
+   "zenodo_hd/SYNB/class_18.nii.gz": {
+    "sha256": "ac5be431c36ca3ab401fd8727130a090264e790c5607d235b94c68d6e6e89f66"
+   },
+   "zenodo_hd/SYNB/class_19.nii.gz": {
+    "sha256": "e828e8b258fdd16bcc05157312ae8929b09ccfd5974794beb5cbf394a29a0d3a"
+   },
+   "zenodo_hd/SYNB/class_20.nii.gz": {
+    "sha256": "9389964ad05ae8da3b392a842a0efb3683bcdc0d7932024b1b53f92b69b9cba6"
+   },
+   "zenodo_hd/SYNB/class_21.nii.gz": {
+    "sha256": "5b9025a9c4e0078588f5a59dc8528b959ab1ec7e7dd3212b01c4d6b0c9b6f447"
+   },
+   "zenodo_hd/SYNB/class_22.nii.gz": {
+    "sha256": "09c3cd89528ffee76a171d788a0af5d18ab04ccf4f8c306aab579b111ea8f8a4"
+   },
+   "zenodo_hd/SYNB/class_23.nii.gz": {
+    "sha256": "b546f5404286ba5d2927b89cf814863da5ad9bf2581e6dcb18c095d703c96178"
+   },
+   "zenodo_hd/SYNB/class_24.nii.gz": {
+    "sha256": "941108f27c66a1ad2a520cdfd6e46e991a3814b2598959f90ec0a5e4795efde8"
+   },
+   "zenodo_hd/SYNB/class_25.nii.gz": {
+    "sha256": "89fc23922da17facf8bb4ddcf5aae461b37f0208beabf55b5a6a2877b7fed9da"
+   },
+   "zenodo_hd/SYNB/class_26.nii.gz": {
+    "sha256": "024e2b9ec4c02226b387c5d48914aba9f7f7287f0c6163a67e963ebfebee0df6"
+   },
+   "zenodo_hd/SYNB/class_27.nii.gz": {
+    "sha256": "9131b0540708c10996a94632c7b7fe19bdc99919e097cbb7b4f90ff9b3f2c183"
+   },
+   "zenodo_hd/SYNB/class_28.nii.gz": {
+    "sha256": "d164c87bfb5bfe7bb6a06f5ed567f9e96aa825f9b324fa1ff498f0eff8eabf11"
+   },
+   "zenodo_hd/SYNB/class_29.nii.gz": {
+    "sha256": "e66e29e24c10c577952c8672bf3486debb4e64e4083f5adf901cd4fcfb7969ae"
+   },
+   "zenodo_hd/SYNB/class_30.nii.gz": {
+    "sha256": "f0262cac3256fa0e8bd01c23d3db4008a0bdd3b9e3a7f3b9b91715b73cdf073d"
+   },
+   "zenodo_hd/SYNB/d5_heart_mask.nii.gz": {
+    "sha256": "ae93feea826f876055a5c7179a65a76ef2c0323e034f73d49b4fc1d6eeaa265b"
+   },
+   "zenodo_hd/SYNB/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"SYNB\",\n  \"source_dataset\": \"zenodo_hd\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"visible_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"aux_class_ids\": [],\n  \"loss_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"input_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"missing_class_ids\": [\n    1,\n    2,\n    3,\n    5,\n    6,\n    7,\n    8,\n    11,\n    12,\n    13,\n    14,\n    15,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/zenodo_hd/SYNB\",\n  \"written_class_ids\": [\n    4,\n    9,\n    10,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"written_class_names\": {\n    \"4\": \"RV\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\"\n  },\n  \"vanished_class_ids\": [\n    31\n  ],\n  \"voxel_mm_source\": null,\n  \"voxel_mm\": 0.33783949555084747,\n  \"cube_mm\": 86.48691086101695,\n  \"centre_mm\": [\n    42.345383879,\n    89.4984308695,\n    41.95723706049999\n  ],\n  \"center_mm\": [\n    42.345383879,\n    89.4984308695,\n    41.95723706049999\n  ],\n  \"extent_mm\": [\n    79.73012095,\n    47.638250207,\n    54.02311594299999\n  ],\n  \"bbox_mm\": [\n    [\n      2.4803234040000004,\n      65.679305766,\n      14.945679088999999\n    ],\n    [\n      82.210444354,\n      113.317555973,\n      68.96879503199999\n    ]\n  ],\n  \"pad_voxels\": 10,\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"mesh_raster\",\n  \"raster_rule\": \"voxel centre inside a closed tet (barycentric >= -1e-9); one raw-code map written in raster_order, later codes overwrite earlier ones on shared faces\",\n  \"raster_order\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    30,\n    27,\n    28,\n    29\n  ],\n  \"raster_codes\": {\n    \"1-29\": \"raw elemTag\",\n    \"26\": \"BB tets assigned to the LA wall\",\n    \"30\": \"BB tets assigned to the RA wall\"\n  },\n  \"code_to_class\": {\n    \"1\": 10,\n    \"2\": 16,\n    \"3\": 17,\n    \"4\": 18,\n    \"5\": 26,\n    \"6\": 27,\n    \"7\": 19,\n    \"8\": 20,\n    \"9\": 21,\n    \"10\": 28,\n    \"11\": 22,\n    \"12\": 23,\n    \"13\": 24,\n    \"14\": 25,\n    \"15\": 31,\n    \"16\": 29,\n    \"17\": 30,\n    \"25\": 10,\n    \"28\": 16,\n    \"29\": 10,\n    \"26\": 17,\n    \"30\": 18\n  },\n  \"dropped_tags_not_classes\": [\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    27\n  ],\n  \"bb_split\": {\n    \"rule\": \"per tet: nearer of nearest LA-wall (tag 3) / RA-wall (tag 4) tet centre; ties -> LA; then islands of one side that touch the other side are handed over\",\n    \"n_bb_tets\": 294,\n    \"n_to_la\": 162,\n    \"n_to_ra\": 132,\n    \"frac_to_la\": 0.5510204081632653,\n    \"island_rule\": \"vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed\",\n    \"islands_moved\": [\n      {\n        \"round\": 1,\n        \"from\": \"RA\",\n        \"to\": \"LA\",\n        \"n_tets\": 24,\n        \"mm3\": 271.73433366399047,\n        \"touches_other_native_tag\": false\n      }\n    ],\n    \"n_islands_moved\": 1,\n    \"island_mm3_moved\": 271.73433366399047,\n    \"islands_left_mm3\": {\n      \"LA\": [\n        74.37728994277657\n      ],\n      \"RA\": []\n    },\n    \"n_to_la_final\": 186,\n    \"n_to_ra_final\": 108,\n    \"island_fix\": true\n  },\n  \"icframe_op\": \"ap_flip_axis1\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"binary_fill_holes(union of all 29 solid-rasterized tags): walls + the four blood pools\",\n    \"voxels\": 2462072\n  },\n  \"pool_files\": {\n    \"LA\": \"cavity_LA.nii.gz\",\n    \"RA\": \"cavity_RA.nii.gz\"\n  },\n  \"pool_to_class\": {\n    \"LV\": 9,\n    \"RV\": 4\n  },\n  \"cavities\": {\n    \"n_enclosed_components\": 5,\n    \"top4_voxels\": [\n      226117,\n      224690,\n      223734,\n      223641\n    ],\n    \"top4_assigned\": [\n      \"RV\",\n      \"LA\",\n      \"RA\",\n      \"LV\"\n    ],\n    \"top4_wall_contact_fraction\": [\n      {\n        \"LV\": 0.0,\n        \"RV\": 0.9163,\n        \"LA\": 0.0,\n        \"RA\": 0.0002\n      },\n      {\n        \"LV\": 0.1025,\n        \"RV\": 0.0,\n        \"LA\": 0.776,\n        \"RA\": 0.0\n      },\n      {\n        \"LV\": 0.0,\n        \"RV\": 0.1074,\n        \"LA\": 0.0,\n        \"RA\": 0.8044\n      },\n      {\n        \"LV\": 0.9038,\n        \"RV\": 0.0,\n        \"LA\": 0.0004,\n        \"RA\": 0.0\n      }\n    ],\n    \"leftover_components\": 1,\n    \"leftover_voxels_total\": 1691,\n    \"leftover_voxels_max\": 1691\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"source_path\": \"<tmp>/meshes/SYNB\",\n  \"mesh_tags_present\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29\n  ],\n  \"dataset_info_row\": null,\n  \"source_to_canonical\": {\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (a, 255 - b, c)\",\n      \"preop_index_to_mesh_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (mesh axes, mm)\"\n    },\n    \"input_to_patient\": {\n      \"mesh_units\": \"um\",\n      \"mesh_mm\": \"x_mm = x_um / 1000\",\n      \"mesh_axes_vs_imagecas\": \"LR and SI as ImageCAS, AP reversed (checked on 10 raw meshes)\"\n    }\n  }\n}\n"
+   }
+  },
+  "rows": {
+   "SYNA": {
+    "case": "SYNA",
+    "checks": {
+     "bb_split": {
+      "frac_to_la": 0.46938775510204084,
+      "island_fix": true,
+      "island_mm3_moved": 246.1953314717333,
+      "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+      "islands_left_mm3": {
+       "LA": [
+        67.95804188321986
+       ],
+       "RA": []
+      },
+      "islands_moved": [
+       {
+        "from": "LA",
+        "mm3": 246.1953314717333,
+        "n_tets": 24,
+        "round": 1,
+        "to": "RA",
+        "touches_other_native_tag": false
+       }
+      ],
+      "n_bb_tets": 294,
+      "n_islands_moved": 1,
+      "n_to_la": 138,
+      "n_to_la_final": 114,
+      "n_to_ra": 156,
+      "n_to_ra_final": 180
+     },
+     "cavities": {
+      "LA": {
+       "diff_ml": -87.10011415228794,
+       "raster_ml": 7.984585847712074,
+       "vol_minus_delta_ml": 95.08470000000001
+      },
+      "LV": {
+       "diff_ml": -92.92339546963895,
+       "raster_ml": 8.01360453036107,
+       "vol_minus_delta_ml": 100.93700000000001
+      },
+      "RA": {
+       "diff_ml": -147.93044015515352,
+       "raster_ml": 8.023559844846492,
+       "vol_minus_delta_ml": 155.954
+      },
+      "RV": {
+       "diff_ml": -153.0383125368415,
+       "raster_ml": 7.966687463158496,
+       "vol_minus_delta_ml": 161.005
+      }
+     },
+     "cavity_info": {
+      "leftover_components": 1,
+      "leftover_voxels_max": 1121,
+      "leftover_voxels_total": 1121,
+      "n_enclosed_components": 5,
+      "top4_assigned": [
+       "RA",
+       "LV",
+       "LA",
+       "RV"
+      ],
+      "top4_voxels": [
+       151520,
+       151332,
+       150784,
+       150446
+      ],
+      "top4_wall_contact_fraction": [
+       {
+        "LA": 0.0,
+        "LV": 0.0,
+        "RA": 0.806,
+        "RV": 0.1079
+       },
+       {
+        "LA": 0.0008,
+        "LV": 0.9012,
+        "RA": 0.0,
+        "RV": 0.0
+       },
+       {
+        "LA": 0.7685,
+        "LV": 0.107,
+        "RA": 0.0,
+        "RV": 0.0
+       },
+       {
+        "LA": 0.0,
+        "LV": 0.0,
+        "RA": 0.0004,
+        "RV": 0.9123
+       }
+      ]
+     },
+     "endo_surface_touch": {
+      "LA": {
+       "frac_touch_LAWall17": 1.0,
+       "frac_touch_RAWall18": 0.0,
+       "n_nodes": 335
+      },
+      "RA": {
+       "frac_touch_LAWall17": 0.0,
+       "frac_touch_RAWall18": 1.0,
+       "n_nodes": 338
+      }
+     },
+     "fine_multi_voxels": 0,
+     "per_class": {
+      "10": {
+       "codes": [
+        1,
+        25,
+        29
+       ],
+       "raster_mm3": 13027.429218782403,
+       "ratio": 1.0014841970793622,
+       "tet_mm3": 13008.122601209703
+      },
+      "16": {
+       "codes": [
+        2,
+        28
+       ],
+       "raster_mm3": 9923.383343748006,
+       "ratio": 0.9988960771919411,
+       "tet_mm3": 9934.350099405983
+      },
+      "17": {
+       "codes": [
+        3,
+        26
+       ],
+       "raster_mm3": 12892.397027623754,
+       "ratio": 0.9999523279257213,
+       "tet_mm3": 12893.011664233487
+      },
+      "18": {
+       "codes": [
+        4,
+        30
+       ],
+       "raster_mm3": 14052.667749379505,
+       "ratio": 0.9998294420094007,
+       "tet_mm3": 14055.064953015633
+      },
+      "19": {
+       "codes": [
+        7
+       ],
+       "raster_mm3": 579.0498079685611,
+       "ratio": 0.999900731187663,
+       "tet_mm3": 579.1072952619775
+      },
+      "20": {
+       "codes": [
+        8
+       ],
+       "raster_mm3": 561.7868690204358,
+       "ratio": 0.9952723494495156,
+       "tet_mm3": 564.4554169832606
+      },
+      "21": {
+       "codes": [
+        9
+       ],
+       "raster_mm3": 248.30037033055174,
+       "ratio": 0.996470088342226,
+       "tet_mm3": 249.17995355348378
+      },
+      "22": {
+       "codes": [
+        11
+       ],
+       "raster_mm3": 62.48548453615932,
+       "ratio": 1.0260044447107277,
+       "tet_mm3": 60.90176788052464
+      },
+      "23": {
+       "codes": [
+        12
+       ],
+       "raster_mm3": 57.24305829117646,
+       "ratio": 0.9519200442795823,
+       "tet_mm3": 60.13431341757099
+      },
+      "24": {
+       "codes": [
+        13
+       ],
+       "raster_mm3": 58.14327289890079,
+       "ratio": 0.9796903549111654,
+       "tet_mm3": 59.34862235545128
+      },
+      "25": {
+       "codes": [
+        14
+       ],
+       "raster_mm3": 70.90513880840452,
+       "ratio": 1.030849011899146,
+       "tet_mm3": 68.7832437048905
+      },
+      "26": {
+       "codes": [
+        5
+       ],
+       "raster_mm3": 511.37485098787334,
+       "ratio": 0.9970642604058577,
+       "tet_mm3": 512.8805346806
+      },
+      "27": {
+       "codes": [
+        6
+       ],
+       "raster_mm3": 514.8168480174076,
+       "ratio": 1.0049587885886417,
+       "tet_mm3": 512.2765767742709
+      },
+      "28": {
+       "codes": [
+        10
+       ],
+       "raster_mm3": 267.2048770927627,
+       "ratio": 0.9868247705688695,
+       "tet_mm3": 270.7723651269197
+      },
+      "29": {
+       "codes": [
+        16
+       ],
+       "raster_mm3": 61.85003893070685,
+       "ratio": 0.9795039318822324,
+       "tet_mm3": 63.144247733497814
+      },
+      "30": {
+       "codes": [
+        17
+       ],
+       "raster_mm3": 65.60975876296729,
+       "ratio": 0.9939359145280293,
+       "tet_mm3": 66.01004934419952
+      },
+      "31": {
+       "codes": [
+        15
+       ],
+       "raster_mm3": 67.19837277659846,
+       "ratio": 0.9932623116695279,
+       "tet_mm3": 67.65420572904641
+      }
+     },
+     "wall_components": {
+      "17": {
+       "largest_fraction": 0.9945659540385682,
+       "n_components": 3
+      },
+      "18": {
+       "largest_fraction": 1.0,
+       "n_components": 1
+      }
+     }
+    },
+    "n_tets": 5192,
+    "observed": [
+     4,
+     9,
+     10,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "voxel_mm": 0.37551939986016947
+   },
+   "SYNB": {
+    "case": "SYNB",
+    "checks": {
+     "bb_split": {
+      "frac_to_la": 0.5510204081632653,
+      "island_fix": true,
+      "island_mm3_moved": 271.73433366399047,
+      "island_rule": "vertex-connected pieces of one side (native tag + its BB half) with no native tet that touch the other side are handed to the other side; tets are never added or removed",
+      "islands_left_mm3": {
+       "LA": [
+        74.37728994277657
+       ],
+       "RA": []
+      },
+      "islands_moved": [
+       {
+        "from": "RA",
+        "mm3": 271.73433366399047,
+        "n_tets": 24,
+        "round": 1,
+        "to": "LA",
+        "touches_other_native_tag": false
+       }
+      ],
+      "n_bb_tets": 294,
+      "n_islands_moved": 1,
+      "n_to_la": 162,
+      "n_to_la_final": 186,
+      "n_to_ra": 132,
+      "n_to_ra_final": 108
+     },
+     "cavities": {
+      "LA": {
+       "diff_ml": null,
+       "raster_ml": 8.663931382838198,
+       "vol_minus_delta_ml": null
+      },
+      "LV": {
+       "diff_ml": null,
+       "raster_ml": 8.6234824798136,
+       "vol_minus_delta_ml": null
+      },
+      "RA": {
+       "diff_ml": null,
+       "raster_ml": 8.62706851220758,
+       "vol_minus_delta_ml": null
+      },
+      "RV": {
+       "diff_ml": null,
+       "raster_ml": 8.718955772367371,
+       "vol_minus_delta_ml": null
+      }
+     },
+     "cavity_info": {
+      "leftover_components": 1,
+      "leftover_voxels_max": 1691,
+      "leftover_voxels_total": 1691,
+      "n_enclosed_components": 5,
+      "top4_assigned": [
+       "RV",
+       "LA",
+       "RA",
+       "LV"
+      ],
+      "top4_voxels": [
+       226117,
+       224690,
+       223734,
+       223641
+      ],
+      "top4_wall_contact_fraction": [
+       {
+        "LA": 0.0,
+        "LV": 0.0,
+        "RA": 0.0002,
+        "RV": 0.9163
+       },
+       {
+        "LA": 0.776,
+        "LV": 0.1025,
+        "RA": 0.0,
+        "RV": 0.0
+       },
+       {
+        "LA": 0.0,
+        "LV": 0.0,
+        "RA": 0.8044,
+        "RV": 0.1074
+       },
+       {
+        "LA": 0.0004,
+        "LV": 0.9038,
+        "RA": 0.0,
+        "RV": 0.0
+       }
+      ]
+     },
+     "endo_surface_touch": {
+      "RA": {
+       "frac_touch_LAWall17": 0.0,
+       "frac_touch_RAWall18": 1.0,
+       "n_nodes": 338
+      }
+     },
+     "fine_multi_voxels": 0,
+     "per_class": {
+      "10": {
+       "codes": [
+        1,
+        25,
+        29
+       ],
+       "raster_mm3": 14223.978210987965,
+       "ratio": 1.0013220212377023,
+       "tet_mm3": 14205.198636704461
+      },
+      "16": {
+       "codes": [
+        2,
+        28
+       ],
+       "raster_mm3": 10873.390051388773,
+       "ratio": 0.9979879678621563,
+       "tet_mm3": 10895.311768819465
+      },
+      "17": {
+       "codes": [
+        3,
+        26
+       ],
+       "raster_mm3": 14982.713258476093,
+       "ratio": 0.9991903434886527,
+       "tet_mm3": 14994.853939604996
+      },
+      "18": {
+       "codes": [
+        4,
+        30
+       ],
+       "raster_mm3": 14412.842583737716,
+       "ratio": 0.9995433999974096,
+       "tet_mm3": 14419.42649391219
+      },
+      "19": {
+       "codes": [
+        7
+       ],
+       "raster_mm3": 601.4123360101802,
+       "ratio": 0.9960809145133402,
+       "tet_mm3": 603.778595942695
+      },
+      "20": {
+       "codes": [
+        8
+       ],
+       "raster_mm3": 606.4636289522417,
+       "ratio": 1.0049515759514747,
+       "tet_mm3": 603.4754743063615
+      },
+      "21": {
+       "codes": [
+        9
+       ],
+       "raster_mm3": 289.04192285261973,
+       "ratio": 0.9951881369520633,
+       "tet_mm3": 290.43947784371795
+      },
+      "22": {
+       "codes": [
+        11
+       ],
+       "raster_mm3": 72.91599201097972,
+       "ratio": 1.0045330569770563,
+       "tet_mm3": 72.5869512252847
+      },
+      "23": {
+       "codes": [
+        12
+       ],
+       "raster_mm3": 62.38925175767593,
+       "ratio": 0.9713158534955917,
+       "tet_mm3": 64.23168275607588
+      },
+      "24": {
+       "codes": [
+        13
+       ],
+       "raster_mm3": 82.55586403781469,
+       "ratio": 0.9965123359322143,
+       "tet_mm3": 82.84479886602264
+      },
+      "25": {
+       "codes": [
+        14
+       ],
+       "raster_mm3": 73.53294382069716,
+       "ratio": 0.9986044334979991,
+       "tet_mm3": 73.63570734722208
+      },
+      "26": {
+       "codes": [
+        5
+       ],
+       "raster_mm3": 550.3210142679549,
+       "ratio": 0.999393608180267,
+       "tet_mm3": 550.6549269111295
+      },
+      "27": {
+       "codes": [
+        6
+       ],
+       "raster_mm3": 574.5749322874716,
+       "ratio": 1.0025103658756989,
+       "tet_mm3": 573.1361508522427
+      },
+      "28": {
+       "codes": [
+        10
+       ],
+       "raster_mm3": 278.70798003985266,
+       "ratio": 0.9984988509529397,
+       "tet_mm3": 279.1269912567866
+      },
+      "29": {
+       "codes": [
+        16
+       ],
+       "raster_mm3": 72.10624276072558,
+       "ratio": 1.030111215230598,
+       "tet_mm3": 69.9985027777647
+      },
+      "30": {
+       "codes": [
+        17
+       ],
+       "raster_mm3": 68.86724575970904,
+       "ratio": 1.0083157147707749,
+       "tet_mm3": 68.29928835867142
+      },
+      "31": {
+       "codes": [
+        15
+       ],
+       "raster_mm3": 0.0,
+       "ratio": 0.0,
+       "tet_mm3": 5.141265131919455e-05
+      }
+     },
+     "wall_components": {
+      "17": {
+       "largest_fraction": 0.9950458229209828,
+       "n_components": 4
+      },
+      "18": {
+       "largest_fraction": 1.0,
+       "n_components": 1
+      }
+     }
+    },
+    "n_tets": 5192,
+    "observed": [
+     4,
+     9,
+     10,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "voxel_mm": 0.33783949555084747
+   }
+  }
+ },
+ "meta": {
+  "nibabel": "5.3.3",
+  "numpy": "2.4.2",
+  "pandas": "3.0.0",
+  "reference": "1fa24d1d41f5e91f3c037b2a4134fcb49ba755f2",
+  "scipy": "1.17.1"
+ },
+ "rasterization": {
+  "chosen": [
+   0,
+   1,
+   2,
+   2664,
+   2665,
+   2666,
+   36,
+   37,
+   38,
+   2700,
+   2701,
+   2702,
+   1038,
+   1039,
+   1040,
+   3702,
+   3703,
+   3704,
+   894,
+   895,
+   896,
+   3558,
+   3559,
+   3560,
+   972,
+   973,
+   974,
+   3636,
+   3637,
+   3638,
+   204,
+   205,
+   206,
+   216,
+   217,
+   218,
+   1008,
+   1009,
+   1010,
+   1560,
+   1561,
+   1562,
+   846,
+   847,
+   848,
+   3564,
+   3565,
+   3566,
+   4692,
+   4693,
+   4694,
+   1386,
+   1387,
+   1388,
+   4104,
+   4105,
+   4106,
+   4770,
+   4771,
+   4772,
+   282,
+   283,
+   284,
+   294,
+   295,
+   296,
+   1278,
+   1279,
+   1280,
+   1806,
+   1807,
+   1808,
+   552,
+   553,
+   554,
+   2370,
+   2371,
+   2372,
+   3216,
+   3217,
+   3218,
+   2748,
+   2749,
+   2750,
+   2424,
+   2425,
+   2426,
+   5190,
+   5191
+  ],
+  "labels": {
+   "dtype": "int16",
+   "nonzero": 17439,
+   "sha256": "2ccd07503dd37a1d0f64194ec15224bf547aca853efffedfb1db055e2f49e03c",
+   "shape": [
+    256,
+    256,
+    256
+   ]
+  },
+  "on_lattice": {
+   "dtype": "int16",
+   "nonzero": 729,
+   "sha256": "e00ba29d06c7f9a3a1b8b4bb422d408cdb1383e12894f57d47ca2232fd5b6e8b",
+   "shape": [
+    256,
+    256,
+    256
+   ]
+  }
+ },
+ "readers": {
+  "cases": {
+   "a": {
+    "RA_endo_nodes": {
+     "dtype": "int64",
+     "nonzero": 338,
+     "sha256": "a2dcdf64858ed4e5ab3255f6912b29f645f92647246f87383ef8bf647c30ae44",
+     "shape": [
+      338
+     ]
+    },
+    "cells": {
+     "dtype": "int64",
+     "nonzero": 20760,
+     "sha256": "984196e57d36f54039cd368141850f8f2ce820f084320fb079d72406ef568c15",
+     "shape": [
+      5192,
+      4
+     ]
+    },
+    "points": {
+     "dtype": "float64",
+     "nonzero": 5169,
+     "sha256": "1fc50dcd9e58568075c6aa546e7a88fca722fa4039a3f68adfd609e893799a69",
+     "shape": [
+      1723,
+      3
+     ]
+    },
+    "tags": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "867fa65b2855aeed09666f5f6f38da5b7fc0b50b4887d3d21e4125e806ef2da0",
+     "shape": [
+      5192
+     ]
+    }
+   },
+   "b": {
+    "RA_endo_nodes": {
+     "dtype": "int64",
+     "nonzero": 338,
+     "sha256": "84eb89182134034041da6f300fa9af31237416b9fb70dc2c9de3dbe1276ae9a5",
+     "shape": [
+      338
+     ]
+    },
+    "cells": {
+     "dtype": "int64",
+     "nonzero": 20760,
+     "sha256": "0b499e6a21a2c868518655ed8b88af075df6700dfea02ba18f161e3faa4d6a2f",
+     "shape": [
+      5192,
+      4
+     ]
+    },
+    "points": {
+     "dtype": "float64",
+     "nonzero": 5169,
+     "sha256": "9268a0884707a3565b8846e4f458c76f6f03b9ffb881b497dffb3caf0f9a467b",
+     "shape": [
+      1723,
+      3
+     ]
+    },
+    "tags": {
+     "dtype": "int32",
+     "nonzero": 5192,
+     "sha256": "d3cf7ad1fa34a65bb239aa6340b384b812f0f73c24171332e7d1e97c5da4128e",
+     "shape": [
+      5192
+     ]
+    }
+   },
+   "c": {
+    "RA_endo_nodes": {
+     "dtype": "int64",
+     "nonzero": 338,
+     "sha256": "ba8cf430c6f244798955511f611362f0617958da0bc43112ae509d177c3ef717",
+     "shape": [
+      338
+     ]
+    },
+    "cells": {
+     "dtype": "int64",
+     "nonzero": 19584,
+     "sha256": "62b6ebbfcc28bbf86ce5bf5533e44b8ee2f93e6115d4f0530d5ab6db1aa531e2",
+     "shape": [
+      4898,
+      4
+     ]
+    },
+    "points": {
+     "dtype": "float64",
+     "nonzero": 4920,
+     "sha256": "4a56767040bac667acc3eb87276f421bf349cbaeccb58b97f81f00cbbc193615",
+     "shape": [
+      1640,
+      3
+     ]
+    },
+    "tags": {
+     "dtype": "int32",
+     "nonzero": 4898,
+     "sha256": "f67a95cc0b83b02d86c7d6a4c75456cf7ce978548e852c878c0d1725ba6fef92",
+     "shape": [
+      4898
+     ]
+    }
+   }
+  },
+  "errors": {
+   "element_kind": "ValueError: triangles.elem: non-tet element types {'Tr'}",
+   "elements_count": "ValueError: short.elem: expected 3 elements, got 2",
+   "points_count": "ValueError: short.pts: expected 5 points, got (4, 3)",
+   "unknown_tag": "ValueError: unexpected elemTags [31]"
+  }
+ }
+}

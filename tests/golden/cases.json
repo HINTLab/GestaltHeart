@@ -1,0 +1,13 @@
+{
+ "purpose": "Cases of the golden tests that run on real data. Validation and test cases only: their random numbers are derived from the case name, so the products already on disk can serve as a second reference.",
+ "cases": [
+  {"case": "imagecas__118_mask", "split": "test"},
+  {"case": "imagecas__104_mask", "split": "val"},
+  {"case": "whs3d__whs2008_ct_12", "split": "test", "note": "CT: the orientation is the identity"},
+  {"case": "whs3d__whs_mri_a010", "split": "val", "note": "MRI: the axes are permuted"},
+  {"case": "totalseg__s0037", "split": "test", "note": "the aorta and the IVC are cut below the heart"},
+  {"case": "totalseg__s0014", "split": "val", "note": "the scan covers only a slab of the heart; most of the aorta is cut away"},
+  {"case": "zenodo_hd__5IM7QJF4", "split": "test", "note": "a control"},
+  {"case": "zenodo_hd__3L9ZV4XS", "split": "val", "note": "a control"}
+ ]
+}

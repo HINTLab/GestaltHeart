@@ -1,0 +1,4 @@
+# GH (single-target): one target per row, without isolation of the inactive slots.
+model: {isolate_inactive: false}
+examples:
+  mixture: {single: 0.8, coarse_to_fine: 0.2}

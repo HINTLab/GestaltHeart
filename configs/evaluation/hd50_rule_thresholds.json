@@ -1,0 +1,328 @@
+{
+ "scope": "Rules for the sixteen HD50-only structures (slots 16-31) when they are completed or generated on ImageCAS, WHS3D or TotalSeg cases, where no label of them exists.",
+ "calibration": "Every threshold comes from the labels of the 40 HD50 training cases only.",
+ "reference": "The same rules are also run on the HD50 validation labels after encoding and decoding by the tokenizer, which gives the level that a completion can reach.",
+ "rule_definitions": {
+  "adjacency": "<relation>.score >= 1.0.  The score is 1 when the minimum surface distance, after dropping pieces below 1% of each mask (26-connected), is at most 3 mm, and falls linearly to 0 at 12 mm.  Valve planes and caps take the smaller score of their two sides.  On the HD50 training labels every rule relation scores 1.0 (40 / 40).",
+  "valve_plane": "<plane>.between_t strictly inside (0, 1) (operator between_open): the position of the plane centroid on the segment from the centroid of side A to that of side B.",
+  "wall": "<wall>.coverage_2mm (share of the cavity's surface voxels within 2 mm of the wall): RV wall >= 0.60 (wall alone), LA wall >= 0.75, RA wall >= 0.80; <wall>.wall_in_cavity_fraction <= 0.05.  Minima on the training labels: 0.627 / 0.785 / 0.827, rounded down to a multiple of 0.05; wall in cavity 0 in all 40 cases.",
+  "volume": "connectivity.occupied_voxels <= floor(3 x cap x 256^3): a structure is overfilled from three times its largest share of the 256^3 grid over the training cases.  Physical volume is not used, because the caps are shares of the normalized grid and mm^3 changes with the voxel size of each case.",
+  "single_component": "connectivity.n_components_ge1pct == 1 (operator between [1, 1]): exactly one 26-connected piece holding at least 1% of the volume.  An empty target fails as empty; a non-empty mask in more than 100 pieces, each below 1% of it, counts no piece and fails too.  All 40 training cases are one piece for every structure."
+ },
+ "descriptive_only": {
+  "RVWall_RV.coverage_2mm_wall_or_myo": "Coverage by the RV wall together with the myocardium, reported next to the rule and never used as a pass criterion (minimum on the training labels 0.842).  The myocardium is a label on ImageCAS and WHS3D and is generated on TotalSeg.",
+  "raw_only": "All other raw keys stay descriptive: side-level distances and scores, the adjacency ramp itself, connectivity.n_components, connectivity.largest_component_fraction, volume.mm3."
+ },
+ "volume_caps_grid_fraction": {
+  "16": 0.0346,
+  "17": 0.0109,
+  "18": 0.0136,
+  "19": 0.00225,
+  "20": 0.00289,
+  "21": 0.00105,
+  "22": 0.00028,
+  "23": 0.00021,
+  "24": 0.00042,
+  "25": 0.00039,
+  "26": 0.0037,
+  "27": 0.00123,
+  "28": 0.00187,
+  "29": 0.00103,
+  "30": 0.00083,
+  "31": 0.00072
+ },
+ "rules": {
+  "hd50.16.RVWall_RV.coverage_2mm": {
+   "operator": "ge",
+   "value": 0.6
+  },
+  "hd50.16.RVWall_RV.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.16.RVWall_RV.wall_in_cavity_fraction": {
+   "operator": "le",
+   "value": 0.05
+  },
+  "hd50.16.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.16.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 1741475
+  },
+  "hd50.17.LAWall_LA.coverage_2mm": {
+   "operator": "ge",
+   "value": 0.75
+  },
+  "hd50.17.LAWall_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.17.LAWall_LA.wall_in_cavity_fraction": {
+   "operator": "le",
+   "value": 0.05
+  },
+  "hd50.17.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.17.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 548614
+  },
+  "hd50.18.RAWall_RA.coverage_2mm": {
+   "operator": "ge",
+   "value": 0.8
+  },
+  "hd50.18.RAWall_RA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.18.RAWall_RA.wall_in_cavity_fraction": {
+   "operator": "le",
+   "value": 0.05
+  },
+  "hd50.18.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.18.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 684510
+  },
+  "hd50.19.MitralPlane_LA_LV.between_t": {
+   "operator": "between_open",
+   "value": [
+    0.0,
+    1.0
+   ]
+  },
+  "hd50.19.MitralPlane_LA_LV.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.19.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.19.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 113246
+  },
+  "hd50.20.TricuspidPlane_RA_RV.between_t": {
+   "operator": "between_open",
+   "value": [
+    0.0,
+    1.0
+   ]
+  },
+  "hd50.20.TricuspidPlane_RA_RV.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.20.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.20.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 145458
+  },
+  "hd50.21.AorticPlane_LV_Ao.between_t": {
+   "operator": "between_open",
+   "value": [
+    0.0,
+    1.0
+   ]
+  },
+  "hd50.21.AorticPlane_LV_Ao.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.21.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.21.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 52848
+  },
+  "hd50.22.LSPVCap_PV_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.22.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.22.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 14092
+  },
+  "hd50.23.LIPVCap_PV_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.23.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.23.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 10569
+  },
+  "hd50.24.RSPVCap_PV_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.24.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.24.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 21139
+  },
+  "hd50.25.RIPVCap_PV_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.25.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.25.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 19629
+  },
+  "hd50.26.AortaStump_Ao.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.26.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.26.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 186227
+  },
+  "hd50.27.PAStump_PA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.27.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.27.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 61907
+  },
+  "hd50.28.PulmonaryPlane_RV_PA.between_t": {
+   "operator": "between_open",
+   "value": [
+    0.0,
+    1.0
+   ]
+  },
+  "hd50.28.PulmonaryPlane_RV_PA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.28.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.28.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 94120
+  },
+  "hd50.29.SVCCap_SVC_RA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.29.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.29.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 51841
+  },
+  "hd50.30.IVCCap_IVC_RA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.30.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.30.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 41775
+  },
+  "hd50.31.LAACap_LAA_LA.score": {
+   "operator": "ge",
+   "value": 1.0
+  },
+  "hd50.31.connectivity.n_components_ge1pct": {
+   "operator": "between",
+   "value": [
+    1,
+    1
+   ]
+  },
+  "hd50.31.connectivity.occupied_voxels": {
+   "operator": "le",
+   "value": 36238
+  }
+ }
+}

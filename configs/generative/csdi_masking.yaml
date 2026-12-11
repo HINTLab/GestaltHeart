@@ -1,0 +1,3 @@
+# CSDI masking: a random share of the observed slots are targets (the training mask of CSDI).
+examples:
+  mixture: {csdi_ratio: 0.8, coarse_to_fine: 0.2}

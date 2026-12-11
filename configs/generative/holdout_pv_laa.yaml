@@ -1,0 +1,7 @@
+# Holdout of the PV and the LAA of the ImageCAS cases, as holdout_chambers.yaml.
+data:
+  holdout: pv_laa
+selection:
+  max_cases: 203
+  cases_per_dataset: null
+  target_slots: [6, 8]

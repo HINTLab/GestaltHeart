@@ -1,0 +1,25 @@
+{
+ "rule": "The cases of the qualitative figures of the paper (Supp. E), all validation cases.  Per dataset: the case at the median of the per-case mean IoU of the annotated structures reconstructed by the tokenizer (Supp. D.1), then two more drawn from the other cases with numpy default_rng(0); a drawn case whose labels span less than 90 mm along some axis (a truncated scan) is replaced by a case drawn with numpy default_rng(1) from the cases of its dataset that are neither picked nor truncated.",
+ "selection": {
+  "imagecas": [
+   "imagecas__490_mask",
+   "imagecas__679_mask",
+   "imagecas__840_mask"
+  ],
+  "totalseg": [
+   "totalseg__s0412",
+   "totalseg__s0393",
+   "totalseg__s0773"
+  ],
+  "whs3d": [
+   "whs3d__whs2008_ct_09",
+   "whs3d__whs2008_ct_06",
+   "whs3d__whs_result_mas_45"
+  ],
+  "zenodo_hd": [
+   "zenodo_hd__3L9ZV4XS",
+   "zenodo_hd__SKSXRBWF",
+   "zenodo_hd__XWSQF3JX"
+  ]
+ }
+}

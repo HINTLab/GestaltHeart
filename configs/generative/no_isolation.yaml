@@ -1,0 +1,2 @@
+# Without isolation of the inactive slots.
+model: {isolate_inactive: false}

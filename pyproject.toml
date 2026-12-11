@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["experiments/simulated_fragments/surface_distance"]  # vendored, kept as published
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, import order, modern syntax, likely bugs
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["gestaltheart", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore::pytest.PytestRemovedIn10Warning",
+  "ignore:builtin type Swig:DeprecationWarning",
+  "ignore:builtin type swigvarlink:DeprecationWarning",
+]
+markers = ["slow: runs the processing of a whole case (about a minute); deselect with -m 'not slow'"]

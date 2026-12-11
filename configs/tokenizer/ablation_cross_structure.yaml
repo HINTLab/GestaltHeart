@@ -1,0 +1,65 @@
+# One of a pair of 300-epoch runs of the tokenizer recipe that differ only in the encoder (Supp. of the paper):
+# 11 per-structure blocks (ablation_per_structure.yaml, the encoder of the paper), against 5 per-structure blocks
+# followed by 6 blocks that attend across the annotated structures of a case (ablation_cross_structure.yaml).
+#   python -m gestaltheart.tokenizer.train fit --config configs/tokenizer/tokenizer.yaml \
+#       --config configs/tokenizer/ablation_cross_structure.yaml
+# Only the differences from tokenizer.yaml are listed.  A later --config replaces model.tokenizer as a whole, so it is
+# listed in full here; single keys can be changed on the command line (--model.tokenizer.encoder_depth 5).
+trainer:
+  max_epochs: 300
+  default_root_dir: outputs/tokenizer_cross_structure
+  logger:
+  - class_path: lightning.pytorch.loggers.CSVLogger
+    init_args: {save_dir: outputs/tokenizer_cross_structure, name: logs}
+  callbacks:
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_exc_iou-epoch={epoch:04d}-exc_iou={val/exclusive_iou:.4f}'
+      monitor: val/exclusive_iou
+      mode: max
+      save_top_k: 1
+      save_last: true
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_cross_structure/checkpoints
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_small_iou-epoch={epoch:04d}-small_iou={val/iou_small_mean:.4f}'
+      monitor: val/iou_small_mean
+      mode: max
+      save_top_k: 1
+      save_last: false
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_cross_structure/checkpoints
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_hd50_iou-epoch={epoch:04d}-hd50_iou={val/iou_hd50_mean_epoch:.4f}'
+      monitor: val/iou_hd50_mean_epoch
+      mode: max
+      save_top_k: 1
+      save_last: false
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_cross_structure/checkpoints
+model:
+  tokenizer:
+    slot_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+      29, 30, 31]
+    latent_tokens: 384
+    dim: 768
+    num_heads: 12
+    dim_head: 64
+    bottleneck_dim: 192
+    encoder_depth: 5
+    decoder_depth: 2
+    processor_depth: 6
+    processor_mask_absent: true
+    adapter_slot_ids: [6, 8, 13]
+    encoder_adapter_hidden_dim: 256
+    decoder_adapter_hidden_dim: 256
+    fourier_dim: 48
+    head_hidden_dim: 64
+    codec_tokens: 96
+    codec_dim: 96
+    input_dim: 3
+    grad_checkpointing: true
+  warmup_epochs: 20
+  max_epochs: 300

@@ -1,0 +1,7 @@
+# Cutting co-occurrence: trained on the ImageCAS training cases with the structures that a design shows
+# (--visibility cooccurrence/visibility_<design>.json), without repetition and without checkpoint selection (the
+# runs use last.pt).
+data:
+  repeat: null
+selection:
+  every_n_epochs: 0

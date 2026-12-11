@@ -1,0 +1,3 @@
+# GH (regression): the same network, one forward pass, trained with the squared error over the targets.
+loss:
+  objective: regression

@@ -1,0 +1,783 @@
+{
+ "masks": {
+  "files": {
+   "totalseg/s0001/class_01.nii.gz": {
+    "sha256": "9771e2e9b3165252b37ca23265bb93d9fa4ea7b583bc021e0672c004e2f81720"
+   },
+   "totalseg/s0001/class_02.nii.gz": {
+    "sha256": "003a46f2b65e4ab32764b5c6de86b0d47d62e102c3f67cfd9970d1535fbd1a58"
+   },
+   "totalseg/s0001/class_06.nii.gz": {
+    "sha256": "4121233020b942d465faf922afed03d4c2e31aab35baf72773d9dc10a875f223"
+   },
+   "totalseg/s0001/class_08.nii.gz": {
+    "sha256": "f510e20ddd9c1fcd9b22e13f711f9f639a1f522efa4c5b7b8e4225c8272466f4"
+   },
+   "totalseg/s0001/class_14.nii.gz": {
+    "sha256": "71bff9fa600b477b19c3016f9f9a0bf86be2705b0896e67d88af05689500725e"
+   },
+   "totalseg/s0001/class_15.nii.gz": {
+    "sha256": "8a4963e0cff037393579571caf4c2e68d4a24cb7a70f2a0aab217a3e034265cc"
+   },
+   "totalseg/s0001/d5_heart_mask.nii.gz": {
+    "sha256": "71bff9fa600b477b19c3016f9f9a0bf86be2705b0896e67d88af05689500725e"
+   },
+   "totalseg/s0001/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"s0001\",\n  \"source_dataset\": \"totalseg\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"visible_class_ids\": [\n    1,\n    2,\n    6,\n    8\n  ],\n  \"aux_class_ids\": [\n    14,\n    15\n  ],\n  \"loss_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"input_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"missing_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/totalseg/s0001\",\n  \"written_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"written_class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"6\": \"PV\",\n    \"8\": \"LAA\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    1.5,\n    1.5,\n    2.0\n  ],\n  \"voxel_mm\": 0.3728813559322034,\n  \"cube_mm\": 95.45762711864407,\n  \"centre_mm\": [\n    18.0,\n    15.75,\n    109.0\n  ],\n  \"extent_mm\": [\n    25.5,\n    21.0,\n    88.0\n  ],\n  \"bbox_mm\": [\n    [\n      6.0,\n      6.0,\n      66.0\n    ],\n    [\n      30.0,\n      25.5,\n      152.0\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      4,\n      4,\n      33\n    ],\n    [\n      20,\n      17,\n      76\n    ]\n  ],\n  \"source_shape\": [\n    24,\n    22,\n    80\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    18.0,\n    15.75,\n    109.0\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"x_mirror\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"class 14 (TotalSeg heart)\",\n    \"voxels\": 227003\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      82,\n      177\n    ],\n    [\n      84,\n      171\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      70,\n      189\n    ],\n    [\n      76,\n      183\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"source_path\": \"<tmp>/window/s0001\",\n  \"source_files\": {\n    \"1\": \"<tmp>/window/s0001/superior_vena_cava.nii.gz\",\n    \"2\": \"<tmp>/window/s0001/inferior_vena_cava.nii.gz\",\n    \"6\": \"<tmp>/window/s0001/pulmonary_vein.nii.gz\",\n    \"8\": \"<tmp>/window/s0001/atrial_appendage_left.nii.gz\",\n    \"14\": \"<tmp>/window/s0001/heart.nii.gz\",\n    \"15\": \"<tmp>/window/s0001/aorta.nii.gz\"\n  },\n  \"source_to_phase4\": {\n    \"superior_vena_cava\": 1,\n    \"inferior_vena_cava\": 2,\n    \"pulmonary_vein\": 6,\n    \"atrial_appendage_left\": 8,\n    \"heart\": 14,\n    \"aorta\": 15\n  },\n  \"exclusive_branch\": false,\n  \"thin_repair\": {\n    \"version\": \"thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)\",\n    \"priority\": null,\n    \"classes\": {\n      \"6\": {\n        \"method\": \"burn\",\n        \"source_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"linear_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 7,\n          \"cc26_ge1mm3\": 7\n        },\n        \"final_cc\": {\n          \"cc6\": 5,\n          \"cc18\": 5,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"source_mm3\": 31.5,\n        \"linear_mm3\": 8.3,\n        \"final_mm3\": 9.12,\n        \"added_voxels\": 16,\n        \"removed_voxels\": 0,\n        \"skeleton_points\": 7,\n        \"burn_voxels\": 32\n      },\n      \"8\": {\n        \"method\": \"burn\",\n        \"source_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"linear_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"final_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"source_mm3\": 72.0,\n        \"linear_mm3\": 60.35,\n        \"final_mm3\": 60.35,\n        \"added_voxels\": 0,\n        \"removed_voxels\": 0,\n        \"skeleton_points\": 2,\n        \"burn_voxels\": 5\n      }\n    },\n    \"voxels_taken_from_other_classes\": {}\n  },\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"cropped TotalSeg label files after the cardiac window (zeroes voxels, grid unchanged)\",\n      \"crop_params\": {\n        \"case_id\": \"s0001\",\n        \"ct_path\": \"<scans>/s0001/ct.nii.gz\",\n        \"seg_dir\": \"<scans>/s0001/segmentations\",\n        \"margin\": 10,\n        \"original_shape\": [\n          30,\n          27,\n          90\n        ],\n        \"cropped_shape\": [\n          24,\n          22,\n          80\n        ],\n        \"bbox_start\": [\n          3,\n          2,\n          6\n        ],\n        \"bbox_end\": [\n          27,\n          24,\n          86\n        ],\n        \"loaded_masks\": [\n          \"heart.nii.gz\",\n          \"aorta.nii.gz\",\n          \"superior_vena_cava.nii.gz\",\n          \"inferior_vena_cava.nii.gz\",\n          \"pulmonary_vein.nii.gz\",\n          \"atrial_appendage_left.nii.gz\"\n        ],\n        \"missing_or_empty\": [],\n        \"union_voxels\": 3451\n      },\n      \"crop_cardiac_window_json\": \"<tmp>/window/s0001/crop_cardiac_window.json\",\n      \"input_index_to_original_index\": \"o = j + bbox_start\",\n      \"original_ct_affine\": [\n        [\n          -1.5,\n          0.0,\n          0.0,\n          120.0\n        ],\n        [\n          0.0,\n          -1.5,\n          0.0,\n          95.0\n        ],\n        [\n          0.0,\n          0.0,\n          2.0,\n          -310.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"original_ct_affine_source\": \"header of <totalseg_keep_crop>/<sid>/ct_crop.nii.gz (saved without updating the translation; equals the original grid affine, 21/21 checked against the v1 silver labels)\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (255 - a, b, c)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   },
+   "totalseg/s0002/class_01.nii.gz": {
+    "sha256": "0223264b0c2f0a17cf9503bcee87afb6544e48b2d9c24e30d6ef4c91641310d0"
+   },
+   "totalseg/s0002/class_06.nii.gz": {
+    "sha256": "baf28e407ad446548164d2803abcd5b04f59b0247172d74082a2c10383b042d9"
+   },
+   "totalseg/s0002/class_14.nii.gz": {
+    "sha256": "f24a845deab62b5f0884c43def94078972f9def39b4d161674dee8dd851ef22c"
+   },
+   "totalseg/s0002/class_15.nii.gz": {
+    "sha256": "1615ba3c2d79c28a635f0043359a922eb1978f22077dd4038c98d56d7f3720b6"
+   },
+   "totalseg/s0002/d5_heart_mask.nii.gz": {
+    "sha256": "f24a845deab62b5f0884c43def94078972f9def39b4d161674dee8dd851ef22c"
+   },
+   "totalseg/s0002/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"s0002\",\n  \"source_dataset\": \"totalseg\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    1,\n    6,\n    14,\n    15\n  ],\n  \"visible_class_ids\": [\n    1,\n    6\n  ],\n  \"aux_class_ids\": [\n    14,\n    15\n  ],\n  \"loss_class_ids\": [\n    1,\n    6,\n    14,\n    15\n  ],\n  \"input_class_ids\": [\n    1,\n    6,\n    14,\n    15\n  ],\n  \"missing_class_ids\": [\n    2,\n    3,\n    4,\n    5,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/totalseg/s0002\",\n  \"written_class_ids\": [\n    1,\n    6,\n    14,\n    15\n  ],\n  \"written_class_names\": {\n    \"1\": \"SVC\",\n    \"6\": \"PV\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    1.5,\n    1.5,\n    2.0\n  ],\n  \"voxel_mm\": 0.3813559322033898,\n  \"cube_mm\": 97.62711864406779,\n  \"centre_mm\": [\n    18.0,\n    15.75,\n    108.0\n  ],\n  \"extent_mm\": [\n    25.5,\n    21.0,\n    90.0\n  ],\n  \"bbox_mm\": [\n    [\n      6.0,\n      6.0,\n      64.0\n    ],\n    [\n      30.0,\n      25.5,\n      152.0\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      4,\n      4,\n      32\n    ],\n    [\n      20,\n      17,\n      76\n    ]\n  ],\n  \"source_shape\": [\n    24,\n    22,\n    80\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    18.0,\n    15.75,\n    108.0\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"x_mirror\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"class 14 (TotalSeg heart)\",\n    \"voxels\": 215222\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      83,\n      176\n    ],\n    [\n      85,\n      170\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      71,\n      188\n    ],\n    [\n      77,\n      182\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"source_path\": \"<tmp>/window/s0002\",\n  \"source_files\": {\n    \"1\": \"<tmp>/window/s0002/superior_vena_cava.nii.gz\",\n    \"6\": \"<tmp>/window/s0002/pulmonary_vein.nii.gz\",\n    \"14\": \"<tmp>/window/s0002/heart.nii.gz\",\n    \"15\": \"<tmp>/window/s0002/aorta.nii.gz\"\n  },\n  \"source_to_phase4\": {\n    \"superior_vena_cava\": 1,\n    \"inferior_vena_cava\": 2,\n    \"pulmonary_vein\": 6,\n    \"atrial_appendage_left\": 8,\n    \"heart\": 14,\n    \"aorta\": 15\n  },\n  \"exclusive_branch\": false,\n  \"thin_repair\": {\n    \"version\": \"thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)\",\n    \"priority\": null,\n    \"classes\": {\n      \"6\": {\n        \"method\": \"burn\",\n        \"source_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"linear_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 7,\n          \"cc26_ge1mm3\": 7\n        },\n        \"final_cc\": {\n          \"cc6\": 5,\n          \"cc18\": 5,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"source_mm3\": 31.5,\n        \"linear_mm3\": 8.93,\n        \"final_mm3\": 9.71,\n        \"added_voxels\": 14,\n        \"removed_voxels\": 0,\n        \"skeleton_points\": 7,\n        \"burn_voxels\": 31\n      }\n    },\n    \"voxels_taken_from_other_classes\": {}\n  },\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"cropped TotalSeg label files after the cardiac window (zeroes voxels, grid unchanged)\",\n      \"crop_params\": {\n        \"case_id\": \"s0002\",\n        \"ct_path\": \"<scans>/s0002/ct.nii.gz\",\n        \"seg_dir\": \"<scans>/s0002/segmentations\",\n        \"margin\": 10,\n        \"original_shape\": [\n          30,\n          27,\n          90\n        ],\n        \"cropped_shape\": [\n          24,\n          22,\n          80\n        ],\n        \"bbox_start\": [\n          3,\n          2,\n          6\n        ],\n        \"bbox_end\": [\n          27,\n          24,\n          86\n        ],\n        \"loaded_masks\": [\n          \"heart.nii.gz\",\n          \"aorta.nii.gz\",\n          \"superior_vena_cava.nii.gz\",\n          \"pulmonary_vein.nii.gz\",\n          \"atrial_appendage_left.nii.gz\"\n        ],\n        \"missing_or_empty\": [\n          \"inferior_vena_cava.nii.gz\",\n          \"atrial_appendage_left.nii.gz\"\n        ],\n        \"union_voxels\": 2956\n      },\n      \"crop_cardiac_window_json\": \"<tmp>/window/s0002/crop_cardiac_window.json\",\n      \"input_index_to_original_index\": \"o = j + bbox_start\",\n      \"original_ct_affine\": [\n        [\n          -1.5,\n          0.0,\n          0.0,\n          120.0\n        ],\n        [\n          0.0,\n          -1.5,\n          0.0,\n          95.0\n        ],\n        [\n          0.0,\n          0.0,\n          2.0,\n          -310.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"original_ct_affine_source\": \"header of <totalseg_keep_crop>/<sid>/ct_crop.nii.gz (saved without updating the translation; equals the original grid affine, 21/21 checked against the v1 silver labels)\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (255 - a, b, c)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   },
+   "totalseg/s0004/class_01.nii.gz": {
+    "sha256": "9771e2e9b3165252b37ca23265bb93d9fa4ea7b583bc021e0672c004e2f81720"
+   },
+   "totalseg/s0004/class_02.nii.gz": {
+    "sha256": "003a46f2b65e4ab32764b5c6de86b0d47d62e102c3f67cfd9970d1535fbd1a58"
+   },
+   "totalseg/s0004/class_06.nii.gz": {
+    "sha256": "4121233020b942d465faf922afed03d4c2e31aab35baf72773d9dc10a875f223"
+   },
+   "totalseg/s0004/class_08.nii.gz": {
+    "sha256": "f510e20ddd9c1fcd9b22e13f711f9f639a1f522efa4c5b7b8e4225c8272466f4"
+   },
+   "totalseg/s0004/class_14.nii.gz": {
+    "sha256": "5002b095c2ba83210b07284509afbfc48be67a98720cac788edbf1c0b6454dc4"
+   },
+   "totalseg/s0004/class_15.nii.gz": {
+    "sha256": "7eae609110a376877272a7681be1fbd2f1736286aae9008fcaeb5194e66aab2f"
+   },
+   "totalseg/s0004/d5_heart_mask.nii.gz": {
+    "sha256": "5002b095c2ba83210b07284509afbfc48be67a98720cac788edbf1c0b6454dc4"
+   },
+   "totalseg/s0004/metadata.json": {
+    "text": "{\n  \"ontology\": \"phase4\",\n  \"ontology_num_classes\": 31,\n  \"case_id\": \"s0004\",\n  \"source_dataset\": \"totalseg\",\n  \"all_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"fine_class_ids\": [\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"aux_class_ids_global\": [\n    14,\n    15\n  ],\n  \"observed_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"visible_class_ids\": [\n    1,\n    2,\n    6,\n    8\n  ],\n  \"aux_class_ids\": [\n    14,\n    15\n  ],\n  \"loss_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"input_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"missing_class_ids\": [\n    3,\n    4,\n    5,\n    7,\n    9,\n    10,\n    11,\n    12,\n    13,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30,\n    31\n  ],\n  \"class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"3\": \"RA\",\n    \"4\": \"RV\",\n    \"5\": \"PA\",\n    \"6\": \"PV\",\n    \"7\": \"LA\",\n    \"8\": \"LAA\",\n    \"9\": \"LV\",\n    \"10\": \"Myo\",\n    \"11\": \"AscAo\",\n    \"12\": \"DescAo\",\n    \"13\": \"Coronary\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\",\n    \"16\": \"RVWall\",\n    \"17\": \"LAWall\",\n    \"18\": \"RAWall\",\n    \"19\": \"MitralValvePlane\",\n    \"20\": \"TricuspidValvePlane\",\n    \"21\": \"AorticValvePlane\",\n    \"22\": \"LSPVOrificeCap\",\n    \"23\": \"LIPVOrificeCap\",\n    \"24\": \"RSPVOrificeCap\",\n    \"25\": \"RIPVOrificeCap\",\n    \"26\": \"AortaWallStump\",\n    \"27\": \"PulmonaryArteryWallStump\",\n    \"28\": \"PulmonaryValvePlane\",\n    \"29\": \"SVCOrificeCap\",\n    \"30\": \"IVCOrificeCap\",\n    \"31\": \"LAAOrificeCap\"\n  },\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"canonical_mask_dir\": \"<tmp>/masks/totalseg/s0004\",\n  \"written_class_ids\": [\n    1,\n    2,\n    6,\n    8,\n    14,\n    15\n  ],\n  \"written_class_names\": {\n    \"1\": \"SVC\",\n    \"2\": \"IVC\",\n    \"6\": \"PV\",\n    \"8\": \"LAA\",\n    \"14\": \"Heart\",\n    \"15\": \"Aorta\"\n  },\n  \"vanished_class_ids\": [],\n  \"voxel_mm_source\": [\n    1.5,\n    1.5,\n    2.0\n  ],\n  \"voxel_mm\": 0.3728813559322034,\n  \"cube_mm\": 95.45762711864407,\n  \"centre_mm\": [\n    18.0,\n    15.75,\n    109.0\n  ],\n  \"extent_mm\": [\n    25.5,\n    21.0,\n    88.0\n  ],\n  \"bbox_mm\": [\n    [\n      6.0,\n      6.0,\n      66.0\n    ],\n    [\n      30.0,\n      25.5,\n      152.0\n    ]\n  ],\n  \"bbox_index_source\": [\n    [\n      4,\n      4,\n      33\n    ],\n    [\n      20,\n      17,\n      76\n    ]\n  ],\n  \"source_shape\": [\n    24,\n    22,\n    80\n  ],\n  \"pad_voxels\": 10,\n  \"center_mm\": [\n    18.0,\n    15.75,\n    109.0\n  ],\n  \"affine\": \"diag(t, t, t, 1): local mm frame, not the patient affine; see source_to_canonical\",\n  \"resample_method\": \"linear\",\n  \"icframe_op\": \"x_mirror\",\n  \"d5_heart\": {\n    \"file\": \"d5_heart_mask.nii.gz\",\n    \"definition\": \"class 14 (TotalSeg heart)\",\n    \"voxels\": 227002\n  },\n  \"derived_classes\": {},\n  \"source_support_canonical\": [\n    [\n      82,\n      177\n    ],\n    [\n      84,\n      171\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"scan_support_canonical\": [\n    [\n      70,\n      189\n    ],\n    [\n      76,\n      183\n    ],\n    [\n      0,\n      255\n    ]\n  ],\n  \"source_path\": \"<tmp>/window/s0004\",\n  \"source_files\": {\n    \"1\": \"<tmp>/window/s0004/superior_vena_cava.nii.gz\",\n    \"2\": \"<tmp>/window/s0004/inferior_vena_cava.nii.gz\",\n    \"6\": \"<tmp>/window/s0004/pulmonary_vein.nii.gz\",\n    \"8\": \"<tmp>/window/s0004/atrial_appendage_left.nii.gz\",\n    \"14\": \"<tmp>/window/s0004/heart.nii.gz\",\n    \"15\": \"<tmp>/window/s0004/aorta.nii.gz\"\n  },\n  \"source_to_phase4\": {\n    \"superior_vena_cava\": 1,\n    \"inferior_vena_cava\": 2,\n    \"pulmonary_vein\": 6,\n    \"atrial_appendage_left\": 8,\n    \"heart\": 14,\n    \"aorta\": 15\n  },\n  \"exclusive_branch\": false,\n  \"thin_repair\": {\n    \"version\": \"thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)\",\n    \"priority\": null,\n    \"classes\": {\n      \"6\": {\n        \"method\": \"burn\",\n        \"source_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"linear_cc\": {\n          \"cc6\": 7,\n          \"cc18\": 7,\n          \"cc26\": 7,\n          \"cc26_ge1mm3\": 7\n        },\n        \"final_cc\": {\n          \"cc6\": 5,\n          \"cc18\": 5,\n          \"cc26\": 5,\n          \"cc26_ge1mm3\": 5\n        },\n        \"source_mm3\": 31.5,\n        \"linear_mm3\": 8.3,\n        \"final_mm3\": 9.12,\n        \"added_voxels\": 16,\n        \"removed_voxels\": 0,\n        \"skeleton_points\": 7,\n        \"burn_voxels\": 32\n      },\n      \"8\": {\n        \"method\": \"burn\",\n        \"source_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"linear_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"final_cc\": {\n          \"cc6\": 1,\n          \"cc18\": 1,\n          \"cc26\": 1,\n          \"cc26_ge1mm3\": 1\n        },\n        \"source_mm3\": 72.0,\n        \"linear_mm3\": 60.35,\n        \"final_mm3\": 60.35,\n        \"added_voxels\": 0,\n        \"removed_voxels\": 0,\n        \"skeleton_points\": 2,\n        \"burn_voxels\": 5\n      }\n    },\n    \"voxels_taken_from_other_classes\": {}\n  },\n  \"source_to_canonical\": {\n    \"input_to_patient\": {\n      \"input\": \"cropped TotalSeg label files after the cardiac window (zeroes voxels, grid unchanged)\",\n      \"crop_params\": {\n        \"case_id\": \"s0004\",\n        \"ct_path\": \"<scans>/s0004/ct.nii.gz\",\n        \"seg_dir\": \"<scans>/s0004/segmentations\",\n        \"margin\": 10,\n        \"original_shape\": [\n          30,\n          27,\n          90\n        ],\n        \"cropped_shape\": [\n          24,\n          22,\n          80\n        ],\n        \"bbox_start\": [\n          3,\n          2,\n          6\n        ],\n        \"bbox_end\": [\n          27,\n          24,\n          86\n        ],\n        \"loaded_masks\": [\n          \"heart.nii.gz\",\n          \"aorta.nii.gz\",\n          \"superior_vena_cava.nii.gz\",\n          \"inferior_vena_cava.nii.gz\",\n          \"pulmonary_vein.nii.gz\",\n          \"atrial_appendage_left.nii.gz\"\n        ],\n        \"missing_or_empty\": [],\n        \"union_voxels\": 3388\n      },\n      \"crop_cardiac_window_json\": \"<tmp>/window/s0004/crop_cardiac_window.json\",\n      \"input_index_to_original_index\": \"o = j + bbox_start\",\n      \"original_ct_affine\": [\n        [\n          -1.5,\n          0.0,\n          0.0,\n          120.0\n        ],\n        [\n          0.0,\n          -1.5,\n          0.0,\n          95.0\n        ],\n        [\n          0.0,\n          0.0,\n          2.0,\n          -310.0\n        ],\n        [\n          0.0,\n          0.0,\n          0.0,\n          1.0\n        ]\n      ],\n      \"original_ct_affine_source\": \"header of <totalseg_keep_crop>/<sid>/ct_crop.nii.gz (saved without updating the translation; equals the original grid affine, 21/21 checked against the v1 silver labels)\"\n    },\n    \"canonical_to_input\": {\n      \"canonical_to_preop_index\": \"(i, j, k) = (255 - a, b, c)\",\n      \"preop_index_to_input_mm\": \"x_mm = center_mm + (i - 127.5) * voxel_mm   (input array axes)\",\n      \"input_mm_to_input_index\": \"j = x_mm / voxel_mm_source   (voxel centres at j * v)\"\n    }\n  }\n}\n"
+   }
+  },
+  "rows": {
+   "s0001": {
+    "case": "s0001",
+    "checks": {
+     "out_multi_voxels": 19872,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "1": {
+       "centroid_offset_mm": 0.09020220271906391,
+       "out_voxels": 8244,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 102,
+       "vanished": false,
+       "volume_ratio": 0.9311878593845964
+      },
+      "14": {
+       "centroid_offset_mm": 0.0056726646960092286,
+       "out_voxels": 227003,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 2646,
+       "vanished": false,
+       "volume_ratio": 0.9884193767929582
+      },
+      "15": {
+       "centroid_offset_mm": 0.12874339759340953,
+       "out_voxels": 35642,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 428,
+       "vanished": false,
+       "volume_ratio": 0.9594399335985362
+      },
+      "2": {
+       "centroid_offset_mm": 0.061849022707297294,
+       "out_voxels": 510,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 8,
+       "vanished": false,
+       "volume_ratio": 0.734479506992763
+      },
+      "6": {
+       "centroid_offset_mm": 0.23470030806528314,
+       "out_voxels": 160,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 7,
+       "vanished": false,
+       "volume_ratio": 0.2633427924231755
+      },
+      "8": {
+       "centroid_offset_mm": 0.024994843711488985,
+       "out_voxels": 1164,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 16,
+       "vanished": false,
+       "volume_ratio": 0.8381707315093884
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 242,
+     "thin_repair": {
+      "classes": {
+       "6": {
+        "added_voxels": 16,
+        "burn_voxels": 32,
+        "final_cc": {
+         "cc18": 5,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 5
+        },
+        "final_mm3": 9.12,
+        "linear_cc": {
+         "cc18": 7,
+         "cc26": 7,
+         "cc26_ge1mm3": 7,
+         "cc6": 7
+        },
+        "linear_mm3": 8.3,
+        "method": "burn",
+        "removed_voxels": 0,
+        "skeleton_points": 7,
+        "source_cc": {
+         "cc18": 7,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 7
+        },
+        "source_mm3": 31.5
+       },
+       "8": {
+        "added_voxels": 0,
+        "burn_voxels": 5,
+        "final_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "final_mm3": 60.35,
+        "linear_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "linear_mm3": 60.35,
+        "method": "burn",
+        "removed_voxels": 0,
+        "skeleton_points": 2,
+        "source_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "source_mm3": 72.0
+       }
+      },
+      "priority": null,
+      "version": "thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)",
+      "voxels_taken_from_other_classes": {}
+     }
+    },
+    "d5_heart_voxels": 227003,
+    "observed": [
+     1,
+     2,
+     6,
+     8,
+     14,
+     15
+    ],
+    "silver": {
+     "five_inside_heart14_frac": 0.943545912776682,
+     "five_vs_heart14_dice": 0.7793425530374339,
+     "five_vs_heart14_iou": 0.638461310318237,
+     "six_vs_heart14_dice": 0.7575343151988778,
+     "six_vs_heart14_iou": 0.6097024042318997,
+     "status": "ok",
+     "written": [
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+     ]
+    },
+    "voxel_mm": 0.3728813559322034
+   },
+   "s0002": {
+    "case": "s0002",
+    "checks": {
+     "out_multi_voxels": 16785,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "1": {
+       "centroid_offset_mm": 0.3006079463533223,
+       "out_voxels": 7265,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 102,
+       "vanished": false,
+       "volume_ratio": 0.8778381531647514
+      },
+      "14": {
+       "centroid_offset_mm": 0.0065501870879623334,
+       "out_voxels": 215222,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 2646,
+       "vanished": false,
+       "volume_ratio": 1.0024802577534355
+      },
+      "15": {
+       "centroid_offset_mm": 0.03083433993733064,
+       "out_voxels": 32870,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 416,
+       "vanished": false,
+       "volume_ratio": 0.9738349997490566
+      },
+      "6": {
+       "centroid_offset_mm": 0.5811625948248021,
+       "out_voxels": 161,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 7,
+       "vanished": false,
+       "volume_ratio": 0.28346982895037953
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 215,
+     "thin_repair": {
+      "classes": {
+       "6": {
+        "added_voxels": 14,
+        "burn_voxels": 31,
+        "final_cc": {
+         "cc18": 5,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 5
+        },
+        "final_mm3": 9.71,
+        "linear_cc": {
+         "cc18": 7,
+         "cc26": 7,
+         "cc26_ge1mm3": 7,
+         "cc6": 7
+        },
+        "linear_mm3": 8.93,
+        "method": "burn",
+        "removed_voxels": 0,
+        "skeleton_points": 7,
+        "source_cc": {
+         "cc18": 7,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 7
+        },
+        "source_mm3": 31.5
+       }
+      },
+      "priority": null,
+      "version": "thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)",
+      "voxels_taken_from_other_classes": {}
+     }
+    },
+    "d5_heart_voxels": 215222,
+    "observed": [
+     1,
+     6,
+     14,
+     15
+    ],
+    "silver": {
+     "status": "no_silver"
+    },
+    "voxel_mm": 0.3813559322033898
+   },
+   "s0004": {
+    "case": "s0004",
+    "checks": {
+     "out_multi_voxels": 20215,
+     "outside_outline_voxels": 0,
+     "per_class": {
+      "1": {
+       "centroid_offset_mm": 0.09020220271906391,
+       "out_voxels": 8244,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 102,
+       "vanished": false,
+       "volume_ratio": 0.9311878593845964
+      },
+      "14": {
+       "centroid_offset_mm": 0.005571016123643902,
+       "out_voxels": 227002,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 2646,
+       "vanished": false,
+       "volume_ratio": 0.9884150225801206
+      },
+      "15": {
+       "centroid_offset_mm": 0.12092464315107253,
+       "out_voxels": 35556,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 427,
+       "vanished": false,
+       "volume_ratio": 0.9593664269875439
+      },
+      "2": {
+       "centroid_offset_mm": 0.061849022707297294,
+       "out_voxels": 510,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 8,
+       "vanished": false,
+       "volume_ratio": 0.734479506992763
+      },
+      "6": {
+       "centroid_offset_mm": 0.23470030806528314,
+       "out_voxels": 160,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 7,
+       "vanished": false,
+       "volume_ratio": 0.2633427924231755
+      },
+      "8": {
+       "centroid_offset_mm": 0.024994843711488985,
+       "out_voxels": 1164,
+       "roundtrip_iou": 1.0,
+       "src_voxels": 16,
+       "vanished": false,
+       "volume_ratio": 0.8381707315093884
+      }
+     },
+     "seam_voxels": 0,
+     "src_multi_voxels": 246,
+     "thin_repair": {
+      "classes": {
+       "6": {
+        "added_voxels": 16,
+        "burn_voxels": 32,
+        "final_cc": {
+         "cc18": 5,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 5
+        },
+        "final_mm3": 9.12,
+        "linear_cc": {
+         "cc18": 7,
+         "cc26": 7,
+         "cc26_ge1mm3": 7,
+         "cc6": 7
+        },
+        "linear_mm3": 8.3,
+        "method": "burn",
+        "removed_voxels": 0,
+        "skeleton_points": 7,
+        "source_cc": {
+         "cc18": 7,
+         "cc26": 5,
+         "cc26_ge1mm3": 5,
+         "cc6": 7
+        },
+        "source_mm3": 31.5
+       },
+       "8": {
+        "added_voxels": 0,
+        "burn_voxels": 5,
+        "final_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "final_mm3": 60.35,
+        "linear_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "linear_mm3": 60.35,
+        "method": "burn",
+        "removed_voxels": 0,
+        "skeleton_points": 2,
+        "source_cc": {
+         "cc18": 1,
+         "cc26": 1,
+         "cc26_ge1mm3": 1,
+         "cc6": 1
+        },
+        "source_mm3": 72.0
+       }
+      },
+      "priority": null,
+      "version": "thin_repair_mm v3 (coronary also burns the original full-resolution skeleton; burned bridges override other classes' bulk; burn-only pieces dropped)",
+      "voxels_taken_from_other_classes": {}
+     }
+    },
+    "d5_heart_voxels": 227002,
+    "observed": [
+     1,
+     2,
+     6,
+     8,
+     14,
+     15
+    ],
+    "silver": {
+     "file": "heart_myocardium.nii.gz",
+     "status": "missing_file"
+    },
+    "voxel_mm": 0.3728813559322034
+   }
+  },
+  "silver": {
+   "s0001/class_03.nii.gz": {
+    "sha256": "564762fc1eaf0479125436a72b9bed1568e495dd2252b3367f027c6fbea5439a"
+   },
+   "s0001/class_04.nii.gz": {
+    "sha256": "3eef4c33589e8be9712764f7f13515ede5e8f8389a54bfc84a6eb678ad4bf27b"
+   },
+   "s0001/class_05.nii.gz": {
+    "sha256": "94df389b82964929d88530386d53e44bd78451239b343a52ebd648d602f25085"
+   },
+   "s0001/class_07.nii.gz": {
+    "sha256": "e503f12da9727fc5a4fa9624c7743943eac6410672100af7dd66cbfe2bd12c55"
+   },
+   "s0001/class_09.nii.gz": {
+    "sha256": "1a127866aa5c3dd383339aedbb0f22eae45608ae367a554c800b0ccebb7b15bb"
+   },
+   "s0001/class_10.nii.gz": {
+    "sha256": "5837d644661bc5a12c02cfcf70abf7b5617660373922263262d99895fbef492a"
+   },
+   "s0001/provenance.json": {
+    "text": "{\n  \"sid\": \"s0001\",\n  \"pipeline_version\": \"canonical_mm_v1\",\n  \"transform\": [\n    \"v1 silver on the original TotalSeg grid, cropped by crop_params bbox_start:bbox_end\",\n    \"the TotalSeg label case's own canonical_mm transform (same centre, t, cube), linear multi-label\",\n    \"frame op x_mirror\"\n  ],\n  \"crop_params\": {\n    \"case_id\": \"s0001\",\n    \"ct_path\": \"<scans>/s0001/ct.nii.gz\",\n    \"seg_dir\": \"<scans>/s0001/segmentations\",\n    \"margin\": 10,\n    \"original_shape\": [\n      30,\n      27,\n      90\n    ],\n    \"cropped_shape\": [\n      24,\n      22,\n      80\n    ],\n    \"bbox_start\": [\n      3,\n      2,\n      6\n    ],\n    \"bbox_end\": [\n      27,\n      24,\n      86\n    ],\n    \"loaded_masks\": [\n      \"heart.nii.gz\",\n      \"aorta.nii.gz\",\n      \"superior_vena_cava.nii.gz\",\n      \"inferior_vena_cava.nii.gz\",\n      \"pulmonary_vein.nii.gz\",\n      \"atrial_appendage_left.nii.gz\"\n    ],\n    \"missing_or_empty\": [],\n    \"union_voxels\": 3451\n  },\n  \"voxel_mm\": 0.3728813559322034,\n  \"centre_mm\": [\n    18.0,\n    15.75,\n    109.0\n  ],\n  \"never_in_training\": true,\n  \"stats\": {\n    \"status\": \"ok\",\n    \"written\": [\n      3,\n      4,\n      5,\n      7,\n      9,\n      10\n    ],\n    \"five_vs_heart14_iou\": 0.638461310318237,\n    \"five_vs_heart14_dice\": 0.7793425530374339,\n    \"six_vs_heart14_iou\": 0.6097024042318997,\n    \"six_vs_heart14_dice\": 0.7575343151988778,\n    \"five_inside_heart14_frac\": 0.943545912776682\n  }\n}\n"
+   }
+  }
+ },
+ "meta": {
+  "nibabel": "5.3.3",
+  "numpy": "2.4.2",
+  "reference": "1fa24d1d41f5e91f3c037b2a4134fcb49ba755f2"
+ },
+ "window": {
+  "files": {
+   "s0001/aorta.nii.gz": {
+    "sha256": "53eaa4fa32c3fa72a574b2fa9bd0fecfa7dd9ca4f958096f1d66b38c6bf64cd7"
+   },
+   "s0001/atrial_appendage_left.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0001/atrial_appendage_left.nii.gz"
+   },
+   "s0001/crop_cardiac_window.json": {
+    "text": "{\n  \"case_id\": \"s0001\",\n  \"alpha\": 0.15,\n  \"z_cut\": 32.25,\n  \"z_cut_i\": 33,\n  \"heart_z\": [\n    36,\n    60\n  ],\n  \"heart_si_vox\": 25,\n  \"aorta_z\": [\n    3,\n    76\n  ],\n  \"aorta_below_frac\": 1.32,\n  \"skip_crop\": false,\n  \"applied_crop\": true,\n  \"short_z_slab\": false,\n  \"z_over_xy_input\": 3.3333333333333335,\n  \"z_over_xy_after\": 2.588235294117647,\n  \"ivc_wiped\": false,\n  \"aorta_wiped\": false,\n  \"aorta_keep\": 0.6123032904148784,\n  \"ivc_keep\": 0.03587443946188341,\n  \"occ_heart_before\": 0.00299072265625,\n  \"occ_heart_after\": 0.01009368896484375,\n  \"occ_aorta_before\": 0.0007900661892361111,\n  \"occ_aorta_after\": 0.0016326904296875,\n  \"occ_fg_before\": 0.004174126519097222,\n  \"occ_fg_after\": 0.012233734130859375,\n  \"cube_before\": 96,\n  \"cube_after\": 64,\n  \"bbox_before\": [\n    17,\n    14,\n    76\n  ],\n  \"bbox_after\": [\n    17,\n    14,\n    44\n  ],\n  \"shape\": [\n    24,\n    22,\n    80\n  ],\n  \"ivc_missing_after\": false\n}\n"
+   },
+   "s0001/crop_params.json": {
+    "link_to": "<tmp>/input/crop/s0001/crop_params.json"
+   },
+   "s0001/ct_crop.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0001/ct_crop.nii.gz"
+   },
+   "s0001/heart.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0001/heart.nii.gz"
+   },
+   "s0001/inferior_vena_cava.nii.gz": {
+    "sha256": "63027112ff84f498331bbae238b10effd2b77d7d6bac374f5844b15ddcf8bee3"
+   },
+   "s0001/pulmonary_vein.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0001/pulmonary_vein.nii.gz"
+   },
+   "s0001/superior_vena_cava.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0001/superior_vena_cava.nii.gz"
+   },
+   "s0002/aorta.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/aorta.nii.gz"
+   },
+   "s0002/atrial_appendage_left.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/atrial_appendage_left.nii.gz"
+   },
+   "s0002/crop_cardiac_window.json": {
+    "text": "{\n  \"case_id\": \"s0002\",\n  \"alpha\": 0.15,\n  \"z_cut\": 32.25,\n  \"z_cut_i\": 33,\n  \"heart_z\": [\n    36,\n    60\n  ],\n  \"heart_si_vox\": 25,\n  \"aorta_z\": [\n    32,\n    76\n  ],\n  \"aorta_below_frac\": 0.16,\n  \"skip_crop\": true,\n  \"applied_crop\": false,\n  \"short_z_slab\": false,\n  \"z_over_xy_input\": 3.3333333333333335,\n  \"z_over_xy_after\": 2.6470588235294117,\n  \"ivc_wiped\": false,\n  \"aorta_wiped\": false,\n  \"aorta_keep\": 1.0,\n  \"ivc_keep\": null,\n  \"occ_heart_before\": 0.009634956759217115,\n  \"occ_heart_after\": 0.009634956759217115,\n  \"occ_aorta_before\": 0.001514792899408284,\n  \"occ_aorta_after\": 0.001514792899408284,\n  \"occ_fg_before\": 0.01154665452890305,\n  \"occ_fg_after\": 0.01154665452890305,\n  \"cube_before\": 65,\n  \"cube_after\": 65,\n  \"bbox_before\": [\n    17,\n    14,\n    45\n  ],\n  \"bbox_after\": [\n    17,\n    14,\n    45\n  ],\n  \"shape\": [\n    24,\n    22,\n    80\n  ],\n  \"ivc_missing_after\": true\n}\n"
+   },
+   "s0002/crop_params.json": {
+    "link_to": "<tmp>/input/crop/s0002/crop_params.json"
+   },
+   "s0002/ct_crop.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/ct_crop.nii.gz"
+   },
+   "s0002/heart.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/heart.nii.gz"
+   },
+   "s0002/pulmonary_vein.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/pulmonary_vein.nii.gz"
+   },
+   "s0002/superior_vena_cava.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0002/superior_vena_cava.nii.gz"
+   },
+   "s0003/aorta.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/aorta.nii.gz"
+   },
+   "s0003/atrial_appendage_left.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/atrial_appendage_left.nii.gz"
+   },
+   "s0003/crop_cardiac_window.json": {
+    "text": "{\n  \"case_id\": \"s0003\",\n  \"alpha\": 0.15,\n  \"z_cut\": 32.25,\n  \"z_cut_i\": 33,\n  \"heart_z\": [\n    36,\n    60\n  ],\n  \"heart_si_vox\": 25,\n  \"aorta_z\": [\n    3,\n    16\n  ],\n  \"aorta_below_frac\": 1.32,\n  \"skip_crop\": false,\n  \"applied_crop\": false,\n  \"short_z_slab\": false,\n  \"z_over_xy_input\": 3.3333333333333335,\n  \"z_over_xy_after\": 3.75,\n  \"ivc_wiped\": false,\n  \"aorta_wiped\": true,\n  \"aorta_keep\": 1.0,\n  \"ivc_keep\": 1.0,\n  \"occ_heart_before\": 0.0030861641638722844,\n  \"occ_heart_after\": 0.0030861641638722844,\n  \"occ_aorta_before\": 0.00014229479515964427,\n  \"occ_aorta_after\": 0.00014229479515964427,\n  \"occ_fg_before\": 0.0036343490304709142,\n  \"occ_fg_after\": 0.0036343490304709142,\n  \"cube_before\": 95,\n  \"cube_after\": 95,\n  \"bbox_before\": [\n    20,\n    17,\n    75\n  ],\n  \"bbox_after\": [\n    20,\n    17,\n    75\n  ],\n  \"shape\": [\n    24,\n    22,\n    80\n  ],\n  \"ivc_missing_after\": false\n}\n"
+   },
+   "s0003/crop_params.json": {
+    "link_to": "<tmp>/input/crop/s0003/crop_params.json"
+   },
+   "s0003/ct_crop.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/ct_crop.nii.gz"
+   },
+   "s0003/heart.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/heart.nii.gz"
+   },
+   "s0003/inferior_vena_cava.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/inferior_vena_cava.nii.gz"
+   },
+   "s0003/pulmonary_vein.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/pulmonary_vein.nii.gz"
+   },
+   "s0003/superior_vena_cava.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0003/superior_vena_cava.nii.gz"
+   },
+   "s0004/aorta.nii.gz": {
+    "sha256": "714ccf8263a1f48afe11b78f96f66fd0c8229ebae75adffc759178537a596739"
+   },
+   "s0004/atrial_appendage_left.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0004/atrial_appendage_left.nii.gz"
+   },
+   "s0004/crop_cardiac_window.json": {
+    "text": "{\n  \"case_id\": \"s0004\",\n  \"alpha\": 0.15,\n  \"z_cut\": 32.25,\n  \"z_cut_i\": 33,\n  \"heart_z\": [\n    36,\n    60\n  ],\n  \"heart_si_vox\": 25,\n  \"aorta_z\": [\n    9,\n    76\n  ],\n  \"aorta_below_frac\": 1.08,\n  \"skip_crop\": false,\n  \"applied_crop\": true,\n  \"short_z_slab\": false,\n  \"z_over_xy_input\": 3.3333333333333335,\n  \"z_over_xy_after\": 2.588235294117647,\n  \"ivc_wiped\": false,\n  \"aorta_wiped\": false,\n  \"aorta_keep\": 0.6671875,\n  \"ivc_keep\": 0.03587443946188341,\n  \"occ_heart_before\": 0.00299072265625,\n  \"occ_heart_after\": 0.01009368896484375,\n  \"occ_aorta_before\": 0.0007233796296296296,\n  \"occ_aorta_after\": 0.001628875732421875,\n  \"occ_fg_before\": 0.00410743995949074,\n  \"occ_fg_after\": 0.01222991943359375,\n  \"cube_before\": 96,\n  \"cube_after\": 64,\n  \"bbox_before\": [\n    17,\n    14,\n    76\n  ],\n  \"bbox_after\": [\n    17,\n    14,\n    44\n  ],\n  \"shape\": [\n    24,\n    22,\n    80\n  ],\n  \"ivc_missing_after\": false\n}\n"
+   },
+   "s0004/crop_params.json": {
+    "link_to": "<tmp>/input/crop/s0004/crop_params.json"
+   },
+   "s0004/ct_crop.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0004/ct_crop.nii.gz"
+   },
+   "s0004/heart.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0004/heart.nii.gz"
+   },
+   "s0004/inferior_vena_cava.nii.gz": {
+    "sha256": "63027112ff84f498331bbae238b10effd2b77d7d6bac374f5844b15ddcf8bee3"
+   },
+   "s0004/pulmonary_vein.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0004/pulmonary_vein.nii.gz"
+   },
+   "s0004/superior_vena_cava.nii.gz": {
+    "link_to": "<tmp>/input/crop/s0004/superior_vena_cava.nii.gz"
+   }
+  },
+  "manifest": "{\n  \"alpha\": 0.15,\n  \"input_root\": \"<tmp>/input/crop\",\n  \"output_root\": \"<tmp>/window\",\n  \"n_input\": 4,\n  \"n_ok\": 4,\n  \"n_error\": 0,\n  \"n_applied_crop\": 2,\n  \"n_skip_crop\": 1,\n  \"n_aorta_wiped\": 1,\n  \"n_ivc_wiped\": 0,\n  \"n_short_z_slab\": 0,\n  \"errors\": [],\n  \"all\": {\n    \"n\": 4,\n    \"heart_occ_after\": {\n      \"n\": 4,\n      \"mean\": 0.008227124713194225,\n      \"p10\": 0.0050508019424757335,\n      \"p50\": 0.009864322862030431,\n      \"p90\": 0.01009368896484375\n    },\n    \"heart_occ_before\": {\n      \"n\": 4,\n      \"mean\": 0.00467564155889735,\n      \"p10\": 0.00299072265625,\n      \"p50\": 0.003038443410061142,\n      \"p90\": 0.007670318980613667\n    },\n    \"aorta_occ_after\": {\n      \"n\": 4,\n      \"mean\": 0.0012296634641693258,\n      \"p10\": 0.0005540442264342362,\n      \"p50\": 0.0015718343159150795,\n      \"p90\": 0.0016315460205078125\n    },\n    \"fg_occ_after\": {\n      \"n\": 4,\n      \"mean\": 0.009911164280956772,\n      \"p10\": 0.006008040680000555,\n      \"p50\": 0.0118882869812484,\n      \"p90\": 0.012232589721679687\n    },\n    \"cube_after\": {\n      \"n\": 4,\n      \"mean\": 72.0,\n      \"p10\": 64.0,\n      \"p50\": 64.5,\n      \"p90\": 86.0\n    },\n    \"z_over_xy_after\": {\n      \"n\": 4,\n      \"mean\": 2.893382352941176,\n      \"p10\": 2.588235294117647,\n      \"p50\": 2.6176470588235294,\n      \"p90\": 3.419117647058824\n    },\n    \"aorta_keep\": {\n      \"n\": 4,\n      \"mean\": 0.8198726976037196,\n      \"p10\": 0.6287685532904149,\n      \"p50\": 0.83359375,\n      \"p90\": 1.0\n    },\n    \"ivc_keep\": {\n      \"n\": 3,\n      \"mean\": 0.35724962630792234,\n      \"p10\": 0.03587443946188341,\n      \"p50\": 0.03587443946188341,\n      \"p90\": 0.8071748878923768\n    },\n    \"aorta_below_frac\": {\n      \"n\": 4,\n      \"mean\": 0.97,\n      \"p10\": 0.43600000000000005,\n      \"p50\": 1.2000000000000002,\n      \"p90\": 1.32\n    }\n  },\n  \"cropped\": {\n    \"n\": 2,\n    \"heart_occ_after\": {\n      \"n\": 2,\n      \"mean\": 0.01009368896484375,\n      \"p10\": 0.01009368896484375,\n      \"p50\": 0.01009368896484375,\n      \"p90\": 0.01009368896484375\n    },\n    \"heart_occ_before\": {\n      \"n\": 2,\n      \"mean\": 0.00299072265625,\n      \"p10\": 0.00299072265625,\n      \"p50\": 0.00299072265625,\n      \"p90\": 0.00299072265625\n    },\n    \"aorta_occ_after\": {\n      \"n\": 2,\n      \"mean\": 0.0016307830810546875,\n      \"p10\": 0.0016292572021484376,\n      \"p50\": 0.0016307830810546875,\n      \"p90\": 0.0016323089599609374\n    },\n    \"fg_occ_after\": {\n      \"n\": 2,\n      \"mean\": 0.012231826782226562,\n      \"p10\": 0.012230300903320312,\n      \"p50\": 0.012231826782226562,\n      \"p90\": 0.012233352661132813\n    },\n    \"cube_after\": {\n      \"n\": 2,\n      \"mean\": 64.0,\n      \"p10\": 64.0,\n      \"p50\": 64.0,\n      \"p90\": 64.0\n    },\n    \"z_over_xy_after\": {\n      \"n\": 2,\n      \"mean\": 2.588235294117647,\n      \"p10\": 2.588235294117647,\n      \"p50\": 2.588235294117647,\n      \"p90\": 2.588235294117647\n    },\n    \"aorta_keep\": {\n      \"n\": 2,\n      \"mean\": 0.6397453952074392,\n      \"p10\": 0.6177917113733906,\n      \"p50\": 0.6397453952074392,\n      \"p90\": 0.6616990790414878\n    },\n    \"ivc_keep\": {\n      \"n\": 2,\n      \"mean\": 0.03587443946188341,\n      \"p10\": 0.03587443946188341,\n      \"p50\": 0.03587443946188341,\n      \"p90\": 0.03587443946188341\n    },\n    \"aorta_below_frac\": {\n      \"n\": 2,\n      \"mean\": 1.2000000000000002,\n      \"p10\": 1.104,\n      \"p50\": 1.2000000000000002,\n      \"p90\": 1.296\n    }\n  },\n  \"skip\": {\n    \"n\": 1,\n    \"heart_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.009634956759217115,\n      \"p10\": 0.009634956759217115,\n      \"p50\": 0.009634956759217115,\n      \"p90\": 0.009634956759217115\n    },\n    \"heart_occ_before\": {\n      \"n\": 1,\n      \"mean\": 0.009634956759217115,\n      \"p10\": 0.009634956759217115,\n      \"p50\": 0.009634956759217115,\n      \"p90\": 0.009634956759217115\n    },\n    \"aorta_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.001514792899408284,\n      \"p10\": 0.001514792899408284,\n      \"p50\": 0.001514792899408284,\n      \"p90\": 0.001514792899408284\n    },\n    \"fg_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.01154665452890305,\n      \"p10\": 0.01154665452890305,\n      \"p50\": 0.01154665452890305,\n      \"p90\": 0.01154665452890305\n    },\n    \"cube_after\": {\n      \"n\": 1,\n      \"mean\": 65.0,\n      \"p10\": 65.0,\n      \"p50\": 65.0,\n      \"p90\": 65.0\n    },\n    \"z_over_xy_after\": {\n      \"n\": 1,\n      \"mean\": 2.6470588235294117,\n      \"p10\": 2.6470588235294117,\n      \"p50\": 2.6470588235294117,\n      \"p90\": 2.6470588235294117\n    },\n    \"aorta_keep\": {\n      \"n\": 1,\n      \"mean\": 1.0,\n      \"p10\": 1.0,\n      \"p50\": 1.0,\n      \"p90\": 1.0\n    },\n    \"ivc_keep\": null,\n    \"aorta_below_frac\": {\n      \"n\": 1,\n      \"mean\": 0.16,\n      \"p10\": 0.16,\n      \"p50\": 0.16,\n      \"p90\": 0.16\n    }\n  },\n  \"aorta_wiped\": {\n    \"n\": 1,\n    \"heart_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.0030861641638722844,\n      \"p10\": 0.0030861641638722844,\n      \"p50\": 0.0030861641638722844,\n      \"p90\": 0.0030861641638722844\n    },\n    \"heart_occ_before\": {\n      \"n\": 1,\n      \"mean\": 0.0030861641638722844,\n      \"p10\": 0.0030861641638722844,\n      \"p50\": 0.0030861641638722844,\n      \"p90\": 0.0030861641638722844\n    },\n    \"aorta_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.00014229479515964427,\n      \"p10\": 0.00014229479515964427,\n      \"p50\": 0.00014229479515964427,\n      \"p90\": 0.00014229479515964427\n    },\n    \"fg_occ_after\": {\n      \"n\": 1,\n      \"mean\": 0.0036343490304709142,\n      \"p10\": 0.0036343490304709142,\n      \"p50\": 0.0036343490304709142,\n      \"p90\": 0.0036343490304709142\n    },\n    \"cube_after\": {\n      \"n\": 1,\n      \"mean\": 95.0,\n      \"p10\": 95.0,\n      \"p50\": 95.0,\n      \"p90\": 95.0\n    },\n    \"z_over_xy_after\": {\n      \"n\": 1,\n      \"mean\": 3.75,\n      \"p10\": 3.75,\n      \"p50\": 3.75,\n      \"p90\": 3.75\n    },\n    \"aorta_keep\": {\n      \"n\": 1,\n      \"mean\": 1.0,\n      \"p10\": 1.0,\n      \"p50\": 1.0,\n      \"p90\": 1.0\n    },\n    \"ivc_keep\": {\n      \"n\": 1,\n      \"mean\": 1.0,\n      \"p10\": 1.0,\n      \"p50\": 1.0,\n      \"p90\": 1.0\n    },\n    \"aorta_below_frac\": {\n      \"n\": 1,\n      \"mean\": 1.32,\n      \"p10\": 1.32,\n      \"p50\": 1.32,\n      \"p90\": 1.32\n    }\n  }\n}\n",
+  "rows": [
+   {
+    "alpha": 0.15,
+    "aorta_below_frac": 1.32,
+    "aorta_keep": 0.6123032904148784,
+    "aorta_wiped": false,
+    "aorta_z": [
+     3,
+     76
+    ],
+    "applied_crop": true,
+    "bbox_after": [
+     17,
+     14,
+     44
+    ],
+    "bbox_before": [
+     17,
+     14,
+     76
+    ],
+    "case_id": "s0001",
+    "cube_after": 64,
+    "cube_before": 96,
+    "heart_si_vox": 25,
+    "heart_z": [
+     36,
+     60
+    ],
+    "ivc_keep": 0.03587443946188341,
+    "ivc_missing_after": false,
+    "ivc_wiped": false,
+    "occ_aorta_after": 0.0016326904296875,
+    "occ_aorta_before": 0.0007900661892361111,
+    "occ_fg_after": 0.012233734130859375,
+    "occ_fg_before": 0.004174126519097222,
+    "occ_heart_after": 0.01009368896484375,
+    "occ_heart_before": 0.00299072265625,
+    "shape": [
+     24,
+     22,
+     80
+    ],
+    "short_z_slab": false,
+    "skip_crop": false,
+    "z_cut": 32.25,
+    "z_cut_i": 33,
+    "z_over_xy_after": 2.588235294117647,
+    "z_over_xy_input": 3.3333333333333335
+   },
+   {
+    "alpha": 0.15,
+    "aorta_below_frac": 0.16,
+    "aorta_keep": 1.0,
+    "aorta_wiped": false,
+    "aorta_z": [
+     32,
+     76
+    ],
+    "applied_crop": false,
+    "bbox_after": [
+     17,
+     14,
+     45
+    ],
+    "bbox_before": [
+     17,
+     14,
+     45
+    ],
+    "case_id": "s0002",
+    "cube_after": 65,
+    "cube_before": 65,
+    "heart_si_vox": 25,
+    "heart_z": [
+     36,
+     60
+    ],
+    "ivc_keep": null,
+    "ivc_missing_after": true,
+    "ivc_wiped": false,
+    "occ_aorta_after": 0.001514792899408284,
+    "occ_aorta_before": 0.001514792899408284,
+    "occ_fg_after": 0.01154665452890305,
+    "occ_fg_before": 0.01154665452890305,
+    "occ_heart_after": 0.009634956759217115,
+    "occ_heart_before": 0.009634956759217115,
+    "shape": [
+     24,
+     22,
+     80
+    ],
+    "short_z_slab": false,
+    "skip_crop": true,
+    "z_cut": 32.25,
+    "z_cut_i": 33,
+    "z_over_xy_after": 2.6470588235294117,
+    "z_over_xy_input": 3.3333333333333335
+   },
+   {
+    "alpha": 0.15,
+    "aorta_below_frac": 1.32,
+    "aorta_keep": 1.0,
+    "aorta_wiped": true,
+    "aorta_z": [
+     3,
+     16
+    ],
+    "applied_crop": false,
+    "bbox_after": [
+     20,
+     17,
+     75
+    ],
+    "bbox_before": [
+     20,
+     17,
+     75
+    ],
+    "case_id": "s0003",
+    "cube_after": 95,
+    "cube_before": 95,
+    "heart_si_vox": 25,
+    "heart_z": [
+     36,
+     60
+    ],
+    "ivc_keep": 1.0,
+    "ivc_missing_after": false,
+    "ivc_wiped": false,
+    "occ_aorta_after": 0.00014229479515964427,
+    "occ_aorta_before": 0.00014229479515964427,
+    "occ_fg_after": 0.0036343490304709142,
+    "occ_fg_before": 0.0036343490304709142,
+    "occ_heart_after": 0.0030861641638722844,
+    "occ_heart_before": 0.0030861641638722844,
+    "shape": [
+     24,
+     22,
+     80
+    ],
+    "short_z_slab": false,
+    "skip_crop": false,
+    "z_cut": 32.25,
+    "z_cut_i": 33,
+    "z_over_xy_after": 3.75,
+    "z_over_xy_input": 3.3333333333333335
+   },
+   {
+    "alpha": 0.15,
+    "aorta_below_frac": 1.08,
+    "aorta_keep": 0.6671875,
+    "aorta_wiped": false,
+    "aorta_z": [
+     9,
+     76
+    ],
+    "applied_crop": true,
+    "bbox_after": [
+     17,
+     14,
+     44
+    ],
+    "bbox_before": [
+     17,
+     14,
+     76
+    ],
+    "case_id": "s0004",
+    "cube_after": 64,
+    "cube_before": 96,
+    "heart_si_vox": 25,
+    "heart_z": [
+     36,
+     60
+    ],
+    "ivc_keep": 0.03587443946188341,
+    "ivc_missing_after": false,
+    "ivc_wiped": false,
+    "occ_aorta_after": 0.001628875732421875,
+    "occ_aorta_before": 0.0007233796296296296,
+    "occ_fg_after": 0.01222991943359375,
+    "occ_fg_before": 0.00410743995949074,
+    "occ_heart_after": 0.01009368896484375,
+    "occ_heart_before": 0.00299072265625,
+    "shape": [
+     24,
+     22,
+     80
+    ],
+    "short_z_slab": false,
+    "skip_crop": false,
+    "z_cut": 32.25,
+    "z_cut_i": 33,
+    "z_over_xy_after": 2.588235294117647,
+    "z_over_xy_input": 3.3333333333333335
+   }
+  ]
+ }
+}

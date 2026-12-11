@@ -1,0 +1,3 @@
+# Missing as background: a slot that a case does not observe is an empty structure and can be a target.
+loss:
+  missing_as_background: true

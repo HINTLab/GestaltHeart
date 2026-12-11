@@ -1,0 +1,17 @@
+# Versions of the reported runs (Python 3.12).
+torch==2.10.0
+lightning==2.6.0
+jsonargparse[signatures]==4.44.0   # the command line of tokenizer training
+numpy==2.4.2
+scipy==1.17.1
+scikit-image==0.26.0
+nibabel==5.3.3
+einops==0.8.2
+pandas==3.0.0
+PyYAML==6.0.3
+matplotlib==3.10.8      # the figures of the TotalSeg cardiac window step
+trimesh==4.11.1
+safetensors==0.7.0      # the released weights
+huggingface_hub==1.12.0 # hf download: fetching the released weights
+# optional
+# flash-attn==2.8.3     faster attention on recent GPUs; the code falls back to PyTorch attention without it

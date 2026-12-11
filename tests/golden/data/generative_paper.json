@@ -1,0 +1,88 @@
+{
+ "device": "cpu",
+ "diffusion": {
+  "model_config": {
+   "channels": 96,
+   "condition_sigma_scale": 0.0,
+   "decoder_depth": 4,
+   "dim_head": 64,
+   "dropout": 0.0,
+   "global_depth": 4,
+   "heads": 8,
+   "isolate_inactive": true,
+   "mlp_ratio": 4,
+   "model_contract": "phase4_E_stage2_single_target_hierarchical_edm_v1",
+   "model_dim": 512,
+   "num_parts": 31,
+   "residual_prior_enabled": false,
+   "schema_version": 1,
+   "sigma_data": 0.06965829286220844,
+   "sigma_max": Infinity,
+   "sigma_min": 0.0,
+   "summary_tokens": 4,
+   "target_residual_scale": 1.0,
+   "tokens_per_part": 96,
+   "within_depth": 2
+  },
+  "output": {
+   "dtype": "float32",
+   "nonzero": 571392,
+   "sha256": "e303a1c006c67be5e3d025d2b346291d805b955b4af587547d1a6be2ad78bc2a",
+   "shape": [
+    2,
+    31,
+    96,
+    96
+   ]
+  },
+  "sampled": {
+   "dtype": "float32",
+   "nonzero": 405504,
+   "sha256": "e985d882b4c408daa15971599a99b3c115745a620d3728676c4238c9e351a026",
+   "shape": [
+    2,
+    31,
+    96,
+    96
+   ]
+  }
+ },
+ "reference": "1fa24d1d41f5e91f3c037b2a4134fcb49ba755f2",
+ "regression": {
+  "model_config": {
+   "channels": 96,
+   "condition_sigma_scale": 0.0,
+   "decoder_depth": 4,
+   "dim_head": 64,
+   "dropout": 0.0,
+   "global_depth": 4,
+   "heads": 8,
+   "isolate_inactive": true,
+   "mlp_ratio": 4,
+   "model_contract": "phase4_E_stage2_single_target_hierarchical_edm_v1",
+   "model_dim": 512,
+   "num_parts": 31,
+   "residual_prior_enabled": false,
+   "schema_version": 1,
+   "sigma_data": 0.06965829286220844,
+   "sigma_max": Infinity,
+   "sigma_min": 0.0,
+   "summary_tokens": 4,
+   "target_residual_scale": 1.0,
+   "tokens_per_part": 96,
+   "within_depth": 2
+  },
+  "output": {
+   "dtype": "float32",
+   "nonzero": 405504,
+   "sha256": "30d19514e60a695093f0318d233593e519754814cec1c7cf723170a26792711e",
+   "shape": [
+    2,
+    31,
+    96,
+    96
+   ]
+  }
+ },
+ "torch": "2.10.0+cu128"
+}

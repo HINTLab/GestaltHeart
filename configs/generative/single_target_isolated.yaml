@@ -1,0 +1,3 @@
+# GH (single-target) with isolation of the inactive slots.
+examples:
+  mixture: {single: 0.8, coarse_to_fine: 0.2}

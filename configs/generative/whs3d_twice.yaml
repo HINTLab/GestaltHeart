@@ -1,0 +1,3 @@
+# The WHS3D cases twice per epoch as well.
+data:
+  repeat: {zenodo_hd: 4, whs3d: 2}

@@ -1,0 +1,43 @@
+# One of a pair of 300-epoch runs of the tokenizer recipe that differ only in the encoder (Supp. of the paper):
+# 11 per-structure blocks (ablation_per_structure.yaml, the encoder of the paper), against 5 per-structure blocks
+# followed by 6 blocks that attend across the annotated structures of a case (ablation_cross_structure.yaml).
+#   python -m gestaltheart.tokenizer.train fit --config configs/tokenizer/tokenizer.yaml \
+#       --config configs/tokenizer/ablation_per_structure.yaml
+# Only the differences from tokenizer.yaml are listed.
+trainer:
+  max_epochs: 300
+  default_root_dir: outputs/tokenizer_per_structure
+  logger:
+  - class_path: lightning.pytorch.loggers.CSVLogger
+    init_args: {save_dir: outputs/tokenizer_per_structure, name: logs}
+  callbacks:
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_exc_iou-epoch={epoch:04d}-exc_iou={val/exclusive_iou:.4f}'
+      monitor: val/exclusive_iou
+      mode: max
+      save_top_k: 1
+      save_last: true
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_per_structure/checkpoints
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_small_iou-epoch={epoch:04d}-small_iou={val/iou_small_mean:.4f}'
+      monitor: val/iou_small_mean
+      mode: max
+      save_top_k: 1
+      save_last: false
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_per_structure/checkpoints
+  - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+    init_args:
+      filename: 'best_hd50_iou-epoch={epoch:04d}-hd50_iou={val/iou_hd50_mean_epoch:.4f}'
+      monitor: val/iou_hd50_mean_epoch
+      mode: max
+      save_top_k: 1
+      save_last: false
+      auto_insert_metric_name: false
+      dirpath: outputs/tokenizer_per_structure/checkpoints
+model:
+  warmup_epochs: 20
+  max_epochs: 300

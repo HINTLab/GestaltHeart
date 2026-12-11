@@ -1,0 +1,12 @@
+# VecHeart (complete cases): regression on the ImageCAS training cases that have all ten imaging structures, one
+# target or two per row, without repetition and without checkpoint selection (the evaluations use last.pt).
+examples:
+  mixture: {single: 0.5, random_k: 0.5}
+  random_k_max: 2
+loss:
+  objective: regression
+data:
+  repeat: null
+  visibility: configs/generative/cooccurrence/visibility_full10.json
+selection:
+  every_n_epochs: 0

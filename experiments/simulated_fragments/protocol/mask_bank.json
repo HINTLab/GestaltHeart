@@ -1,0 +1,434 @@
+{
+  "status": "proposed controlled_mm_v1",
+  "class_ids": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13,
+    15
+  ],
+  "class_names": {
+    "3": "RA",
+    "4": "RV",
+    "5": "PA",
+    "6": "PV",
+    "7": "LA",
+    "8": "LAA",
+    "9": "LV",
+    "10": "Myo",
+    "13": "Coronary",
+    "15": "Aorta"
+  },
+  "excluded_derived_class_ids": [
+    14
+  ],
+  "evaluation_families": [
+    "SD",
+    "C3",
+    "C6",
+    "C1_myo",
+    "C2_laa_myo"
+  ],
+  "primary_families": [
+    "SD",
+    "C3",
+    "C6"
+  ],
+  "stress_families": [
+    "C1_myo",
+    "C2_laa_myo"
+  ],
+  "panels": [
+    {
+      "id": "SD_03",
+      "family": "SD",
+      "condition_ids": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        3
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "3": "some"
+      }
+    },
+    {
+      "id": "SD_04",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        4
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "4": "some"
+      }
+    },
+    {
+      "id": "SD_05",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        5
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "5": "some"
+      }
+    },
+    {
+      "id": "SD_06",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        6
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "6": "some"
+      }
+    },
+    {
+      "id": "SD_07",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        7
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "7": "some"
+      }
+    },
+    {
+      "id": "SD_08",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        8
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "8": "some"
+      }
+    },
+    {
+      "id": "SD_09",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13,
+        15
+      ],
+      "target_ids": [
+        9
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "9": "some"
+      }
+    },
+    {
+      "id": "SD_10",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15
+      ],
+      "target_ids": [
+        10
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "10": "some"
+      }
+    },
+    {
+      "id": "SD_13",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        15
+      ],
+      "target_ids": [
+        13
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "13": "some"
+      }
+    },
+    {
+      "id": "SD_15",
+      "family": "SD",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ],
+      "target_ids": [
+        15
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "15": "some"
+      }
+    },
+    {
+      "id": "C3",
+      "family": "C3",
+      "condition_ids": [
+        6,
+        8,
+        15
+      ],
+      "target_ids": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        13
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "3": "some",
+        "4": "some",
+        "5": "none",
+        "7": "some",
+        "9": "some",
+        "10": "some",
+        "13": "some"
+      }
+    },
+    {
+      "id": "C6",
+      "family": "C6",
+      "condition_ids": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "target_ids": [
+        6,
+        8,
+        13,
+        15
+      ],
+      "role": "primary",
+      "support_stratum_per_target": {
+        "6": "some",
+        "8": "none",
+        "13": "some",
+        "15": "some"
+      }
+    },
+    {
+      "id": "C1_myo",
+      "family": "C1_myo",
+      "condition_ids": [
+        10
+      ],
+      "target_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15
+      ],
+      "role": "stress",
+      "support_stratum_per_target": {
+        "3": "all",
+        "4": "all",
+        "5": "all",
+        "6": "all",
+        "7": "all",
+        "8": "none",
+        "9": "all",
+        "13": "all",
+        "15": "all"
+      }
+    },
+    {
+      "id": "C2_laa_myo",
+      "family": "C2_laa_myo",
+      "condition_ids": [
+        8,
+        10
+      ],
+      "target_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13,
+        15
+      ],
+      "role": "stress",
+      "support_stratum_per_target": {
+        "3": "some",
+        "4": "some",
+        "5": "some",
+        "6": "all",
+        "7": "some",
+        "9": "some",
+        "13": "some",
+        "15": "all"
+      }
+    }
+  ],
+  "main_panels_per_target": {
+    "3": [
+      "SD_03",
+      "C3"
+    ],
+    "4": [
+      "SD_04",
+      "C3"
+    ],
+    "5": [
+      "SD_05",
+      "C3"
+    ],
+    "6": [
+      "SD_06",
+      "C6"
+    ],
+    "7": [
+      "SD_07",
+      "C3"
+    ],
+    "8": [
+      "SD_08",
+      "C6"
+    ],
+    "9": [
+      "SD_09",
+      "C3"
+    ],
+    "10": [
+      "SD_10",
+      "C3"
+    ],
+    "13": [
+      "SD_13",
+      "C3",
+      "C6"
+    ],
+    "15": [
+      "SD_15",
+      "C6"
+    ]
+  },
+  "target_requests_per_case": {
+    "primary": 21,
+    "stress": 17,
+    "all": 38
+  },
+  "distinct_condition_requests_per_case": {
+    "primary": 12,
+    "all": 14
+  },
+  "known_conditions_scored": false,
+  "target_recursion_allowed": false
+}

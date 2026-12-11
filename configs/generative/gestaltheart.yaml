@@ -1,0 +1,44 @@
+# GestaltHeart: the generative model of the paper.  Every variant lists only what differs from this file and is
+# given after it:
+#   python -m gestaltheart.generative.train --config configs/generative/gestaltheart.yaml \
+#       [--config configs/generative/<variant>.yaml] --latents <latents> --output_dir <run> [--seed 43]
+# scripts/04_generative.sh runs the models of the paper.  The paper reports three seeds (42, 43, 44).
+seed: 42
+model:   # the number of slots and the shape of a latent come from the latents, sigma_data from their manifest
+  dim: 512
+  heads: 8
+  dim_head: 64
+  mlp_ratio: 4
+  within_depth: 2
+  summary_tokens: 4
+  global_depth: 4
+  decoder_depth: 4
+  isolate_inactive: true
+examples:   # single-target, joint and random-split rows, and coarse-to-fine rows (examples.py)
+  mixture: {varlen_joint: 0.8, coarse_to_fine: 0.2}
+  p_keep: 0.75
+  pi_single: 0.25
+  pi_joint: 0.5
+loss:
+  objective: diffusion
+  log_sigma_mean: -1.2   # log sigma ~ N(-1.2, 1.2^2), a share of 0.2 of the rows from N(0.5, 1) instead
+  log_sigma_std: 1.2
+  high_sigma_share: 0.2
+  high_log_sigma_mean: 0.5
+  high_log_sigma_std: 1.0
+data:
+  min_observed: 2
+  repeat: {zenodo_hd: 4}   # every HD50 training case four times per epoch
+selection:   # checkpoint selection, every 25 epochs: best_gen.pt, the checkpoint of the evaluations
+  every_n_epochs: 25
+  num_steps: 16
+  max_cases: 32
+  cases_per_dataset: 8
+  seed: 1234
+trainer:
+  max_epochs: 4800
+  batch_size: 16
+  lr: 1.0e-4
+  weight_decay: 0.0
+  grad_clip: 1.0
+  ema_decay: 0.999

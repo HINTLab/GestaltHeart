@@ -2,7 +2,8 @@
 
 Code of *GestaltHeart: Mending a Broken Heart from Fragments That Never Align*.
 
-[Models](https://huggingface.co/HINTLab/GestaltHeart) · [Dataset](https://huggingface.co/datasets/HINTLab/GestaltHeart) ·
+[Paper](https://arxiv.org/abs/2612.18406) · [Models](https://huggingface.co/HINTLab/GestaltHeart) ·
+[Dataset](https://huggingface.co/datasets/HINTLab/GestaltHeart) ·
 [Video](https://huggingface.co/HINTLab/GestaltHeart/resolve/main/GestaltHeart_video.mp4)
 
 <p align="center"><img src="assets/teaser.png" width="560" alt="Cases of four datasets, each annotating some structures, completed to whole hearts of 29 structures, and whole hearts generated without input"></p>
@@ -61,7 +62,7 @@ training seeds: `weights/generative` is seed 42, `weights/variants/seed43` and `
   author  = {Cheng, Junjie and Tian, Linyang and Jiang, Naicheng and Li, Guangyuan and Ngo, Lam and
              Chen, Yihong and Chen, Mi and Guo, Weidong and Pan, Jiazhen and Zhou, Zongwei and
              Bai, Wenjia and Rueckert, Daniel and Fua, Pascal and Yang, Jiancheng},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.18406},
   year    = {2026}
 }
 ```

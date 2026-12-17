@@ -170,7 +170,8 @@ def _run_totalseg_window(args: argparse.Namespace) -> int:
     )
     _append_rows(args.checks / "totalseg_window.jsonl", rows)
     summary = totalseg.window_summary(rows, totalseg.ALPHA, args.input, args.output)
-    io.write_json(args.output / totalseg.WINDOW_SUMMARY, summary)
+    if not args.cases:
+        io.write_json(args.output / totalseg.WINDOW_SUMMARY, summary)
     counts = {key: summary[key] for key in ("n_input", "n_error", "n_applied_crop", "n_skip_crop", "n_aorta_wiped")}
     print(f"totalseg-window: {json.dumps(counts)}", flush=True)
     return 0 if summary["n_error"] == 0 else 2
@@ -215,7 +216,13 @@ def _run_masks(args: argparse.Namespace) -> int:
         name = _whs3d_case_id
         work = partial(_whs3d_masks, output_root=args.output)
     items = _select(items, args.cases, name)
-    done = partial(_masks_exist, root=args.output / key, name=name)
+    if args.dataset == "totalseg" and args.silver_output is not None:
+        done = partial(
+            _totalseg_masks_exist, root=args.output / key, silver_input=args.silver_input,
+            silver_output=args.silver_output, name=name
+        )
+    else:
+        done = partial(_masks_exist, root=args.output / key, name=name)
     run = partial(_guarded, work=work, name=name, done=done, extra={"source": key})
     return _run_and_record(run, items, args.workers, args.checks / f"masks_{key}.jsonl")
 
@@ -346,6 +353,32 @@ def _whs3d_masks(item: tuple[str, Path], output_root: Path) -> dict:
 
 def _masks_exist(item: Any, root: Path, name: Callable[[Any], str]) -> bool:
     return (root / name(item) / masks.METADATA_FILE).is_file()
+
+
+def _totalseg_masks_exist(
+    item: Any, root: Path, silver_input: Path, silver_output: Path, name: Callable[[Any], str]
+) -> bool:
+    case = name(item)
+    if not _masks_exist(item, root, name):
+        return False
+    source = Path(silver_input) / case / "segmentations"
+    if not source.is_dir() or any(not (source / filename).is_file() for filename in totalseg.SILVER_FILES.values()):
+        return True
+    provenance = Path(silver_output) / case / "provenance.json"
+    if not provenance.is_file():
+        return False
+    try:
+        written = json.loads(provenance.read_text(encoding="utf-8"))["stats"]["written"]
+    except (OSError, KeyError, TypeError, ValueError):
+        return False
+    valid_slots = set(totalseg.SILVER_FILES)
+    if (
+        not isinstance(written, list)
+        or any(type(slot) is not int or slot not in valid_slots for slot in written)
+        or len(written) != len(set(written))
+    ):
+        return False
+    return all((provenance.parent / masks.mask_file(slot)).is_file() for slot in written)
 
 
 def _parents_case_id(item: tuple[str, Path]) -> str:

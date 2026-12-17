@@ -84,6 +84,8 @@ def crop_scan(scan_dir: Path, output_root: Path, margin: int = MARGIN) -> dict:
     scan_dir = Path(scan_dir)
     case = scan_dir.name
     ct_path, seg_dir = scan_dir / "ct.nii.gz", scan_dir / "segmentations"
+    ct = nib.load(str(ct_path))
+    shape = tuple(int(n) for n in ct.shape[:3])
     labels: dict[str, np.ndarray] = {}
     loaded: list[str] = []
     missing: list[str] = []
@@ -92,13 +94,13 @@ def crop_scan(scan_dir: Path, output_root: Path, margin: int = MARGIN) -> dict:
         if not path.is_file():
             missing.append(name)
             continue
-        labels[name] = np.asanyarray(nib.load(str(path)).dataobj) > 0  # written even when empty
+        image = nib.load(str(path))
+        _require_same_grid(path, image, ct)
+        labels[name] = np.asanyarray(image.dataobj) > 0  # written even when empty
         (loaded if labels[name].any() else missing).append(name)
     if SCAN_LABELS["heart"] in missing:
         raise ValueError("the heart label is empty or missing")
 
-    ct = nib.load(str(ct_path))
-    shape = tuple(int(n) for n in ct.shape[:3])
     union = np.zeros(shape, dtype=bool)
     for mask in labels.values():
         union |= mask
@@ -134,6 +136,14 @@ def crop_scan(scan_dir: Path, output_root: Path, margin: int = MARGIN) -> dict:
 def _write_cut(path: Path, array: np.ndarray, ct: nib.Nifti1Image) -> None:
     """An array cut out of the scan, with the affine and header of the whole CT."""
     nib.save(nib.Nifti1Image(array, ct.affine, ct.header), str(path))
+
+
+def _require_same_grid(path: Path, image: nib.Nifti1Image, reference: nib.Nifti1Image) -> None:
+    """Reject a label that is not on the reference CT grid; never repair it implicitly."""
+    if tuple(image.shape[:3]) != tuple(reference.shape[:3]):
+        raise ValueError(f"shape mismatch {path}: {image.shape[:3]} != CT {reference.shape[:3]}")
+    if not np.allclose(image.affine, reference.affine, rtol=0.0, atol=1e-5):
+        raise ValueError(f"affine mismatch {path} against CT")
 
 
 # ---- the cardiac window
@@ -409,11 +419,16 @@ def _read_image(path: Path) -> nib.Nifti1Image | None:
 
 
 def _link(source: Path, link: Path) -> None:
-    """A relative symbolic link, replacing whatever is at ``link``."""
+    """Create a relative link; an existing identical link is safe, anything else is refused."""
     link.parent.mkdir(parents=True, exist_ok=True)
-    if link.exists() or link.is_symlink():
-        link.unlink()
-    link.symlink_to(os.path.relpath(source, start=link.parent))
+    relative = os.path.relpath(source, start=link.parent)
+    if link.is_symlink():
+        if os.readlink(link) == relative:
+            return
+        raise FileExistsError(f"refusing to replace existing symlink {link}")
+    if link.exists():
+        raise FileExistsError(f"refusing to replace existing file {link}")
+    link.symlink_to(relative)
 
 
 def _write_like(path: Path, mask: np.ndarray, like: nib.Nifti1Image) -> None:
@@ -447,6 +462,8 @@ def process(
     case_dir = Path(case_dir)
     case = case_id(case_dir)
     case_masks, files, image = _read_labels(case_dir)
+    ct = nib.load(str(case_dir / "ct_crop.nii.gz"))
+    _require_same_grid(case_dir / "ct_crop.nii.gz", ct, image)
     v = [float(x) for x in image.header.get_zooms()[:3]]
     resampled, transform, report, geometry = masks.resample_case(case_masks, v, exclusive=False)
     resampled, repair = thin.repair_totalseg(resampled, case_masks, v, transform)
@@ -490,7 +507,8 @@ def process(
     silver = None
     if silver_output is not None:
         silver = silver_chambers(
-            case, transform, orientation, params, tuple(image.shape[:3]), resampled, silver_input, silver_output
+            case, transform, orientation, params, tuple(image.shape[:3]), image.affine, resampled,
+            silver_input, silver_output
         )
     return {"case": case, "checks": report, "voxel_mm": geometry["voxel_mm"], "silver": silver, **info}
 
@@ -508,8 +526,8 @@ def _read_labels(case_dir: Path) -> tuple[dict[int, np.ndarray], dict[str, str],
         mask = np.asanyarray(image.dataobj) > 0
         if first is None:
             first = image
-        elif mask.shape != first.shape:
-            raise ValueError(f"shape mismatch {path.name}")
+        else:
+            _require_same_grid(path, image, first)
         if mask.any():
             found[int(slot)] = mask
             files[str(slot)] = str(path)
@@ -524,6 +542,7 @@ def silver_chambers(
     orientation: str,
     params: Mapping[str, Any],
     crop_shape: tuple[int, ...],
+    original_affine: np.ndarray,
     resampled: Mapping[int, np.ndarray],
     silver_input: Path,
     silver_output: Path,
@@ -533,7 +552,9 @@ def silver_chambers(
     Written as ``<silver_output>/<case>/class_NN.nii.gz`` with ``provenance.json``; returns a status and, when the
     case has both, how the chambers agree with the heart label of v2 (``resampled``, before the orientation).
     """
-    labels, failure = _silver_labels(Path(silver_input) / case / "segmentations", params, crop_shape)
+    labels, failure = _silver_labels(
+        Path(silver_input) / case / "segmentations", params, crop_shape, original_affine
+    )
     if failure is not None:
         return failure
     on_grid = resample.resample_masks(labels, transform, exclusive=False)
@@ -563,7 +584,7 @@ def silver_chambers(
 
 
 def _silver_labels(
-    segmentations: Path, params: Mapping[str, Any], crop_shape: tuple[int, ...]
+    segmentations: Path, params: Mapping[str, Any], crop_shape: tuple[int, ...], original_affine: np.ndarray | None = None
 ) -> tuple[dict[int, np.ndarray], dict | None]:
     """The non-empty v1 chamber labels cut like the v2 labels, by slot; or no labels and the status of the failure."""
     if not segmentations.is_dir():
@@ -576,7 +597,10 @@ def _silver_labels(
         path = segmentations / name
         if not path.is_file():
             return {}, {"status": "missing_file", "file": name}
-        volume = np.asanyarray(nib.load(str(path)).dataobj) > 0
+        image = nib.load(str(path))
+        if original_affine is not None and not np.allclose(image.affine, original_affine, rtol=0.0, atol=1e-5):
+            raise ValueError(f"affine mismatch {path} against CT")
+        volume = np.asanyarray(image.dataobj) > 0
         if tuple(volume.shape) != scan_shape:
             return {}, {
                 "status": "shape_mismatch",

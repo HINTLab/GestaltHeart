@@ -371,7 +371,14 @@ def _totalseg_masks_exist(
         written = json.loads(provenance.read_text(encoding="utf-8"))["stats"]["written"]
     except (OSError, KeyError, TypeError, ValueError):
         return False
-    return all((provenance.parent / masks.mask_file(int(slot))).is_file() for slot in written)
+    valid_slots = set(totalseg.SILVER_FILES)
+    if (
+        not isinstance(written, list)
+        or any(type(slot) is not int or slot not in valid_slots for slot in written)
+        or len(written) != len(set(written))
+    ):
+        return False
+    return all((provenance.parent / masks.mask_file(slot)).is_file() for slot in written)
 
 
 def _parents_case_id(item: tuple[str, Path]) -> str:

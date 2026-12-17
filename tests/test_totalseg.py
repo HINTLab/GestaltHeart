@@ -285,6 +285,22 @@ def test_totalseg_resume_requires_complete_silver_products(tmp_path: Path) -> No
     assert cli._totalseg_masks_exist(item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name)
 
 
+@pytest.mark.parametrize("written", [None, "3", 3, {"3": True}, [3.0], [True], [999], [3, 3]])
+def test_totalseg_resume_rejects_invalid_silver_written(tmp_path: Path, written: object) -> None:
+    item = tmp_path / "window" / "s0001"
+    item.mkdir(parents=True)
+    masks_dir = tmp_path / "masks" / "s0001"
+    masks_dir.mkdir(parents=True)
+    (masks_dir / "metadata.json").write_text("{}")
+    _write_silver(tmp_path / "v1" / "s0001" / "segmentations", (8, 8, 8))
+    silver = tmp_path / "silver" / "s0001"
+    silver.mkdir(parents=True)
+    (silver / "provenance.json").write_text(json.dumps({"stats": {"written": written}}))
+    assert not cli._totalseg_masks_exist(
+        item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name
+    )
+
+
 def test_silver_rejects_affine_different_from_ct(tmp_path: Path) -> None:
     params = {"original_shape": [8, 8, 8], "bbox_start": [1, 1, 1], "bbox_end": [7, 7, 7]}
     root = tmp_path / "silver"

@@ -14,6 +14,7 @@ grid of the case.  They are references for the evaluation only and never enter t
 
 from __future__ import annotations
 
+import itertools
 import json
 import os
 from collections.abc import Mapping, Sequence
@@ -138,12 +139,27 @@ def _write_cut(path: Path, array: np.ndarray, ct: nib.Nifti1Image) -> None:
     nib.save(nib.Nifti1Image(array, ct.affine, ct.header), str(path))
 
 
+# An image is on the grid of another when the shapes agree and the two affines put every corner of the grid within
+# GRID_TOLERANCE voxels of each other.  The affines need not be equal: in the TotalSegmentator dataset the direction
+# cosines of the inferior vena cava of 99 of the 837 scans of the paper, and of the v1 chamber labels of 98, differ
+# from those of the CT in the fourth decimal, which moves the far corner of the grid by at most 0.09 voxels.
+GRID_TOLERANCE = 0.5
+
+
+def _grid_offset(affine: np.ndarray, reference: np.ndarray, shape: Sequence[int]) -> float:
+    """The largest distance, in voxels of ``reference``, between where two affines put the corners of a grid."""
+    corners = np.array([[*corner, 1.0] for corner in itertools.product(*[(0.0, int(n) - 1.0) for n in shape[:3]])])
+    moved = np.linalg.norm((corners @ (np.asarray(affine) - np.asarray(reference)).T)[:, :3], axis=1).max()
+    return float(moved / np.linalg.norm(np.asarray(reference)[:3, :3], axis=0).min())
+
+
 def _require_same_grid(path: Path, image: nib.Nifti1Image, reference: nib.Nifti1Image) -> None:
-    """Reject a label that is not on the reference CT grid; never repair it implicitly."""
+    """Reject an image that is not on the grid of ``reference``; never repair it implicitly."""
     if tuple(image.shape[:3]) != tuple(reference.shape[:3]):
-        raise ValueError(f"shape mismatch {path}: {image.shape[:3]} != CT {reference.shape[:3]}")
-    if not np.allclose(image.affine, reference.affine, rtol=0.0, atol=1e-5):
-        raise ValueError(f"affine mismatch {path} against CT")
+        raise ValueError(f"shape mismatch {path}: {image.shape[:3]} != {reference.shape[:3]}")
+    offset = _grid_offset(image.affine, reference.affine, reference.shape)
+    if not offset <= GRID_TOLERANCE:
+        raise ValueError(f"affine mismatch {path}: a corner of the grid lies {offset:.3g} voxels off")
 
 
 # ---- the cardiac window
@@ -432,7 +448,9 @@ def _link(source: Path, link: Path) -> None:
 
 
 def _write_like(path: Path, mask: np.ndarray, like: nib.Nifti1Image) -> None:
-    """A mask as uint8 NIfTI with the affine and header of ``like``, the input label."""
+    """A mask as uint8 NIfTI with the affine and header of ``like``, the input label; never through a link."""
+    if path.is_symlink():  # left by a run that did not cut: writing would change the input file it points to
+        raise FileExistsError(f"refusing to write through the link {path}")
     image = nib.Nifti1Image(mask.astype(np.uint8), like.affine, like.header)
     image.set_data_dtype(np.uint8)
     nib.save(image, str(path))
@@ -462,15 +480,18 @@ def process(
     case_dir = Path(case_dir)
     case = case_id(case_dir)
     case_masks, files, image = _read_labels(case_dir)
-    ct = nib.load(str(case_dir / "ct_crop.nii.gz"))
-    _require_same_grid(case_dir / "ct_crop.nii.gz", ct, image)
+    ct = case_dir / CT_FILE  # a link to the crop tree; its header keeps the affine of the whole scan
+    ct_affine = None
+    if ct.is_file():
+        ct_image = nib.load(str(ct))
+        _require_same_grid(ct, ct_image, image)
+        ct_affine = ct_image.affine.tolist()
     v = [float(x) for x in image.header.get_zooms()[:3]]
     resampled, transform, report, geometry = masks.resample_case(case_masks, v, exclusive=False)
     resampled, repair = thin.repair_totalseg(resampled, case_masks, v, transform)
     report["thin_repair"] = repair
     orientation = frame.orientation("totalseg", case)
     params = json.loads((case_dir / "crop_params.json").read_text(encoding="utf-8"))
-    ct = case_dir / "ct_crop.nii.gz"  # a link to the crop tree; its header keeps the affine of the whole scan
     vv = np.asarray(v)
     start = np.asarray(params["bbox_start"], dtype=np.float64)
     scan_shape = np.asarray(params["original_shape"], dtype=np.float64)
@@ -486,7 +507,7 @@ def process(
                 "crop_params": params,
                 "crop_cardiac_window_json": str(case_dir / WINDOW_FILE),
                 "input_index_to_original_index": "o = j + bbox_start",
-                "original_ct_affine": nib.load(str(ct)).affine.tolist() if ct.is_file() else None,
+                "original_ct_affine": ct_affine,
                 "original_ct_affine_source": "header of <totalseg_keep_crop>/<sid>/ct_crop.nii.gz (saved without "
                 "updating the translation; equals the original grid affine, 21/21 checked against the v1 silver "
                 "labels)",
@@ -507,8 +528,15 @@ def process(
     silver = None
     if silver_output is not None:
         silver = silver_chambers(
-            case, transform, orientation, params, tuple(image.shape[:3]), image.affine, resampled,
-            silver_input, silver_output
+            case,
+            transform,
+            orientation,
+            params,
+            tuple(image.shape[:3]),
+            image.affine,
+            resampled,
+            silver_input,
+            silver_output,
         )
     return {"case": case, "checks": report, "voxel_mm": geometry["voxel_mm"], "silver": silver, **info}
 
@@ -552,9 +580,7 @@ def silver_chambers(
     Written as ``<silver_output>/<case>/class_NN.nii.gz`` with ``provenance.json``; returns a status and, when the
     case has both, how the chambers agree with the heart label of v2 (``resampled``, before the orientation).
     """
-    labels, failure = _silver_labels(
-        Path(silver_input) / case / "segmentations", params, crop_shape, original_affine
-    )
+    labels, failure = _silver_labels(Path(silver_input) / case / "segmentations", params, crop_shape, original_affine)
     if failure is not None:
         return failure
     on_grid = resample.resample_masks(labels, transform, exclusive=False)
@@ -584,9 +610,15 @@ def silver_chambers(
 
 
 def _silver_labels(
-    segmentations: Path, params: Mapping[str, Any], crop_shape: tuple[int, ...], original_affine: np.ndarray | None = None
+    segmentations: Path,
+    params: Mapping[str, Any],
+    crop_shape: tuple[int, ...],
+    original_affine: np.ndarray | None = None,
 ) -> tuple[dict[int, np.ndarray], dict | None]:
-    """The non-empty v1 chamber labels cut like the v2 labels, by slot; or no labels and the status of the failure."""
+    """The non-empty v1 chamber labels cut like the v2 labels, by slot; or no labels and the status of the failure.
+
+    A label of the shape of the scan whose affine puts the grid elsewhere than ``original_affine`` is an error.
+    """
     if not segmentations.is_dir():
         return {}, {"status": "no_silver"}
     scan_shape = tuple(int(x) for x in params["original_shape"])
@@ -598,8 +630,6 @@ def _silver_labels(
         if not path.is_file():
             return {}, {"status": "missing_file", "file": name}
         image = nib.load(str(path))
-        if original_affine is not None and not np.allclose(image.affine, original_affine, rtol=0.0, atol=1e-5):
-            raise ValueError(f"affine mismatch {path} against CT")
         volume = np.asanyarray(image.dataobj) > 0
         if tuple(volume.shape) != scan_shape:
             return {}, {
@@ -608,6 +638,10 @@ def _silver_labels(
                 "shape": list(volume.shape),
                 "original_shape": list(scan_shape),
             }
+        if original_affine is not None:
+            offset = _grid_offset(image.affine, original_affine, scan_shape)
+            if not offset <= GRID_TOLERANCE:
+                raise ValueError(f"affine mismatch {path}: a corner of the grid lies {offset:.3g} voxels off the CT")
         parts[slot] = volume[start[0] : end[0], start[1] : end[1], start[2] : end[2]]
     if tuple(next(iter(parts.values())).shape) != tuple(crop_shape):
         return {}, {"status": "crop_shape_mismatch"}

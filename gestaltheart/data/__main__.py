@@ -218,8 +218,11 @@ def _run_masks(args: argparse.Namespace) -> int:
     items = _select(items, args.cases, name)
     if args.dataset == "totalseg" and args.silver_output is not None:
         done = partial(
-            _totalseg_masks_exist, root=args.output / key, silver_input=args.silver_input,
-            silver_output=args.silver_output, name=name
+            _totalseg_masks_exist,
+            root=args.output / key,
+            silver_input=args.silver_input,
+            silver_output=args.silver_output,
+            name=name,
         )
     else:
         done = partial(_masks_exist, root=args.output / key, name=name)

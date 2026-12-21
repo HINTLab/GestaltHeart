@@ -11,7 +11,7 @@ turns them into the training data. The paths below are those of `scripts/env.sh`
 | TotalSeg | 836 | CT | up to 4 | CC BY 4.0 |
 | HD50 | 50 | tetrahedral meshes | 19 | CC BY 4.0 |
 
-The count in the fourth column is over the 29 reported fine structures.  It excludes the two auxiliary parent slots,
+The count in the fourth column is over the 29 reported fine structures. It excludes the two auxiliary parent slots,
 Heart (14) and Aorta (15), even when a dataset supplies or derives them.
 
 `splits/split_v1.json` is the split of the 2,024 cases into 1,618 training, 203 validation and 203 test cases
@@ -39,22 +39,21 @@ Artery Centerline Extraction Challenge, 48 of the 2012 Coronary Artery Stenosis 
 vena cava, pulmonary veins, left atrial appendage). The chamber labels of the earlier dataset v1 (Zenodo record
 6802614), under `$TOTALSEG_V1`, serve as silver references for evaluation only; of each case the code reads
 `heart_atrium_left`, `heart_atrium_right`, `heart_ventricle_left`, `heart_ventricle_right`, `heart_myocardium` and
-`pulmonary_artery`.  Four of the six v2 labels are fine structures (SVC 1, IVC 2, PV 6, LAA 8); Heart 14 and Aorta
-15 are auxiliary coarse parents.  For each TotalSeg case, only the labels among these six that actually exist and
-contain foreground voxels are recorded in `loss_class_ids`/`input_class_ids` and supervised.  Its absent or empty
+`pulmonary_artery`. Four of the six v2 labels are fine structures (SVC 1, IVC 2, PV 6, LAA 8); Heart 14 and Aorta
+15 are auxiliary coarse parents. For each TotalSeg case, only the labels among these six that actually exist and
+contain foreground voxels are recorded in `loss_class_ids`/`input_class_ids` and supervised. Its absent or empty
 labels, and all other slots, are recorded in `missing_class_ids`, have no class directory in the point data, and are
-neither positive nor negative supervision.  The v1 silver chambers never enter those lists and are never used for
+neither positive nor negative supervision. The v1 silver chambers never enter those lists and are never used for
 training.
 
 **HD50.** The tetrahedral four-chamber meshes of 50 patients of Solís-Lemus et al. (2026): 26 controls and 24
 patients with heart failure. Zenodo record 19351401 has one zip file per case and `dataset_info.csv`, under
 `$HD50_ZIPS`. Of the 29 tags of a mesh, 21 give 17 structures: the myocardium and the 16 that only HD50 has (RV, LA
 and RA walls, valve planes, orifice caps, stumps of the great vessels). The Bachmann bundle is split between the two
-atrial walls.  The rings of the veins and LAA (raw tags 18--24) and the AV plane (tag 27) are not mapped to output
-classes, but their tetrahedra are still solid-rasterized with the other raw tags.  They therefore remain part of the
+atrial walls. The rings of the veins and LAA (raw tags 18 to 24) and the AV plane (tag 27) are not mapped to output
+classes, but their tetrahedra are still solid-rasterized with the other raw tags. They therefore remain part of the
 shell used to find enclosed cavities and of the filled union written as `d5_heart_mask.nii.gz`; they are not simply
-deleted.
-The LV and RV blood pools are filled from that shell, which makes 19 output structures.
+deleted. The LV and RV blood pools are filled from that shell, which makes 19 output structures.
 
 ## What the code does with them
 
@@ -72,9 +71,9 @@ points) write one JSON line per case into `$CHECKS` (`whs3d_orientation.jsonl`, 
      z1 and h = z1 - z0 + 1, the aorta and the inferior vena cava are cleared below z0 - 0.15 h, unless the aorta
      ends at most 0.2 h below z0 (750 scans are cut, 86 are not). One scan whose aorta lies wholly below that plane
      (s1205) is set aside in `$TOTALSEG_WINDOW/dropped/`, which leaves 836 cases.
-     The cropped NIfTI files deliberately retain the affine and header of the full CT.  That affine therefore does
+     The cropped NIfTI files deliberately retain the affine and header of the full CT. That affine therefore does
      not locate cropped voxel index zero: `crop_params.json::bbox_start` must first be added to a cropped index
-     (`original_index = cropped_index + bbox_start`) before the original CT affine is applied.  The later pipeline
+     (`original_index = cropped_index + bbox_start`) before the original CT affine is applied. The later pipeline
      carries this offset in `metadata.json::source_to_canonical`; a cropped file viewed from its affine alone is
      spatially misplaced.
    - HD50 (`hd50-extract`): the mesh of each case (nodes in micrometres, tetrahedra with their tags), its
@@ -85,10 +84,11 @@ points) write one JSON line per case into `$CHECKS` (`whs3d_orientation.jsonl`, 
    along x, the WHS3D MRI cases are permuted, HD50 is flipped anterior-posterior); there is no registration. The
    internal frame axes point to the patient's left, anterior and superior (x, y, z), but the stored NIfTI affine is
    only `diag(voxel_mm, voxel_mm, voxel_mm, 1)`. A standard viewer interprets that positive first axis as right, so
-   left and right appear swapped. These files are normalized model coordinates, not patient/scanner coordinates;
-   use `metadata.json::source_to_canonical` (and, for a display-only centred orientation, `frame.viewer_affine`)
-   rather than the stored header to map or overlay anatomy. Resampling can cut thin necks; the pulmonary veins, the
-   left atrial appendage and the coronary arteries are repaired by drawing their skeleton back in. One mask per structure:
+   left and right appear swapped. These files are in a local millimetre frame of the case, not in patient or scanner
+   coordinates; use `metadata.json::source_to_canonical` (and, for a display-only centred orientation,
+   `gestaltheart.data.frame.viewer_affine`) rather than the stored header to map or overlay anatomy. Resampling can
+   cut thin necks; the pulmonary veins, the left atrial appendage and the coronary arteries are repaired by drawing
+   their skeleton back in. One mask per structure:
    `$MASKS/<dataset>/<case>/class_NN.nii.gz`, with `metadata.json`. HD50 has no label map: its mesh is rasterized
    on the grid (a voxel takes the tag of a tetrahedron that holds its centre), and the holes enclosed by the walls are
    its blood pools, named by the walls around them; the LA and RA pools are written as `cavity_LA.nii.gz` and
@@ -104,9 +104,10 @@ points) write one JSON line per case into `$CHECKS` (`whs3d_orientation.jsonl`, 
    their signed distances; `$POINTS/<dataset>__<case>/`. These are the training data of the tokenizer.
 5. **Split** (`python -m gestaltheart.data split`): reproduces `splits/split_v1.json` byte for byte. It needs the
    masks of all four datasets, the TotalSeg silver chambers (`$SILVER`), the fixed ImageCAS split file
-   `data/splits/imagecas_split_seed20260919.json`, and HD50 `dataset_info.csv` (passed as `$HD50_INFO`). The ImageCAS
+   `splits/imagecas_split_seed20260919.json`, and HD50 `dataset_info.csv` (passed as `$HD50_INFO`). The ImageCAS
    file fixes its existing split; the HD50 table supplies status and sex for stratified validation/test selection.
-   The other steps do not need these two split inputs.
+   No other step needs the silver chambers or the ImageCAS split file; `masks hd50` reads the copy of
+   `dataset_info.csv` that `hd50-extract` puts next to the meshes.
 
 The data of the paper (2,024 cases) was made by the code of the paper; the steps here give the same files byte for
 byte on the cases of `tests/golden/cases.json`, and the same split on all cases. For TotalSeg and HD50 they were also

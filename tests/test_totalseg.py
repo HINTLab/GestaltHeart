@@ -119,6 +119,21 @@ def test_crop_rejects_labels_not_on_the_ct_grid(tmp_path: Path, bad: str) -> Non
         totalseg.crop_scan(scan, tmp_path / "crop")
 
 
+def test_crop_accepts_the_direction_cosines_of_another_release(tmp_path: Path) -> None:
+    """As for the inferior vena cava of 99 scans of the dataset: an affine that differs from the CT's in the fourth
+    decimal is the same grid."""
+    heart = np.zeros(SCAN_SHAPE, dtype=np.uint8)
+    heart[8:12, 7:10, 12:20] = 1
+    scan = _write_scan(tmp_path / "scans", "s0001", {"heart.nii.gz": heart})
+    affine = SCAN_AFFINE.copy()
+    affine[:3, :3] += 3e-4
+    path = scan / "segmentations" / "inferior_vena_cava.nii.gz"
+    nib.save(nib.Nifti1Image(heart, affine), str(path))
+    assert not np.allclose(nib.load(str(path)).affine, SCAN_AFFINE, rtol=0.0, atol=1e-5)
+    row = totalseg.crop_scan(scan, tmp_path / "crop")
+    assert row["loaded_masks"] == ["heart.nii.gz", "inferior_vena_cava.nii.gz"]
+
+
 def test_the_crop_command_cuts_the_listed_scans(tmp_path: Path) -> None:
     """Only the scans of the list are cut; a listed scan that is not in the dataset stops the command."""
     heart = np.zeros(SCAN_SHAPE, dtype=bool)
@@ -263,8 +278,19 @@ def test_partial_window_run_does_not_replace_full_manifest(tmp_path: Path) -> No
     output.mkdir()
     manifest = output / totalseg.WINDOW_SUMMARY
     manifest.write_text("full manifest")
-    args = ["totalseg-window", "--input", str(tmp_path / "crop"), "--output", str(output),
-            "--checks", str(tmp_path / "checks"), "--cases", "s0001", "--workers", "1"]
+    args = [
+        "totalseg-window",
+        "--input",
+        str(tmp_path / "crop"),
+        "--output",
+        str(output),
+        "--checks",
+        str(tmp_path / "checks"),
+        "--cases",
+        "s0001",
+        "--workers",
+        "1",
+    ]
     assert cli.main(args) == 0
     assert manifest.read_text() == "full manifest"
 
@@ -276,11 +302,15 @@ def test_totalseg_resume_requires_complete_silver_products(tmp_path: Path) -> No
     masks_dir.mkdir(parents=True)
     (masks_dir / "metadata.json").write_text("{}")
     _write_silver(tmp_path / "v1" / "s0001" / "segmentations", (8, 8, 8))
-    assert not cli._totalseg_masks_exist(item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name)
+    assert not cli._totalseg_masks_exist(
+        item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name
+    )
     silver = tmp_path / "silver" / "s0001"
     silver.mkdir(parents=True)
     (silver / "provenance.json").write_text(json.dumps({"stats": {"written": [3]}}))
-    assert not cli._totalseg_masks_exist(item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name)
+    assert not cli._totalseg_masks_exist(
+        item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name
+    )
     (silver / "class_03.nii.gz").write_text("done")
     assert cli._totalseg_masks_exist(item, tmp_path / "masks", tmp_path / "v1", tmp_path / "silver", lambda x: x.name)
 
@@ -307,3 +337,29 @@ def test_silver_rejects_affine_different_from_ct(tmp_path: Path) -> None:
     _write_silver(root, (8, 8, 8))
     with pytest.raises(ValueError, match="affine mismatch"):
         totalseg._silver_labels(root, params, (6, 6, 6), np.diag([2.0, 1.0, 1.0, 1.0]))
+
+
+def test_silver_of_another_shape_is_a_status_and_of_the_same_grid_is_read(tmp_path: Path) -> None:
+    """Another shape is recorded and the case goes on without silver chambers, whatever the affine says; the shape
+    of the scan with an affine that differs in the fourth decimal, as in the dataset, is the same grid."""
+    params = {"original_shape": [8, 8, 8], "bbox_start": [1, 1, 1], "bbox_end": [7, 7, 7]}
+    _write_silver(tmp_path / "other_grid", (8, 8, 9))
+    failure = totalseg._silver_labels(tmp_path / "other_grid", params, (6, 6, 6), np.diag([2.0, 2.0, 2.0, 1.0]))[1]
+    assert failure["status"] == "shape_mismatch"
+    _write_silver(tmp_path / "same_grid", (8, 8, 8))
+    close = np.eye(4)
+    close[:3, :3] += 3e-4
+    labels, failure = totalseg._silver_labels(tmp_path / "same_grid", params, (6, 6, 6), close)
+    assert failure is None and sorted(labels) == sorted(totalseg.SILVER_FILES)
+
+
+def test_the_window_never_writes_through_a_link(tmp_path: Path) -> None:
+    """A link left in the output by a run that did not cut is refused, and the input file it points to is kept."""
+    case = _write_crop_case(tmp_path / "crop", "s0001", {"heart": _box(20, 29), "aorta": _box(2, 30)})
+    target = tmp_path / "window" / "s0001"
+    target.mkdir(parents=True)
+    (target / "aorta.nii.gz").symlink_to("../../crop/s0001/aorta.nii.gz")
+    before = (case / "aorta.nii.gz").read_bytes()
+    with pytest.raises(FileExistsError, match="through the link"):
+        totalseg.window_case(case, tmp_path / "window")
+    assert (case / "aorta.nii.gz").read_bytes() == before
